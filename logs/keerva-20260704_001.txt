@@ -1,0 +1,1575 @@
+2026-07-04 19:53:18.698 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-07-04 19:53:20.613 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 19:53:20.749 +05:30 [DBG] Creating DbConnection.
+2026-07-04 19:53:21.236 +05:30 [DBG] Created DbConnection. (465ms).
+2026-07-04 19:53:21.359 +05:30 [DBG] Migrating using database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:53:21.509 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:41.540 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-07-04 19:55:43.352 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 19:55:43.369 +05:30 [DBG] Creating DbConnection.
+2026-07-04 19:55:43.474 +05:30 [DBG] Created DbConnection. (100ms).
+2026-07-04 19:55:43.500 +05:30 [DBG] Migrating using database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:43.524 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.237 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.256 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-07-04 19:55:44.275 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (17ms).
+2026-07-04 19:55:44.285 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (33ms).
+2026-07-04 19:55:44.306 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-04 19:55:44.466 +05:30 [INF] Executed DbCommand (165ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-04 19:55:44.474 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.508 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (26ms).
+2026-07-04 19:55:44.522 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-07-04 19:55:44.529 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (7ms).
+2026-07-04 19:55:44.535 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (13ms).
+2026-07-04 19:55:44.548 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.569 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.586 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-04 19:55:44.708 +05:30 [INF] Executed DbCommand (122ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-04 19:55:44.713 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.718 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (5ms).
+2026-07-04 19:55:44.721 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.723 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.725 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-07-04 19:55:44.726 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (0ms).
+2026-07-04 19:55:44.727 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (2ms).
+2026-07-04 19:55:44.730 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-04 19:55:44.734 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-04 19:55:44.736 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.738 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 19:55:44.740 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-07-04 19:55:44.742 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (1ms).
+2026-07-04 19:55:44.745 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (4ms).
+2026-07-04 19:55:44.747 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.748 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.750 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-04 19:55:44.753 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-04 19:55:44.756 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.757 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 19:55:44.781 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.783 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.784 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:55:44.786 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 19:55:44.787 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 19:55:44.789 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-07-04 19:55:44.857 +05:30 [INF] Executed DbCommand (67ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-07-04 19:55:44.863 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.866 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 5ms reading results.
+2026-07-04 19:55:44.869 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:44.870 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 19:55:44.899 +05:30 [INF] No migrations were applied. The database is already up to date.
+2026-07-04 19:55:44.995 +05:30 [DBG] Compiling query expression: 
+'DbSet<AdminUser>()
+    .FirstOrDefault(u => u.Email == "admin@keerva.com")'
+2026-07-04 19:55:45.335 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<AdminUser>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: AdminUser.AdminUserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: AdminUser.CreatedAt (DateTime) Required, 1], [Property: AdminUser.Email (string) Required Index MaxLength(200), 2], [Property: AdminUser.FailedLoginAttempts (int) Required, 3], [Property: AdminUser.FullName (string) Required MaxLength(100), 4], [Property: AdminUser.IsActive (bool) Required, 5], [Property: AdminUser.LastLoginAt (DateTime?), 6], [Property: AdminUser.LockedUntil (DateTime?), 7], [Property: AdminUser.PasswordHash (string) Required MaxLength(500), 8], [Property: AdminUser.Role (string) Required MaxLength(20), 9], [Property: AdminUser.UpdatedAt (DateTime) Required, 10] }
+        SELECT TOP(1) a.AdminUserId, a.CreatedAt, a.Email, a.FailedLoginAttempts, a.FullName, a.IsActive, a.LastLoginAt, a.LockedUntil, a.PasswordHash, a.Role, a.UpdatedAt
+        FROM AdminUsers AS a
+        WHERE a.Email == N'admin@keerva.com'), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, AdminUser>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .SingleOrDefault()'
+2026-07-04 19:55:45.388 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:45.394 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:45.396 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:55:45.397 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 19:55:45.399 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (3ms).
+2026-07-04 19:55:45.403 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-07-04 19:55:45.453 +05:30 [INF] Executed DbCommand (50ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-07-04 19:55:45.517 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:55:45.593 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:45.690 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 233ms reading results.
+2026-07-04 19:55:45.729 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:45.731 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 19:55:46.824 +05:30 [DBG] Compiling query expression: 
+'DbSet<Category>()
+    .Any()'
+2026-07-04 19:55:46.867 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Categories AS c)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-07-04 19:55:46.882 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:46.885 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:46.886 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:55:46.887 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 19:55:46.889 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 19:55:46.890 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-07-04 19:55:47.036 +05:30 [INF] Executed DbCommand (145ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-07-04 19:55:47.043 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:47.046 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 3ms reading results.
+2026-07-04 19:55:47.054 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:47.057 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 19:55:47.066 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 19:55:47.071 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 19:55:47.103 +05:30 [DBG] The unchanged property 'AdminUser.PasswordHash' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-07-04 19:55:47.120 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:55:47.129 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 19:55:47.221 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:47.224 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:47.230 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:55:47.232 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 19:55:47.241 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (10ms).
+2026-07-04 19:55:47.253 +05:30 [DBG] Executing DbCommand [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-07-04 19:55:48.402 +05:30 [INF] Executed DbCommand (1,155ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-07-04 19:55:48.413 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:48.415 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 8ms reading results.
+2026-07-04 19:55:48.419 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:48.420 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 19:55:48.455 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:55:50.448 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 19:55:50.929 +05:30 [DBG] Compiling query expression: 
+'DbSet<Product>()
+    .Any()'
+2026-07-04 19:55:51.049 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Products AS p)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-07-04 19:55:51.193 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:51.239 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:51.285 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:55:51.298 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (13ms).
+2026-07-04 19:55:51.312 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (26ms).
+2026-07-04 19:55:51.322 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-07-04 19:55:51.591 +05:30 [INF] Executed DbCommand (269ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-07-04 19:55:51.602 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:51.620 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 18ms reading results.
+2026-07-04 19:55:51.628 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:51.644 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (16ms).
+2026-07-04 19:55:51.663 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 19:55:51.669 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 19:55:51.682 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 19:55:51.683 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 0 entities written to the database.
+2026-07-04 19:55:51.687 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 19:55:51.691 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:55:51.697 +05:30 [DBG] Disposed connection to database '' on server '' (5ms).
+2026-07-04 19:55:51.951 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-07-04 19:55:52.194 +05:30 [DBG] Hosting starting
+2026-07-04 19:55:52.237 +05:30 [INF] User profile is available. Using 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-04 19:55:52.265 +05:30 [DBG] Reading data from file 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys\key-9e4db145-f5fb-48f2-91f2-b9b336de4946.xml'.
+2026-07-04 19:55:52.285 +05:30 [DBG] Found key {9e4db145-f5fb-48f2-91f2-b9b336de4946}.
+2026-07-04 19:55:52.307 +05:30 [DBG] Considering key {9e4db145-f5fb-48f2-91f2-b9b336de4946} with expiration date 2026-09-19 13:10:28Z as default key.
+2026-07-04 19:55:52.314 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-07-04 19:55:52.317 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-07-04 19:55:52.322 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-07-04 19:55:52.336 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-07-04 19:55:52.359 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-07-04 19:55:52.372 +05:30 [DBG] Using key {9e4db145-f5fb-48f2-91f2-b9b336de4946} as the default key.
+2026-07-04 19:55:52.377 +05:30 [DBG] Key ring with default key {9e4db145-f5fb-48f2-91f2-b9b336de4946} was loaded during application startup.
+2026-07-04 19:55:52.393 +05:30 [DBG] Middleware loaded
+2026-07-04 19:55:52.399 +05:30 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (14941 B).
+2026-07-04 19:55:52.402 +05:30 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2026-07-04 19:55:52.612 +05:30 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2026-07-04 19:55:52.774 +05:30 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2026-07-04 19:55:52.963 +05:30 [INF] Now listening on: https://localhost:7111
+2026-07-04 19:55:52.967 +05:30 [INF] Now listening on: http://localhost:5016
+2026-07-04 19:55:52.969 +05:30 [DBG] Loaded hosting startup assembly KeervaBotonics.API
+2026-07-04 19:55:52.973 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-07-04 19:55:52.975 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-07-04 19:55:52.977 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-07-04 19:55:53.125 +05:30 [DBG] Connection id "0HNMPR0JN7ENH" received FIN.
+2026-07-04 19:55:53.125 +05:30 [DBG] Connection id "0HNMPR0JN7ENG" received FIN.
+2026-07-04 19:55:53.223 +05:30 [DBG] Connection id "0HNMPR0JN7ENH" accepted.
+2026-07-04 19:55:53.402 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-04 19:55:53.258 +05:30 [DBG] Connection id "0HNMPR0JN7ENG" accepted.
+2026-07-04 19:55:53.945 +05:30 [INF] Hosting environment: Development
+2026-07-04 19:55:53.952 +05:30 [INF] Content root path: D:\Keerva\KeervaBotonics.API
+2026-07-04 19:55:53.954 +05:30 [DBG] Hosting started
+2026-07-04 19:55:54.005 +05:30 [DBG] Connection id "0HNMPR0JN7ENH" started.
+2026-07-04 19:55:54.036 +05:30 [DBG] Connection id "0HNMPR0JN7ENG" started.
+2026-07-04 19:55:54.130 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 19:55:54.140 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 19:55:54.940 +05:30 [DBG] Connection id "0HNMPR0JN7ENI" accepted.
+2026-07-04 19:55:54.983 +05:30 [DBG] Connection id "0HNMPR0JN7ENH" stopped.
+2026-07-04 19:55:54.996 +05:30 [DBG] Connection id "0HNMPR0JN7ENG" stopped.
+2026-07-04 19:55:55.000 +05:30 [DBG] Connection id "0HNMPR0JN7ENI" started.
+2026-07-04 19:55:55.041 +05:30 [DBG] Connection id "0HNMPR0JN7ENH" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 19:55:55.058 +05:30 [DBG] Connection id "0HNMPR0JN7ENG" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 19:55:55.225 +05:30 [DBG] Connection id "0HNMPR0JN7ENI" received FIN.
+2026-07-04 19:55:55.253 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 19:55:55.268 +05:30 [DBG] Connection id "0HNMPR0JN7ENJ" accepted.
+2026-07-04 19:55:55.280 +05:30 [DBG] Connection id "0HNMPR0JN7ENI" stopped.
+2026-07-04 19:55:55.283 +05:30 [DBG] Connection id "0HNMPR0JN7ENJ" started.
+2026-07-04 19:55:55.285 +05:30 [DBG] Connection id "0HNMPR0JN7ENI" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 19:55:55.351 +05:30 [DBG] Connection 0HNMPR0JN7ENJ established using the following protocol: "Tls13"
+2026-07-04 19:55:55.871 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger - null null
+2026-07-04 19:55:56.871 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-07-04 19:55:56.908 +05:30 [DBG] No candidates found for the request path '/swagger'
+2026-07-04 19:55:56.914 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:56.939 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger - 301 null null 1151.6125ms
+2026-07-04 19:55:56.961 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.html - null null
+2026-07-04 19:55:56.971 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-07-04 19:55:56.973 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:57.075 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-07-04 19:55:57.089 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-07-04 19:55:57.114 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-07-04 19:55:57.118 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-07-04 19:55:57.121 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.html - 200 null text/html;charset=utf-8 159.3482ms
+2026-07-04 19:55:57.189 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - null null
+2026-07-04 19:55:57.189 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.css - null null
+2026-07-04 19:55:57.204 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - null null
+2026-07-04 19:55:57.204 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-04 19:55:57.234 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2026-07-04 19:55:57.246 +05:30 [DBG] No candidates found for the request path '/swagger/index.css'
+2026-07-04 19:55:57.249 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2026-07-04 19:55:57.252 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2026-07-04 19:55:57.259 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:57.261 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:57.262 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:57.263 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:57.293 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.css - 200 152 text/css 104.102ms
+2026-07-04 19:55:57.349 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_vs/browserLink - null null
+2026-07-04 19:55:57.349 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.js - null null
+2026-07-04 19:55:57.406 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 201.877ms
+2026-07-04 19:55:57.349 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-04 19:55:57.407 +05:30 [DBG] No candidates found for the request path '/swagger/index.js'
+2026-07-04 19:55:57.407 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - 200 26499 text/css 219.0783ms
+2026-07-04 19:55:57.414 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:57.433 +05:30 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2026-07-04 19:55:57.441 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 237.6637ms
+2026-07-04 19:55:57.443 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.js - 200 null application/javascript;charset=utf-8 94.206ms
+2026-07-04 19:55:57.449 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - 200 14941 application/javascript; charset=utf-8 100.7158ms
+2026-07-04 19:55:57.540 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_vs/browserLink - 200 null text/javascript; charset=UTF-8 191.2889ms
+2026-07-04 19:55:57.772 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - null null
+2026-07-04 19:55:57.785 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-07-04 19:55:57.798 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:57.872 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/favicon-32x32.png - null null
+2026-07-04 19:55:57.908 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 136.3076ms
+2026-07-04 19:55:57.973 +05:30 [DBG] No candidates found for the request path '/swagger/favicon-32x32.png'
+2026-07-04 19:55:58.043 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 19:55:58.081 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/favicon-32x32.png - 200 628 image/png 209.5095ms
+2026-07-04 19:56:01.501 +05:30 [DBG] Connection id "0HNMPR0JN7ENK" accepted.
+2026-07-04 19:56:01.507 +05:30 [DBG] Connection id "0HNMPR0JN7ENK" started.
+2026-07-04 19:56:01.519 +05:30 [DBG] Connection id "0HNMPR0JN7ENK" received FIN.
+2026-07-04 19:56:01.523 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 19:56:01.543 +05:30 [DBG] Connection id "0HNMPR0JN7ENL" accepted.
+2026-07-04 19:56:01.550 +05:30 [DBG] Connection id "0HNMPR0JN7ENK" stopped.
+2026-07-04 19:56:01.551 +05:30 [DBG] Connection id "0HNMPR0JN7ENL" started.
+2026-07-04 19:56:01.552 +05:30 [DBG] Connection id "0HNMPR0JN7ENK" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 19:56:01.560 +05:30 [DBG] Connection 0HNMPR0JN7ENL established using the following protocol: "Tls13"
+2026-07-04 19:56:01.570 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7111/api/auth/login - null null
+2026-07-04 19:56:01.622 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 19:56:01.634 +05:30 [DBG] Request matched endpoint '405 HTTP Method Not Supported'
+2026-07-04 19:56:01.643 +05:30 [INF] [dbb7ea01-c5c3-4927-a4cc-19fcaf418e97] Incoming request: OPTIONS /api/auth/login from ::1
+2026-07-04 19:56:01.647 +05:30 [INF] [dbb7ea01-c5c3-4927-a4cc-19fcaf418e97] Response: 200 - OPTIONS /api/auth/login
+2026-07-04 19:56:01.648 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7111/api/auth/login - 200 0 null 77.7969ms
+2026-07-04 19:56:01.659 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7111/api/auth/login - application/json 71
+2026-07-04 19:56:01.665 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 19:56:01.677 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)' with route pattern 'api/Auth/login' is valid for the request path '/api/auth/login'
+2026-07-04 19:56:01.681 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:01.685 +05:30 [INF] [bbcfc4f1-42cf-42ad-9ab6-0663fe0abb02] Incoming request: POST /api/auth/login from ::1
+2026-07-04 19:56:01.690 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-07-04 19:56:01.693 +05:30 [DBG] The request has an origin header: 'http://localhost:4300'.
+2026-07-04 19:56:01.695 +05:30 [INF] CORS policy execution successful.
+2026-07-04 19:56:01.785 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-07-04 19:56:01.792 +05:30 [INF] Executing endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:01.845 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[KeervaBotonics.API.DTOs.ApiResponse`1[System.Object]]] Login(KeervaBotonics.API.DTOs.Requests.LoginRequest) on controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API).
+2026-07-04 19:56:01.851 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-07-04 19:56:01.853 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-07-04 19:56:01.855 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-07-04 19:56:01.857 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-07-04 19:56:01.859 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-07-04 19:56:01.865 +05:30 [DBG] Executing controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:56:01.872 +05:30 [DBG] Executed controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:56:01.893 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:56:01.899 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' using the name '' in request data ...
+2026-07-04 19:56:01.907 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-07-04 19:56:01.927 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:00000003": started reading request body.
+2026-07-04 19:56:01.929 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:00000003": done reading request body.
+2026-07-04 19:56:01.937 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'
+2026-07-04 19:56:01.948 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:01.955 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:01.957 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:56:01.994 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:02.592 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 19:56:02.601 +05:30 [DBG] Compiling query expression: 
+'DbSet<AdminUser>()
+    .FirstOrDefault(u => u.Email == __request_Email_0 && u.IsActive)'
+2026-07-04 19:56:02.615 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<AdminUser>(
+    asyncEnumerable: new SingleQueryingEnumerable<AdminUser>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: AdminUser.AdminUserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: AdminUser.CreatedAt (DateTime) Required, 1], [Property: AdminUser.Email (string) Required Index MaxLength(200), 2], [Property: AdminUser.FailedLoginAttempts (int) Required, 3], [Property: AdminUser.FullName (string) Required MaxLength(100), 4], [Property: AdminUser.IsActive (bool) Required, 5], [Property: AdminUser.LastLoginAt (DateTime?), 6], [Property: AdminUser.LockedUntil (DateTime?), 7], [Property: AdminUser.PasswordHash (string) Required MaxLength(500), 8], [Property: AdminUser.Role (string) Required MaxLength(20), 9], [Property: AdminUser.UpdatedAt (DateTime) Required, 10] }
+            SELECT TOP(1) a.AdminUserId, a.CreatedAt, a.Email, a.FailedLoginAttempts, a.FullName, a.IsActive, a.LastLoginAt, a.LockedUntil, a.PasswordHash, a.Role, a.UpdatedAt
+            FROM AdminUsers AS a
+            WHERE (a.Email == @__request_Email_0) && a.IsActive), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, AdminUser>, 
+        KeervaBotonics.API.Data.AppDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-07-04 19:56:02.641 +05:30 [DBG] Creating DbConnection.
+2026-07-04 19:56:02.643 +05:30 [DBG] Created DbConnection. (2ms).
+2026-07-04 19:56:02.647 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:02.652 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:02.655 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:56:02.656 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 19:56:02.658 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (3ms).
+2026-07-04 19:56:02.661 +05:30 [DBG] Executing DbCommand [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:56:02.710 +05:30 [INF] Executed DbCommand (50ms) [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:56:02.723 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:02.731 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:02.733 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 19ms reading results.
+2026-07-04 19:56:02.738 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:02.741 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 19:56:03.432 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:03.442 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 19:56:03.447 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 19:56:03.448 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 19:56:03.485 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:03.490 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:03.500 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:56:03.505 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (4ms).
+2026-07-04 19:56:03.510 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (8ms).
+2026-07-04 19:56:03.512 +05:30 [DBG] Executing DbCommand [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:56:03.561 +05:30 [INF] Executed DbCommand (48ms) [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:56:03.576 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:03.605 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 40ms reading results.
+2026-07-04 19:56:03.623 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:03.629 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (5ms).
+2026-07-04 19:56:03.640 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:03.650 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 19:56:03.654 +05:30 [WRN] Failed login attempt for: admin@keerva.com
+2026-07-04 19:56:03.941 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-07-04 19:56:03.948 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-07-04 19:56:03.949 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-07-04 19:56:03.954 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-07-04 19:56:03.961 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-07-04 19:56:03.967 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'KeervaBotonics.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-04 19:56:03.987 +05:30 [INF] Executed action KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API) in 2121.3472ms
+2026-07-04 19:56:03.989 +05:30 [INF] Executed endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:03.995 +05:30 [INF] [bbcfc4f1-42cf-42ad-9ab6-0663fe0abb02] Response: 401 - POST /api/auth/login
+2026-07-04 19:56:03.999 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 19:56:04.004 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:04.008 +05:30 [DBG] Disposed connection to database '' on server '' (4ms).
+2026-07-04 19:56:04.011 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7111/api/auth/login - 401 null application/json; charset=utf-8 2354.0394ms
+2026-07-04 19:56:39.433 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7111/api/Auth/login - application/json 82
+2026-07-04 19:56:39.437 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Auth/login'
+2026-07-04 19:56:39.439 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)' with route pattern 'api/Auth/login' is valid for the request path '/api/Auth/login'
+2026-07-04 19:56:39.445 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:39.446 +05:30 [INF] [d8828881-6334-420e-9dd2-f4c1fd0c3bdb] Incoming request: POST /api/Auth/login from ::1
+2026-07-04 19:56:39.448 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-07-04 19:56:39.450 +05:30 [DBG] The request has an origin header: 'https://localhost:7111'.
+2026-07-04 19:56:39.452 +05:30 [INF] CORS policy execution failed.
+2026-07-04 19:56:39.453 +05:30 [INF] Request origin https://localhost:7111 does not have permission to access the resource.
+2026-07-04 19:56:39.457 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-07-04 19:56:39.460 +05:30 [INF] Executing endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:39.461 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[KeervaBotonics.API.DTOs.ApiResponse`1[System.Object]]] Login(KeervaBotonics.API.DTOs.Requests.LoginRequest) on controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API).
+2026-07-04 19:56:39.466 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-07-04 19:56:39.472 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-07-04 19:56:39.478 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-07-04 19:56:39.480 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-07-04 19:56:39.482 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-07-04 19:56:39.485 +05:30 [DBG] Executing controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:56:39.490 +05:30 [DBG] Executed controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:56:39.494 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:56:39.496 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' using the name '' in request data ...
+2026-07-04 19:56:39.498 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-07-04 19:56:39.499 +05:30 [DBG] Connection id "0HNMPR0JN7ENJ", Request id "0HNMPR0JN7ENJ:00000017": started reading request body.
+2026-07-04 19:56:39.501 +05:30 [DBG] Connection id "0HNMPR0JN7ENJ", Request id "0HNMPR0JN7ENJ:00000017": done reading request body.
+2026-07-04 19:56:39.502 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'
+2026-07-04 19:56:39.504 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:39.505 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:39.506 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:56:39.508 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:39.566 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 19:56:39.573 +05:30 [DBG] Creating DbConnection.
+2026-07-04 19:56:39.574 +05:30 [DBG] Created DbConnection. (0ms).
+2026-07-04 19:56:39.576 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:39.578 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:39.580 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:56:39.580 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-07-04 19:56:39.581 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 19:56:39.583 +05:30 [DBG] Executing DbCommand [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:56:39.603 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:56:39.612 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:39.613 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:39.614 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 2ms reading results.
+2026-07-04 19:56:39.617 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:39.619 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 19:56:40.051 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:40.058 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 19:56:40.059 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 19:56:40.061 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 19:56:40.063 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:40.065 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:40.067 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:56:40.068 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 19:56:40.070 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (3ms).
+2026-07-04 19:56:40.072 +05:30 [DBG] Executing DbCommand [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:56:40.092 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:56:40.096 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:40.098 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 2ms reading results.
+2026-07-04 19:56:40.102 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:40.104 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 19:56:40.107 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:40.112 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 19:56:40.170 +05:30 [INF] User logged in: admin@keerva.com
+2026-07-04 19:56:40.174 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-07-04 19:56:40.178 +05:30 [DBG] Attempting to select an output formatter based on Accept header '["text/plain"]'.
+2026-07-04 19:56:40.182 +05:30 [DBG] Could not find an output formatter based on content negotiation. Accepted types were (["text/plain"])
+2026-07-04 19:56:40.183 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-07-04 19:56:40.185 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-07-04 19:56:40.186 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-07-04 19:56:40.189 +05:30 [INF] Executing OkObjectResult, writing value of type 'KeervaBotonics.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-04 19:56:40.205 +05:30 [INF] Executed action KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API) in 719.8578ms
+2026-07-04 19:56:40.208 +05:30 [INF] Executed endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:40.210 +05:30 [INF] [d8828881-6334-420e-9dd2-f4c1fd0c3bdb] Response: 200 - POST /api/Auth/login
+2026-07-04 19:56:40.211 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 19:56:40.212 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:40.214 +05:30 [DBG] Disposed connection to database '' on server '' (2ms).
+2026-07-04 19:56:40.216 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7111/api/Auth/login - 200 null application/json; charset=utf-8 783.1018ms
+2026-07-04 19:56:49.231 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7111/api/auth/login - null null
+2026-07-04 19:56:49.239 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 19:56:49.241 +05:30 [DBG] Request matched endpoint '405 HTTP Method Not Supported'
+2026-07-04 19:56:49.243 +05:30 [INF] [63526745-e32a-4d81-87ad-cb9ac26d49e0] Incoming request: OPTIONS /api/auth/login from ::1
+2026-07-04 19:56:49.244 +05:30 [INF] [63526745-e32a-4d81-87ad-cb9ac26d49e0] Response: 200 - OPTIONS /api/auth/login
+2026-07-04 19:56:49.248 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7111/api/auth/login - 200 0 null 18.2145ms
+2026-07-04 19:56:49.252 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7111/api/auth/login - application/json 70
+2026-07-04 19:56:49.258 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 19:56:49.259 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)' with route pattern 'api/Auth/login' is valid for the request path '/api/auth/login'
+2026-07-04 19:56:49.261 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:49.263 +05:30 [INF] [0c8371a3-b82c-4b87-ae42-78e8d0e10fb8] Incoming request: POST /api/auth/login from ::1
+2026-07-04 19:56:49.263 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-07-04 19:56:49.265 +05:30 [DBG] The request has an origin header: 'http://localhost:4300'.
+2026-07-04 19:56:49.266 +05:30 [INF] CORS policy execution successful.
+2026-07-04 19:56:49.270 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-07-04 19:56:49.272 +05:30 [INF] Executing endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:49.273 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[KeervaBotonics.API.DTOs.ApiResponse`1[System.Object]]] Login(KeervaBotonics.API.DTOs.Requests.LoginRequest) on controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API).
+2026-07-04 19:56:49.276 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-07-04 19:56:49.278 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-07-04 19:56:49.280 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-07-04 19:56:49.282 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-07-04 19:56:49.285 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-07-04 19:56:49.286 +05:30 [DBG] Executing controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:56:49.291 +05:30 [DBG] Executed controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:56:49.292 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:56:49.294 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' using the name '' in request data ...
+2026-07-04 19:56:49.297 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-07-04 19:56:49.298 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:00000007": started reading request body.
+2026-07-04 19:56:49.300 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:00000007": done reading request body.
+2026-07-04 19:56:49.302 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'
+2026-07-04 19:56:49.303 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:49.304 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:49.305 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:56:49.306 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:56:49.308 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 19:56:49.311 +05:30 [DBG] Creating DbConnection.
+2026-07-04 19:56:49.312 +05:30 [DBG] Created DbConnection. (1ms).
+2026-07-04 19:56:49.313 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.314 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.315 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:56:49.315 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-07-04 19:56:49.317 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 19:56:49.318 +05:30 [DBG] Executing DbCommand [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:56:49.336 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:56:49.340 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:49.347 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.349 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 9ms reading results.
+2026-07-04 19:56:49.351 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.353 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 19:56:49.783 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:49.785 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 19:56:49.786 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 19:56:49.788 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 19:56:49.790 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.791 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.792 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:56:49.793 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-07-04 19:56:49.795 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 19:56:49.796 +05:30 [DBG] Executing DbCommand [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:56:49.820 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:56:49.833 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.837 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 4ms reading results.
+2026-07-04 19:56:49.841 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.844 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 19:56:49.847 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:56:49.849 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 19:56:49.852 +05:30 [WRN] Failed login attempt for: admin@keerva.com
+2026-07-04 19:56:49.956 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-07-04 19:56:49.958 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-07-04 19:56:49.959 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-07-04 19:56:49.960 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-07-04 19:56:49.961 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-07-04 19:56:49.963 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'KeervaBotonics.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-04 19:56:49.966 +05:30 [INF] Executed action KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API) in 679.275ms
+2026-07-04 19:56:49.967 +05:30 [INF] Executed endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:56:49.968 +05:30 [INF] [0c8371a3-b82c-4b87-ae42-78e8d0e10fb8] Response: 401 - POST /api/auth/login
+2026-07-04 19:56:49.969 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 19:56:49.970 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:56:49.974 +05:30 [DBG] Disposed connection to database '' on server '' (3ms).
+2026-07-04 19:56:49.975 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7111/api/auth/login - 401 null application/json; charset=utf-8 723.6031ms
+2026-07-04 19:58:41.055 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7111/api/auth/login - null null
+2026-07-04 19:58:41.067 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 19:58:41.070 +05:30 [DBG] Request matched endpoint '405 HTTP Method Not Supported'
+2026-07-04 19:58:41.079 +05:30 [INF] [89750018-c1ca-4ee6-8fc5-8d4d497b86be] Incoming request: OPTIONS /api/auth/login from ::1
+2026-07-04 19:58:41.082 +05:30 [INF] [89750018-c1ca-4ee6-8fc5-8d4d497b86be] Response: 200 - OPTIONS /api/auth/login
+2026-07-04 19:58:41.083 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7111/api/auth/login - 200 0 null 28.6593ms
+2026-07-04 19:58:41.089 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7111/api/auth/login - application/json 70
+2026-07-04 19:58:41.098 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 19:58:41.101 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)' with route pattern 'api/Auth/login' is valid for the request path '/api/auth/login'
+2026-07-04 19:58:41.103 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:58:41.106 +05:30 [INF] [f76bc976-38d4-408a-a995-64b7b8423a8d] Incoming request: POST /api/auth/login from ::1
+2026-07-04 19:58:41.111 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-07-04 19:58:41.114 +05:30 [DBG] The request has an origin header: 'http://localhost:4300'.
+2026-07-04 19:58:41.115 +05:30 [INF] CORS policy execution successful.
+2026-07-04 19:58:41.117 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-07-04 19:58:41.118 +05:30 [INF] Executing endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:58:41.119 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[KeervaBotonics.API.DTOs.ApiResponse`1[System.Object]]] Login(KeervaBotonics.API.DTOs.Requests.LoginRequest) on controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API).
+2026-07-04 19:58:41.121 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-07-04 19:58:41.125 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-07-04 19:58:41.128 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-07-04 19:58:41.131 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-07-04 19:58:41.132 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-07-04 19:58:41.135 +05:30 [DBG] Executing controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:58:41.137 +05:30 [DBG] Executed controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:58:41.141 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:58:41.146 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' using the name '' in request data ...
+2026-07-04 19:58:41.148 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-07-04 19:58:41.150 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:0000000B": started reading request body.
+2026-07-04 19:58:41.151 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:0000000B": done reading request body.
+2026-07-04 19:58:41.152 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'
+2026-07-04 19:58:41.153 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:58:41.158 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:58:41.162 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:58:41.164 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:58:41.169 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 19:58:41.175 +05:30 [DBG] Creating DbConnection.
+2026-07-04 19:58:41.180 +05:30 [DBG] Created DbConnection. (5ms).
+2026-07-04 19:58:41.182 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:41.185 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:41.187 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:58:41.188 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 19:58:41.192 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (5ms).
+2026-07-04 19:58:41.198 +05:30 [DBG] Executing DbCommand [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:58:41.221 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:58:41.238 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:58:41.255 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:41.266 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 28ms reading results.
+2026-07-04 19:58:41.269 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:41.276 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (6ms).
+2026-07-04 19:58:41.826 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:58:41.831 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 19:58:41.833 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 19:58:41.835 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 19:58:41.842 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:41.848 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:41.849 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:58:41.850 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 19:58:41.852 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 19:58:41.854 +05:30 [DBG] Executing DbCommand [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:58:41.882 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:58:41.887 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:41.890 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 3ms reading results.
+2026-07-04 19:58:41.898 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:41.900 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 19:58:41.902 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:58:41.905 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 19:58:41.917 +05:30 [WRN] Failed login attempt for: admin@keerva.com
+2026-07-04 19:58:42.098 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-07-04 19:58:42.102 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-07-04 19:58:42.104 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-07-04 19:58:42.110 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-07-04 19:58:42.113 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-07-04 19:58:42.115 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'KeervaBotonics.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-04 19:58:42.118 +05:30 [INF] Executed action KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API) in 983.1838ms
+2026-07-04 19:58:42.120 +05:30 [INF] Executed endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:58:42.121 +05:30 [INF] [f76bc976-38d4-408a-a995-64b7b8423a8d] Response: 401 - POST /api/auth/login
+2026-07-04 19:58:42.127 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 19:58:42.130 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:42.133 +05:30 [DBG] Disposed connection to database '' on server '' (3ms).
+2026-07-04 19:58:42.135 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7111/api/auth/login - 401 null application/json; charset=utf-8 1046.2887ms
+2026-07-04 19:58:43.264 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7111/api/auth/login - application/json 70
+2026-07-04 19:58:43.267 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 19:58:43.270 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)' with route pattern 'api/Auth/login' is valid for the request path '/api/auth/login'
+2026-07-04 19:58:43.280 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:58:43.283 +05:30 [INF] [c7ae734b-3bde-4562-abaa-90f6c5005268] Incoming request: POST /api/auth/login from ::1
+2026-07-04 19:58:43.286 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-07-04 19:58:43.292 +05:30 [DBG] The request has an origin header: 'http://localhost:4300'.
+2026-07-04 19:58:43.294 +05:30 [INF] CORS policy execution successful.
+2026-07-04 19:58:43.296 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-07-04 19:58:43.299 +05:30 [INF] Executing endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:58:43.301 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[KeervaBotonics.API.DTOs.ApiResponse`1[System.Object]]] Login(KeervaBotonics.API.DTOs.Requests.LoginRequest) on controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API).
+2026-07-04 19:58:43.313 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-07-04 19:58:43.317 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-07-04 19:58:43.319 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-07-04 19:58:43.331 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-07-04 19:58:43.335 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-07-04 19:58:43.346 +05:30 [DBG] Executing controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:58:43.349 +05:30 [DBG] Executed controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 19:58:43.352 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:58:43.362 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' using the name '' in request data ...
+2026-07-04 19:58:43.365 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-07-04 19:58:43.367 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:0000000D": started reading request body.
+2026-07-04 19:58:43.373 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:0000000D": done reading request body.
+2026-07-04 19:58:43.380 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'
+2026-07-04 19:58:43.383 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:58:43.437 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:58:43.445 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 19:58:43.447 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 19:58:43.453 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 19:58:43.467 +05:30 [DBG] Creating DbConnection.
+2026-07-04 19:58:43.468 +05:30 [DBG] Created DbConnection. (0ms).
+2026-07-04 19:58:43.473 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:43.484 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:43.485 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:58:43.486 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-07-04 19:58:43.493 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (7ms).
+2026-07-04 19:58:43.498 +05:30 [DBG] Executing DbCommand [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:58:43.517 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 19:58:43.634 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:58:43.644 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:43.651 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 16ms reading results.
+2026-07-04 19:58:43.666 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:43.668 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 19:58:44.244 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:58:44.248 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 19:58:44.250 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 19:58:44.251 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 19:58:44.256 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:44.265 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:44.266 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 19:58:44.269 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 19:58:44.277 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (10ms).
+2026-07-04 19:58:44.280 +05:30 [DBG] Executing DbCommand [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:58:44.306 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 19:58:44.313 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:44.315 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 2ms reading results.
+2026-07-04 19:58:44.318 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:44.328 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (10ms).
+2026-07-04 19:58:44.332 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 19:58:44.336 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 19:58:44.343 +05:30 [WRN] Failed login attempt for: admin@keerva.com
+2026-07-04 19:58:44.484 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-07-04 19:58:44.510 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-07-04 19:58:44.533 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-07-04 19:58:44.535 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-07-04 19:58:44.539 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-07-04 19:58:44.544 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'KeervaBotonics.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-04 19:58:44.546 +05:30 [INF] Executed action KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API) in 1200.0707ms
+2026-07-04 19:58:44.547 +05:30 [INF] Executed endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 19:58:44.548 +05:30 [INF] [c7ae734b-3bde-4562-abaa-90f6c5005268] Response: 401 - POST /api/auth/login
+2026-07-04 19:58:44.551 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 19:58:44.562 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 19:58:44.563 +05:30 [DBG] Disposed connection to database '' on server '' (0ms).
+2026-07-04 19:58:44.566 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7111/api/auth/login - 401 null application/json; charset=utf-8 1301.7295ms
+2026-07-04 19:59:36.266 +05:30 [DBG] Connection id "0HNMPR0JN7ENM" accepted.
+2026-07-04 19:59:36.269 +05:30 [DBG] Connection id "0HNMPR0JN7ENM" started.
+2026-07-04 19:59:36.274 +05:30 [DBG] Connection id "0HNMPR0JN7ENN" accepted.
+2026-07-04 19:59:36.276 +05:30 [DBG] Connection id "0HNMPR0JN7ENN" started.
+2026-07-04 19:59:36.288 +05:30 [DBG] Connection id "0HNMPR0JN7ENM" received FIN.
+2026-07-04 19:59:36.290 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 19:59:36.288 +05:30 [DBG] Connection id "0HNMPR0JN7ENN" received FIN.
+2026-07-04 19:59:36.295 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 19:59:36.300 +05:30 [DBG] Connection id "0HNMPR0JN7ENM" stopped.
+2026-07-04 19:59:36.305 +05:30 [DBG] Connection id "0HNMPR0JN7ENN" stopped.
+2026-07-04 19:59:36.306 +05:30 [DBG] Connection id "0HNMPR0JN7ENM" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 19:59:36.307 +05:30 [DBG] Connection id "0HNMPR0JN7ENN" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 20:00:33.138 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7111/api/auth/login - null null
+2026-07-04 20:00:33.155 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 20:00:33.157 +05:30 [DBG] Request matched endpoint '405 HTTP Method Not Supported'
+2026-07-04 20:00:33.158 +05:30 [INF] [b270d1fa-78a5-47f2-8103-f1d259eb875c] Incoming request: OPTIONS /api/auth/login from ::1
+2026-07-04 20:00:33.160 +05:30 [INF] [b270d1fa-78a5-47f2-8103-f1d259eb875c] Response: 200 - OPTIONS /api/auth/login
+2026-07-04 20:00:33.161 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7111/api/auth/login - 200 0 null 22.6338ms
+2026-07-04 20:00:33.170 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7111/api/auth/login - application/json 70
+2026-07-04 20:00:33.174 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 20:00:33.180 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)' with route pattern 'api/Auth/login' is valid for the request path '/api/auth/login'
+2026-07-04 20:00:33.191 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:00:33.193 +05:30 [INF] [87ee3133-8b09-4374-84cf-d38397d0746b] Incoming request: POST /api/auth/login from ::1
+2026-07-04 20:00:33.194 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-07-04 20:00:33.194 +05:30 [DBG] The request has an origin header: 'http://localhost:4300'.
+2026-07-04 20:00:33.195 +05:30 [INF] CORS policy execution successful.
+2026-07-04 20:00:33.205 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-07-04 20:00:33.206 +05:30 [INF] Executing endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:00:33.207 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[KeervaBotonics.API.DTOs.ApiResponse`1[System.Object]]] Login(KeervaBotonics.API.DTOs.Requests.LoginRequest) on controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API).
+2026-07-04 20:00:33.209 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-07-04 20:00:33.211 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-07-04 20:00:33.212 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-07-04 20:00:33.220 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-07-04 20:00:33.222 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-07-04 20:00:33.226 +05:30 [DBG] Executing controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 20:00:33.228 +05:30 [DBG] Executed controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 20:00:33.230 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 20:00:33.234 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' using the name '' in request data ...
+2026-07-04 20:00:33.237 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-07-04 20:00:33.239 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:00000011": started reading request body.
+2026-07-04 20:00:33.245 +05:30 [DBG] Connection id "0HNMPR0JN7ENL", Request id "0HNMPR0JN7ENL:00000011": done reading request body.
+2026-07-04 20:00:33.246 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'
+2026-07-04 20:00:33.252 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:00:33.253 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:00:33.255 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 20:00:33.258 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:00:33.261 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 20:00:33.269 +05:30 [DBG] Creating DbConnection.
+2026-07-04 20:00:33.271 +05:30 [DBG] Created DbConnection. (1ms).
+2026-07-04 20:00:33.273 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:33.275 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:33.277 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:00:33.279 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 20:00:33.283 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (5ms).
+2026-07-04 20:00:33.287 +05:30 [DBG] Executing DbCommand [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 20:00:33.304 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 20:00:33.309 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:00:33.310 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:33.312 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 4ms reading results.
+2026-07-04 20:00:33.320 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:33.323 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 20:00:33.790 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:00:33.794 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 20:00:33.796 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 20:00:33.803 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 20:00:33.806 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:33.808 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:33.809 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:00:33.810 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 20:00:33.811 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 20:00:33.815 +05:30 [DBG] Executing DbCommand [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 20:00:33.844 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 20:00:33.854 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:33.856 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 1ms reading results.
+2026-07-04 20:00:33.858 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:33.860 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 20:00:33.862 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:00:33.870 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 20:00:33.872 +05:30 [WRN] Failed login attempt for: admin@keerva.com
+2026-07-04 20:00:34.002 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-07-04 20:00:34.010 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-07-04 20:00:34.012 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-07-04 20:00:34.019 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-07-04 20:00:34.021 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-07-04 20:00:34.024 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'KeervaBotonics.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-04 20:00:34.027 +05:30 [INF] Executed action KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API) in 801.0746ms
+2026-07-04 20:00:34.030 +05:30 [INF] Executed endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:00:34.037 +05:30 [INF] [87ee3133-8b09-4374-84cf-d38397d0746b] Response: 401 - POST /api/auth/login
+2026-07-04 20:00:34.039 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 20:00:34.045 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:00:34.053 +05:30 [DBG] Disposed connection to database '' on server '' (7ms).
+2026-07-04 20:00:34.054 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7111/api/auth/login - 401 null application/json; charset=utf-8 884.4704ms
+2026-07-04 20:00:41.415 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger - null null
+2026-07-04 20:00:41.521 +05:30 [DBG] No candidates found for the request path '/swagger'
+2026-07-04 20:00:41.525 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:41.530 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger - 301 null null 115.7255ms
+2026-07-04 20:00:41.537 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.html - null null
+2026-07-04 20:00:41.547 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-07-04 20:00:41.549 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:41.554 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-07-04 20:00:41.558 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-07-04 20:00:41.560 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-07-04 20:00:41.563 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-07-04 20:00:41.567 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.html - 200 null text/html;charset=utf-8 29.3419ms
+2026-07-04 20:00:41.832 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - null null
+2026-07-04 20:00:41.862 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.css - null null
+2026-07-04 20:00:41.880 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - null null
+2026-07-04 20:00:42.055 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2026-07-04 20:00:42.162 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:42.135 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2026-07-04 20:00:42.175 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - 200 26499 text/css 344.548ms
+2026-07-04 20:00:42.195 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-04 20:00:42.187 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:42.069 +05:30 [DBG] No candidates found for the request path '/swagger/index.css'
+2026-07-04 20:00:42.285 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2026-07-04 20:00:42.370 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:42.369 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 489.3155ms
+2026-07-04 20:00:42.348 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:42.386 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 191.1623ms
+2026-07-04 20:00:42.431 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.js - null null
+2026-07-04 20:00:42.417 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.css - 200 152 text/css 555.0794ms
+2026-07-04 20:00:42.434 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-04 20:00:42.466 +05:30 [DBG] No candidates found for the request path '/swagger/index.js'
+2026-07-04 20:00:42.492 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:42.483 +05:30 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2026-07-04 20:00:42.500 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_vs/browserLink - null null
+2026-07-04 20:00:42.503 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.js - 200 null application/javascript;charset=utf-8 71.4392ms
+2026-07-04 20:00:42.515 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - 200 14941 application/javascript; charset=utf-8 81.3518ms
+2026-07-04 20:00:42.600 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_vs/browserLink - 200 null text/javascript; charset=UTF-8 99.7261ms
+2026-07-04 20:00:43.147 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - null null
+2026-07-04 20:00:43.149 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-07-04 20:00:43.150 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:43.235 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 88.0831ms
+2026-07-04 20:00:43.552 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/favicon-32x32.png - null null
+2026-07-04 20:00:43.560 +05:30 [DBG] No candidates found for the request path '/swagger/favicon-32x32.png'
+2026-07-04 20:00:43.561 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:00:43.566 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/favicon-32x32.png - 200 628 image/png 13.9863ms
+2026-07-04 20:05:05.838 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-07-04 20:05:08.313 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 20:05:08.347 +05:30 [DBG] Creating DbConnection.
+2026-07-04 20:05:08.466 +05:30 [DBG] Created DbConnection. (111ms).
+2026-07-04 20:05:08.484 +05:30 [DBG] Migrating using database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:08.507 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.189 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.202 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-07-04 20:05:09.226 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (13ms).
+2026-07-04 20:05:09.232 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (35ms).
+2026-07-04 20:05:09.247 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-04 20:05:09.333 +05:30 [INF] Executed DbCommand (69ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-04 20:05:09.339 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.363 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (15ms).
+2026-07-04 20:05:09.369 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-07-04 20:05:09.371 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (2ms).
+2026-07-04 20:05:09.373 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (3ms).
+2026-07-04 20:05:09.375 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.378 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.380 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-04 20:05:09.422 +05:30 [INF] Executed DbCommand (41ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-04 20:05:09.426 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.429 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 20:05:09.433 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.437 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.441 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-07-04 20:05:09.444 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (1ms).
+2026-07-04 20:05:09.445 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (4ms).
+2026-07-04 20:05:09.448 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-04 20:05:09.453 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-07-04 20:05:09.457 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.461 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (3ms).
+2026-07-04 20:05:09.465 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-07-04 20:05:09.468 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (2ms).
+2026-07-04 20:05:09.471 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (5ms).
+2026-07-04 20:05:09.473 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.474 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.476 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-04 20:05:09.479 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-07-04 20:05:09.481 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.483 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 20:05:09.502 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.504 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.505 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:05:09.507 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 20:05:09.509 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (3ms).
+2026-07-04 20:05:09.511 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-07-04 20:05:09.523 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-07-04 20:05:09.535 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.540 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 9ms reading results.
+2026-07-04 20:05:09.542 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:09.544 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-07-04 20:05:09.599 +05:30 [INF] No migrations were applied. The database is already up to date.
+2026-07-04 20:05:09.697 +05:30 [DBG] Compiling query expression: 
+'DbSet<AdminUser>()
+    .FirstOrDefault(u => u.Email == "admin@keerva.com")'
+2026-07-04 20:05:10.300 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<AdminUser>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: AdminUser.AdminUserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: AdminUser.CreatedAt (DateTime) Required, 1], [Property: AdminUser.Email (string) Required Index MaxLength(200), 2], [Property: AdminUser.FailedLoginAttempts (int) Required, 3], [Property: AdminUser.FullName (string) Required MaxLength(100), 4], [Property: AdminUser.IsActive (bool) Required, 5], [Property: AdminUser.LastLoginAt (DateTime?), 6], [Property: AdminUser.LockedUntil (DateTime?), 7], [Property: AdminUser.PasswordHash (string) Required MaxLength(500), 8], [Property: AdminUser.Role (string) Required MaxLength(20), 9], [Property: AdminUser.UpdatedAt (DateTime) Required, 10] }
+        SELECT TOP(1) a.AdminUserId, a.CreatedAt, a.Email, a.FailedLoginAttempts, a.FullName, a.IsActive, a.LastLoginAt, a.LockedUntil, a.PasswordHash, a.Role, a.UpdatedAt
+        FROM AdminUsers AS a
+        WHERE a.Email == N'admin@keerva.com'), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, AdminUser>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .SingleOrDefault()'
+2026-07-04 20:05:10.371 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:10.375 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:10.380 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:05:10.384 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (3ms).
+2026-07-04 20:05:10.387 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (7ms).
+2026-07-04 20:05:10.391 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-07-04 20:05:10.405 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-07-04 20:05:10.490 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:05:10.617 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:10.621 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 207ms reading results.
+2026-07-04 20:05:10.626 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:10.630 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (3ms).
+2026-07-04 20:05:12.512 +05:30 [DBG] Compiling query expression: 
+'DbSet<Category>()
+    .Any()'
+2026-07-04 20:05:12.535 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Categories AS c)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-07-04 20:05:12.568 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:12.574 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:12.578 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:05:12.581 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-07-04 20:05:12.586 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (7ms).
+2026-07-04 20:05:12.589 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-07-04 20:05:12.621 +05:30 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-07-04 20:05:12.626 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:12.628 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 2ms reading results.
+2026-07-04 20:05:12.631 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:12.633 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 20:05:12.639 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 20:05:12.647 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 20:05:12.686 +05:30 [DBG] The unchanged property 'AdminUser.FailedLoginAttempts' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-07-04 20:05:12.713 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:05:12.743 +05:30 [DBG] The unchanged property 'AdminUser.PasswordHash' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-07-04 20:05:12.755 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 20:05:12.904 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:12.908 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:12.916 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:05:12.920 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (3ms).
+2026-07-04 20:05:12.934 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (17ms).
+2026-07-04 20:05:12.945 +05:30 [DBG] Executing DbCommand [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [FailedLoginAttempts] = @p0, [PasswordHash] = @p1
+OUTPUT 1
+WHERE [AdminUserId] = @p2;
+2026-07-04 20:05:13.008 +05:30 [INF] Executed DbCommand (69ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [FailedLoginAttempts] = @p0, [PasswordHash] = @p1
+OUTPUT 1
+WHERE [AdminUserId] = @p2;
+2026-07-04 20:05:13.026 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:13.031 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 14ms reading results.
+2026-07-04 20:05:13.036 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:13.039 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-07-04 20:05:13.057 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:05:13.064 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 20:05:13.071 +05:30 [DBG] Compiling query expression: 
+'DbSet<Product>()
+    .Any()'
+2026-07-04 20:05:13.080 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Products AS p)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-07-04 20:05:13.087 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:13.090 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:13.094 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:05:13.098 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (3ms).
+2026-07-04 20:05:13.102 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (7ms).
+2026-07-04 20:05:13.105 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-07-04 20:05:13.118 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-07-04 20:05:13.126 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:13.131 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 5ms reading results.
+2026-07-04 20:05:13.137 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:13.142 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (4ms).
+2026-07-04 20:05:13.147 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 20:05:13.150 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 20:05:13.154 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 20:05:13.157 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 0 entities written to the database.
+2026-07-04 20:05:13.166 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 20:05:13.175 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:13.183 +05:30 [DBG] Disposed connection to database '' on server '' (8ms).
+2026-07-04 20:05:13.360 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-07-04 20:05:13.644 +05:30 [DBG] Hosting starting
+2026-07-04 20:05:13.691 +05:30 [INF] User profile is available. Using 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-04 20:05:13.740 +05:30 [DBG] Reading data from file 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys\key-9e4db145-f5fb-48f2-91f2-b9b336de4946.xml'.
+2026-07-04 20:05:13.778 +05:30 [DBG] Found key {9e4db145-f5fb-48f2-91f2-b9b336de4946}.
+2026-07-04 20:05:13.834 +05:30 [DBG] Considering key {9e4db145-f5fb-48f2-91f2-b9b336de4946} with expiration date 2026-09-19 13:10:28Z as default key.
+2026-07-04 20:05:13.850 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-07-04 20:05:13.856 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-07-04 20:05:13.864 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-07-04 20:05:13.877 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-07-04 20:05:13.885 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-07-04 20:05:13.895 +05:30 [DBG] Using key {9e4db145-f5fb-48f2-91f2-b9b336de4946} as the default key.
+2026-07-04 20:05:13.906 +05:30 [DBG] Key ring with default key {9e4db145-f5fb-48f2-91f2-b9b336de4946} was loaded during application startup.
+2026-07-04 20:05:13.934 +05:30 [DBG] Middleware loaded
+2026-07-04 20:05:13.942 +05:30 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (14941 B).
+2026-07-04 20:05:13.947 +05:30 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2026-07-04 20:05:14.120 +05:30 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2026-07-04 20:05:14.238 +05:30 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2026-07-04 20:05:14.402 +05:30 [DBG] Connection id "0HNMPR5QVV0Q2" received FIN.
+2026-07-04 20:05:14.406 +05:30 [INF] Now listening on: https://localhost:7111
+2026-07-04 20:05:14.410 +05:30 [INF] Now listening on: http://localhost:5016
+2026-07-04 20:05:14.432 +05:30 [DBG] Loaded hosting startup assembly KeervaBotonics.API
+2026-07-04 20:05:14.439 +05:30 [DBG] Connection id "0HNMPR5QVV0Q2" accepted.
+2026-07-04 20:05:14.442 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-07-04 20:05:14.446 +05:30 [DBG] Connection id "0HNMPR5QVV0Q2" started.
+2026-07-04 20:05:14.449 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-07-04 20:05:14.453 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-07-04 20:05:14.646 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 20:05:14.831 +05:30 [DBG] Connection id "0HNMPR5QVV0Q2" stopped.
+2026-07-04 20:05:15.152 +05:30 [DBG] Connection id "0HNMPR5QVV0Q3" accepted.
+2026-07-04 20:05:15.203 +05:30 [DBG] Connection id "0HNMPR5QVV0Q3" started.
+2026-07-04 20:05:15.211 +05:30 [DBG] Connection id "0HNMPR5QVV0Q2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 20:05:15.361 +05:30 [DBG] Connection id "0HNMPR5QVV0Q3" received FIN.
+2026-07-04 20:05:15.373 +05:30 [DBG] Connection id "0HNMPR5QVV0Q4" accepted.
+2026-07-04 20:05:15.416 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 20:05:15.420 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-04 20:05:15.417 +05:30 [DBG] Connection id "0HNMPR5QVV0Q4" started.
+2026-07-04 20:05:15.443 +05:30 [INF] Hosting environment: Development
+2026-07-04 20:05:15.444 +05:30 [DBG] Connection id "0HNMPR5QVV0Q3" stopped.
+2026-07-04 20:05:15.448 +05:30 [INF] Content root path: D:\Keerva\KeervaBotonics.API
+2026-07-04 20:05:15.450 +05:30 [DBG] Connection id "0HNMPR5QVV0Q3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 20:05:15.453 +05:30 [DBG] Hosting started
+2026-07-04 20:05:15.473 +05:30 [DBG] Connection 0HNMPR5QVV0Q4 established using the following protocol: "Tls13"
+2026-07-04 20:05:15.732 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger - null null
+2026-07-04 20:05:16.201 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-07-04 20:05:16.361 +05:30 [DBG] No candidates found for the request path '/swagger'
+2026-07-04 20:05:16.371 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:05:16.417 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger - 301 null null 740.163ms
+2026-07-04 20:05:16.439 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.html - null null
+2026-07-04 20:05:16.458 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-07-04 20:05:16.461 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:05:16.702 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-07-04 20:05:16.725 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-07-04 20:05:16.767 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-07-04 20:05:16.776 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-07-04 20:05:16.784 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.html - 200 null text/html;charset=utf-8 345.3096ms
+2026-07-04 20:05:16.787 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.css - null null
+2026-07-04 20:05:16.787 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - null null
+2026-07-04 20:05:16.785 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - null null
+2026-07-04 20:05:16.794 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - null null
+2026-07-04 20:05:16.802 +05:30 [DBG] No candidates found for the request path '/swagger/index.css'
+2026-07-04 20:05:16.918 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2026-07-04 20:05:16.948 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2026-07-04 20:05:16.978 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2026-07-04 20:05:16.980 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:05:16.981 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:05:16.983 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:05:16.984 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:05:17.032 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.css - 200 152 text/css 245.1923ms
+2026-07-04 20:05:17.080 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.js - null null
+2026-07-04 20:05:17.080 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-04 20:05:17.084 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_vs/browserLink - null null
+2026-07-04 20:05:17.094 +05:30 [DBG] No candidates found for the request path '/swagger/index.js'
+2026-07-04 20:05:17.134 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:05:17.137 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - 200 26499 text/css 351.5106ms
+2026-07-04 20:05:17.140 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.js - 200 null application/javascript;charset=utf-8 60.5295ms
+2026-07-04 20:05:17.143 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 349.6547ms
+2026-07-04 20:05:17.174 +05:30 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2026-07-04 20:05:17.201 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - 200 14941 application/javascript; charset=utf-8 121.1725ms
+2026-07-04 20:05:17.202 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 415.0407ms
+2026-07-04 20:05:17.268 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_vs/browserLink - 200 null text/javascript; charset=UTF-8 183.4604ms
+2026-07-04 20:05:17.560 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - null null
+2026-07-04 20:05:17.646 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-07-04 20:05:17.653 +05:30 [DBG] Request did not match any endpoints
+2026-07-04 20:05:17.755 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 196.4623ms
+2026-07-04 20:05:21.589 +05:30 [DBG] Connection id "0HNMPR5QVV0Q5" accepted.
+2026-07-04 20:05:21.593 +05:30 [DBG] Connection id "0HNMPR5QVV0Q5" started.
+2026-07-04 20:05:21.607 +05:30 [DBG] Connection id "0HNMPR5QVV0Q5" received FIN.
+2026-07-04 20:05:21.610 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-07-04 20:05:21.611 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6" accepted.
+2026-07-04 20:05:21.625 +05:30 [DBG] Connection id "0HNMPR5QVV0Q5" stopped.
+2026-07-04 20:05:21.626 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6" started.
+2026-07-04 20:05:21.629 +05:30 [DBG] Connection id "0HNMPR5QVV0Q5" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 20:05:21.643 +05:30 [DBG] Connection 0HNMPR5QVV0Q6 established using the following protocol: "Tls13"
+2026-07-04 20:05:21.653 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7111/api/auth/login - null null
+2026-07-04 20:05:21.679 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 20:05:21.685 +05:30 [DBG] Request matched endpoint '405 HTTP Method Not Supported'
+2026-07-04 20:05:21.705 +05:30 [INF] [1773e100-185c-4e28-958a-4d85075e71f6] Incoming request: OPTIONS /api/auth/login from ::1
+2026-07-04 20:05:21.719 +05:30 [INF] [1773e100-185c-4e28-958a-4d85075e71f6] Response: 200 - OPTIONS /api/auth/login
+2026-07-04 20:05:21.733 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7111/api/auth/login - 200 0 null 80.2552ms
+2026-07-04 20:05:21.740 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7111/api/auth/login - application/json 70
+2026-07-04 20:05:21.758 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 20:05:21.769 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)' with route pattern 'api/Auth/login' is valid for the request path '/api/auth/login'
+2026-07-04 20:05:21.775 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:05:21.778 +05:30 [INF] [53dbac86-3c04-4f1c-abda-c2f2e3a8823e] Incoming request: POST /api/auth/login from ::1
+2026-07-04 20:05:21.783 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-07-04 20:05:21.788 +05:30 [DBG] The request has an origin header: 'http://localhost:4300'.
+2026-07-04 20:05:21.792 +05:30 [INF] CORS policy execution successful.
+2026-07-04 20:05:21.934 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-07-04 20:05:21.956 +05:30 [INF] Executing endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:05:22.048 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[KeervaBotonics.API.DTOs.ApiResponse`1[System.Object]]] Login(KeervaBotonics.API.DTOs.Requests.LoginRequest) on controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API).
+2026-07-04 20:05:22.059 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-07-04 20:05:22.065 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-07-04 20:05:22.070 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-07-04 20:05:22.076 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-07-04 20:05:22.080 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-07-04 20:05:22.089 +05:30 [DBG] Executing controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 20:05:22.096 +05:30 [DBG] Executed controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 20:05:22.129 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 20:05:22.142 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' using the name '' in request data ...
+2026-07-04 20:05:22.151 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-07-04 20:05:22.185 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6", Request id "0HNMPR5QVV0Q6:00000003": started reading request body.
+2026-07-04 20:05:22.192 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6", Request id "0HNMPR5QVV0Q6:00000003": done reading request body.
+2026-07-04 20:05:22.207 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'
+2026-07-04 20:05:22.212 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:05:22.216 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:05:22.220 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 20:05:22.249 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:05:22.305 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 20:05:22.321 +05:30 [DBG] Compiling query expression: 
+'DbSet<AdminUser>()
+    .FirstOrDefault(u => u.Email == __request_Email_0 && u.IsActive)'
+2026-07-04 20:05:22.350 +05:30 [DBG] Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<AdminUser>(
+    asyncEnumerable: new SingleQueryingEnumerable<AdminUser>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: AdminUser.AdminUserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: AdminUser.CreatedAt (DateTime) Required, 1], [Property: AdminUser.Email (string) Required Index MaxLength(200), 2], [Property: AdminUser.FailedLoginAttempts (int) Required, 3], [Property: AdminUser.FullName (string) Required MaxLength(100), 4], [Property: AdminUser.IsActive (bool) Required, 5], [Property: AdminUser.LastLoginAt (DateTime?), 6], [Property: AdminUser.LockedUntil (DateTime?), 7], [Property: AdminUser.PasswordHash (string) Required MaxLength(500), 8], [Property: AdminUser.Role (string) Required MaxLength(20), 9], [Property: AdminUser.UpdatedAt (DateTime) Required, 10] }
+            SELECT TOP(1) a.AdminUserId, a.CreatedAt, a.Email, a.FailedLoginAttempts, a.FullName, a.IsActive, a.LastLoginAt, a.LockedUntil, a.PasswordHash, a.Role, a.UpdatedAt
+            FROM AdminUsers AS a
+            WHERE (a.Email == @__request_Email_0) && a.IsActive), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, AdminUser>, 
+        KeervaBotonics.API.Data.AppDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+2026-07-04 20:05:22.437 +05:30 [DBG] Creating DbConnection.
+2026-07-04 20:05:22.443 +05:30 [DBG] Created DbConnection. (6ms).
+2026-07-04 20:05:22.453 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:22.485 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:22.491 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:05:22.497 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (5ms).
+2026-07-04 20:05:22.503 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (11ms).
+2026-07-04 20:05:22.508 +05:30 [DBG] Executing DbCommand [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 20:05:22.595 +05:30 [INF] Executed DbCommand (88ms) [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 20:05:22.627 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:05:22.644 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:22.649 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 45ms reading results.
+2026-07-04 20:05:22.658 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:22.665 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (5ms).
+2026-07-04 20:05:23.935 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:05:23.944 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 20:05:23.949 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 20:05:23.951 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 20:05:23.999 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:24.004 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:24.013 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:05:24.015 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-07-04 20:05:24.019 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (6ms).
+2026-07-04 20:05:24.023 +05:30 [DBG] Executing DbCommand [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 20:05:24.074 +05:30 [INF] Executed DbCommand (52ms) [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 20:05:24.095 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:24.099 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 17ms reading results.
+2026-07-04 20:05:24.106 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:24.110 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (4ms).
+2026-07-04 20:05:24.118 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:05:24.126 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 20:05:24.130 +05:30 [WRN] Failed login attempt for: admin@keerva.com
+2026-07-04 20:05:24.386 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-07-04 20:05:24.403 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-07-04 20:05:24.407 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-07-04 20:05:24.411 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-07-04 20:05:24.417 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-07-04 20:05:24.422 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'KeervaBotonics.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-04 20:05:24.452 +05:30 [INF] Executed action KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API) in 2357.1362ms
+2026-07-04 20:05:24.457 +05:30 [INF] Executed endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:05:24.464 +05:30 [INF] [53dbac86-3c04-4f1c-abda-c2f2e3a8823e] Response: 401 - POST /api/auth/login
+2026-07-04 20:05:24.472 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 20:05:24.492 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:05:24.509 +05:30 [DBG] Disposed connection to database '' on server '' (17ms).
+2026-07-04 20:05:24.518 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7111/api/auth/login - 401 null application/json; charset=utf-8 2778.2379ms
+2026-07-04 20:05:59.503 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7111/api/auth/login - null null
+2026-07-04 20:05:59.519 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 20:05:59.521 +05:30 [DBG] Request matched endpoint '405 HTTP Method Not Supported'
+2026-07-04 20:05:59.533 +05:30 [INF] [d27560f1-9d25-4418-a2de-53c4730491dd] Incoming request: OPTIONS /api/auth/login from ::1
+2026-07-04 20:05:59.535 +05:30 [INF] [d27560f1-9d25-4418-a2de-53c4730491dd] Response: 200 - OPTIONS /api/auth/login
+2026-07-04 20:05:59.542 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7111/api/auth/login - 200 0 null 40.6631ms
+2026-07-04 20:05:59.596 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7111/api/auth/login - application/json 70
+2026-07-04 20:05:59.672 +05:30 [DBG] 1 candidate(s) found for the request path '/api/auth/login'
+2026-07-04 20:05:59.677 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)' with route pattern 'api/Auth/login' is valid for the request path '/api/auth/login'
+2026-07-04 20:05:59.680 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:05:59.683 +05:30 [INF] [d0ef775c-d681-4244-b583-6b2f276a7996] Incoming request: POST /api/auth/login from ::1
+2026-07-04 20:05:59.684 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-07-04 20:05:59.689 +05:30 [DBG] The request has an origin header: 'http://localhost:4300'.
+2026-07-04 20:05:59.691 +05:30 [INF] CORS policy execution successful.
+2026-07-04 20:05:59.699 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-07-04 20:05:59.703 +05:30 [INF] Executing endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:05:59.706 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[KeervaBotonics.API.DTOs.ApiResponse`1[System.Object]]] Login(KeervaBotonics.API.DTOs.Requests.LoginRequest) on controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API).
+2026-07-04 20:05:59.723 +05:30 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-07-04 20:05:59.726 +05:30 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-07-04 20:05:59.742 +05:30 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-07-04 20:05:59.756 +05:30 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-07-04 20:05:59.759 +05:30 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-07-04 20:05:59.776 +05:30 [DBG] Executing controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 20:05:59.803 +05:30 [DBG] Executed controller factory for controller KeervaBotonics.API.Controllers.AuthController (KeervaBotonics.API)
+2026-07-04 20:05:59.810 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 20:05:59.821 +05:30 [DBG] Attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' using the name '' in request data ...
+2026-07-04 20:05:59.824 +05:30 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-07-04 20:05:59.827 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6", Request id "0HNMPR5QVV0Q6:00000007": started reading request body.
+2026-07-04 20:05:59.841 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6", Request id "0HNMPR5QVV0Q6:00000007": done reading request body.
+2026-07-04 20:05:59.854 +05:30 [DBG] JSON input formatter succeeded, deserializing to type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'
+2026-07-04 20:05:59.856 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:05:59.859 +05:30 [DBG] Done attempting to bind parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:06:00.000 +05:30 [DBG] Attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest' ...
+2026-07-04 20:06:00.245 +05:30 [DBG] Done attempting to validate the bound parameter 'request' of type 'KeervaBotonics.API.DTOs.Requests.LoginRequest'.
+2026-07-04 20:06:00.559 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-07-04 20:06:00.580 +05:30 [DBG] Creating DbConnection.
+2026-07-04 20:06:00.581 +05:30 [DBG] Created DbConnection. (1ms).
+2026-07-04 20:06:00.591 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:00.596 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:00.600 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:06:00.607 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (8ms).
+2026-07-04 20:06:00.611 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (11ms).
+2026-07-04 20:06:00.617 +05:30 [DBG] Executing DbCommand [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 20:06:00.681 +05:30 [INF] Executed DbCommand (64ms) [Parameters=[@__request_Email_0='?' (Size = 200)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = @__request_Email_0 AND [a].[IsActive] = CAST(1 AS bit)
+2026-07-04 20:06:00.689 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:06:00.759 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:00.762 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 75ms reading results.
+2026-07-04 20:06:00.771 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:00.775 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (4ms).
+2026-07-04 20:06:02.726 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:06:02.737 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-07-04 20:06:02.921 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-07-04 20:06:03.116 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-07-04 20:06:03.269 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:03.354 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:03.359 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-07-04 20:06:03.363 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (3ms).
+2026-07-04 20:06:03.396 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (36ms).
+2026-07-04 20:06:03.434 +05:30 [DBG] Executing DbCommand [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 20:06:03.509 +05:30 [INF] Executed DbCommand (76ms) [Parameters=[@p10='?' (DbType = Int32), @p0='?' (DbType = DateTime2), @p1='?' (Size = 200), @p2='?' (DbType = Int32), @p3='?' (Size = 100), @p4='?' (DbType = Boolean), @p5='?' (DbType = DateTime2), @p6='?' (DbType = DateTime2), @p7='?' (Size = 500), @p8='?' (Size = 20), @p9='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [CreatedAt] = @p0, [Email] = @p1, [FailedLoginAttempts] = @p2, [FullName] = @p3, [IsActive] = @p4, [LastLoginAt] = @p5, [LockedUntil] = @p6, [PasswordHash] = @p7, [Role] = @p8, [UpdatedAt] = @p9
+OUTPUT 1
+WHERE [AdminUserId] = @p10;
+2026-07-04 20:06:03.597 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:03.758 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 161ms reading results.
+2026-07-04 20:06:03.849 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:04.041 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (192ms).
+2026-07-04 20:06:04.051 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-07-04 20:06:04.074 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-07-04 20:06:04.078 +05:30 [WRN] Failed login attempt for: admin@keerva.com
+2026-07-04 20:06:04.406 +05:30 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-07-04 20:06:04.481 +05:30 [DBG] No information found on request to perform content negotiation.
+2026-07-04 20:06:04.491 +05:30 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-07-04 20:06:04.494 +05:30 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-07-04 20:06:04.499 +05:30 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-07-04 20:06:04.504 +05:30 [INF] Executing UnauthorizedObjectResult, writing value of type 'KeervaBotonics.API.DTOs.ApiResponse`1[[System.Object, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-07-04 20:06:04.509 +05:30 [INF] Executed action KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API) in 4732.2726ms
+2026-07-04 20:06:04.513 +05:30 [INF] Executed endpoint 'KeervaBotonics.API.Controllers.AuthController.Login (KeervaBotonics.API)'
+2026-07-04 20:06:04.517 +05:30 [INF] [d0ef775c-d681-4244-b583-6b2f276a7996] Response: 401 - POST /api/auth/login
+2026-07-04 20:06:04.522 +05:30 [DBG] 'AppDbContext' disposed.
+2026-07-04 20:06:04.548 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-07-04 20:06:04.551 +05:30 [DBG] Disposed connection to database '' on server '' (3ms).
+2026-07-04 20:06:04.556 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7111/api/auth/login - 401 null application/json; charset=utf-8 4963.0882ms
+2026-07-04 20:06:08.314 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6" received FIN.
+2026-07-04 20:06:08.327 +05:30 [DBG] Connection id "0HNMPR5QVV0Q4" received FIN.
+2026-07-04 20:06:09.399 +05:30 [DBG] Connection id "0HNMPR5QVV0Q4" is closed. The last processed stream ID was 19.
+2026-07-04 20:06:09.399 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6" is closed. The last processed stream ID was 7.
+2026-07-04 20:06:09.427 +05:30 [DBG] The connection queue processing loop for 0HNMPR5QVV0Q6 completed.
+2026-07-04 20:06:09.427 +05:30 [DBG] The connection queue processing loop for 0HNMPR5QVV0Q4 completed.
+2026-07-04 20:06:09.463 +05:30 [DBG] Connection id "0HNMPR5QVV0Q4" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 20:06:09.637 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-07-04 20:06:09.675 +05:30 [DBG] Connection id "0HNMPR5QVV0Q6" stopped.
+2026-07-04 20:06:09.686 +05:30 [DBG] Connection id "0HNMPR5QVV0Q4" stopped.

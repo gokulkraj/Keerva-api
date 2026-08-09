@@ -1,0 +1,26 @@
+2026-06-21 21:49:41.393 +05:30 [DBG] Connection id "0HNMFJQQD7LT5" received FIN.
+2026-06-21 21:49:41.532 +05:30 [DBG] Connection id "0HNMFJQQD7LT0" disconnecting.
+2026-06-21 21:49:41.463 +05:30 [DBG] Connection id "0HNMFJQQD7LSV" disconnecting.
+2026-06-21 21:49:41.568 +05:30 [DBG] Connection id "0HNMFJQQD7LT3" disconnecting.
+2026-06-21 21:49:41.443 +05:30 [DBG] Connection id "0HNMFJQQD7LT7" received FIN.
+2026-06-22 02:15:09.377 +05:30 [DBG] Connection id "0HNMFJQQD7LT5" disconnecting.
+2026-06-22 02:15:09.739 +05:30 [DBG] Connection id "0HNMFJQQD7LT6" disconnecting.
+2026-06-22 02:15:12.088 +05:30 [DBG] Connection id "0HNMFJQQD7LT0" stopped.
+2026-06-22 02:15:12.117 +05:30 [DBG] Connection id "0HNMFJQQD7LT9", Request id "0HNMFJQQD7LT9:00000003": the connection was closed because the response was not read by the client at the specified minimum data rate.
+2026-06-22 02:15:12.474 +05:30 [DBG] Connection id "0HNMFJQQD7LSV" stopped.
+2026-06-22 02:15:14.086 +05:30 [DBG] Connection id "0HNMFJQQD7LT3" stopped.
+2026-06-22 02:15:15.032 +05:30 [DBG] Connection id "0HNMFJQQD7LT7" disconnecting.
+2026-06-22 02:15:15.065 +05:30 [DBG] Connection id "0HNMFJQQD7LT5" stopped.
+2026-06-22 02:15:15.066 +05:30 [DBG] Connection id "0HNMFJQQD7LT6" stopped.
+2026-06-22 02:15:15.251 +05:30 [DBG] Connection id "0HNMFJQQD7LT8" disconnecting.
+2026-06-22 02:15:15.386 +05:30 [DBG] Connection id "0HNMFJQQD7LT9" sending RST because: "The connection was timed out by the server because the response was not read by the client at the specified minimum data rate."
+2026-06-22 02:15:16.091 +05:30 [DBG] Connection id "0HNMFJQQD7LT7" stopped.
+2026-06-22 02:15:16.110 +05:30 [DBG] Connection id "0HNMFJQQD7LT0" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-06-22 02:15:16.145 +05:30 [DBG] Connection id "0HNMFJQQD7LT8" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-06-22 02:15:16.201 +05:30 [DBG] Connection id "0HNMFJQQD7LT5" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-06-22 02:15:16.209 +05:30 [DBG] Connection id "0HNMFJQQD7LSV" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-06-22 02:15:16.245 +05:30 [DBG] Connection id "0HNMFJQQD7LT6" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-06-22 02:15:16.255 +05:30 [WRN] As of ""2026-06-21T20:45:16.2032707+00:00"", the heartbeat has been running for ""00:00:04.1334729"" which is longer than ""00:00:01"". This could be caused by thread pool starvation.
+2026-06-22 02:15:16.274 +05:30 [DBG] Connection id "0HNMFJQQD7LT8" stopped.
+2026-06-22 02:15:16.304 +05:30 [DBG] Connection id "0HNMFJQQD7LT3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-06-22 02:15:16.732 +05:30 [DBG] Connection id "0HNMFJQQD7LT7" sending FIN because: "The Socket transport's send loop completed gracefully."

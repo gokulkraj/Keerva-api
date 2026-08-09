@@ -1,0 +1,397 @@
+using Microsoft.EntityFrameworkCore;
+using System.Text.Json;
+using KeervaBotonics.API.Data;
+using KeervaBotonics.API.Models;
+using KeervaBotonics.API.DTOs;
+using KeervaBotonics.API.DTOs.Requests;
+using KeervaBotonics.API.DTOs.Responses;
+using KeervaBotonics.API.Helpers;
+using KeervaBotonics.API.Services.Interfaces;
+
+namespace KeervaBotonics.API.Services
+{
+    public class OrderService : IOrderService
+    {
+        private readonly AppDbContext _context;
+        private readonly ILogger<OrderService> _logger;
+        private readonly IEmailService _emailService;
+        private readonly IWhatsAppService _whatsAppService;
+
+        public OrderService(AppDbContext context, ILogger<OrderService> logger, IEmailService emailService, IWhatsAppService whatsAppService)
+        {
+            _context = context;
+            _logger = logger;
+            _emailService = emailService;
+            _whatsAppService = whatsAppService;
+        }
+
+        public async Task<OrderDto> PlaceOrderAsync(PlaceOrderRequest request)
+        {
+            // Validate all products exist and are available
+            var productIds = request.Items.Select(i => i.ProductId).ToList();
+            var products = await _context.Products
+                .Where(p => productIds.Contains(p.ProductId))
+                .ToListAsync();
+
+            foreach (var item in request.Items)
+            {
+                var product = products.FirstOrDefault(p => p.ProductId == item.ProductId);
+                if (product == null)
+                    throw new InvalidOperationException($"Product with ID {item.ProductId} not found");
+
+                if (!product.IsActive || product.IsDeleted)
+                    throw new InvalidOperationException($"Product {product.Name} is not available");
+
+                if (product.StockQuantity > 0 && item.Quantity > product.StockQuantity)
+                    throw new InvalidOperationException($"Insufficient stock for {product.Name}");
+            }
+
+            // Find or create customer
+            var customer = await _context.Customers.FirstOrDefaultAsync(c => c.PhoneNumber == request.Customer.PhoneNumber);
+            
+            if (customer != null)
+            {
+                // Update customer with latest details
+                customer.FullName = request.Customer.FullName;
+                customer.Email = request.Customer.Email;
+                customer.AddressLine1 = request.Customer.AddressLine1;
+                customer.AddressLine2 = request.Customer.AddressLine2;
+                customer.City = request.Customer.City;
+                customer.State = request.Customer.State;
+                customer.Pincode = request.Customer.Pincode;
+                customer.UpdatedAt = DateTime.UtcNow;
+                _context.Customers.Update(customer);
+            }
+            else
+            {
+                customer = new Customer
+                {
+                    FullName = request.Customer.FullName,
+                    PhoneNumber = request.Customer.PhoneNumber,
+                    Email = request.Customer.Email,
+                    AddressLine1 = request.Customer.AddressLine1,
+                    AddressLine2 = request.Customer.AddressLine2,
+                    City = request.Customer.City,
+                    State = request.Customer.State,
+                    Pincode = request.Customer.Pincode
+                };
+                _context.Customers.Add(customer);
+            }
+
+            await _context.SaveChangesAsync();
+
+            // Create order
+            decimal totalAmount = 0;
+            var orderItems = new List<OrderItem>();
+
+            foreach (var item in request.Items)
+            {
+                var product = products.First(p => p.ProductId == item.ProductId);
+                var lineTotal = product.Price * item.Quantity;
+                totalAmount += lineTotal;
+
+                orderItems.Add(new OrderItem
+                {
+                    ProductId = item.ProductId,
+                    ProductNameSnapshot = product.Name,
+                    UnitPrice = product.Price,
+                    Quantity = item.Quantity,
+                    LineTotal = lineTotal
+                });
+            }
+
+            // Generate order number
+            var lastOrder = await _context.Orders
+                .Where(o => o.OrderedAt.Year == DateTime.UtcNow.Year)
+                .OrderByDescending(o => o.OrderId)
+                .FirstOrDefaultAsync();
+
+            var sequenceNumber = (lastOrder == null ? 1 : int.Parse(lastOrder.OrderNumber.Substring(8)) + 1);
+            var orderNumber = OrderNumberGenerator.GenerateOrderNumber(sequenceNumber);
+
+            // Snapshot address as JSON
+            var addressSnapshot = JsonSerializer.Serialize(new
+            {
+                request.Customer.AddressLine1,
+                request.Customer.AddressLine2,
+                request.Customer.City,
+                request.Customer.State,
+                request.Customer.Pincode
+            });
+
+            var order = new Order
+            {
+                OrderNumber = orderNumber,
+                CustomerId = customer.CustomerId,
+                TotalAmount = totalAmount,
+                Status = OrderStatus.New,
+                DeliveryAddressSnapshot = addressSnapshot,
+                OrderItems = orderItems
+            };
+
+            _context.Orders.Add(order);
+            await _context.SaveChangesAsync();
+
+            // Log status change
+            var statusLog = new OrderStatusLog
+            {
+                OrderId = order.OrderId,
+                FromStatus = null,
+                ToStatus = OrderStatus.New,
+                ChangedBy = "System",
+                Notes = "Order created"
+            };
+
+            _context.OrderStatusLogs.Add(statusLog);
+            await _context.SaveChangesAsync();
+
+            _logger.LogInformation($"Order placed: {orderNumber} for customer {customer.FullName}");
+
+            // Send notifications (fire and forget - don't wait for them)
+            var itemsDescription = orderItems.Select(oi => $"{oi.ProductNameSnapshot} x{oi.Quantity}").ToList();
+            
+            #pragma warning disable CS4014 // Because this call is not awaited, execution of the current method continues before the call is completed
+            if (!string.IsNullOrWhiteSpace(customer.Email))
+            {
+                _emailService.SendOrderConfirmationAsync(customer.Email, customer.FullName, orderNumber, totalAmount, itemsDescription);
+            }
+
+            if (!string.IsNullOrWhiteSpace(customer.PhoneNumber))
+            {
+                _whatsAppService.SendOrderNotificationAsync(customer.PhoneNumber, customer.FullName, orderNumber, totalAmount, itemsDescription);
+            }
+            #pragma warning restore CS4014 // Because this call is not awaited, execution of the current method continues before the call is completed
+
+            return await GetOrderByIdAsync(order.OrderId) ?? throw new InvalidOperationException("Failed to retrieve created order");
+        }
+
+        public async Task<PaginatedResponse<OrderSummaryDto>> GetOrdersAsync(int page = 1, int pageSize = 20, string? status = null, DateTime? fromDate = null, DateTime? toDate = null, string? search = null)
+        {
+            var query = _context.Orders
+                .Include(o => o.Customer)
+                .AsQueryable();
+
+            if (!string.IsNullOrEmpty(status) && Enum.TryParse<OrderStatus>(status, true, out var orderStatus))
+                query = query.Where(o => o.Status == orderStatus);
+
+            if (fromDate.HasValue)
+                query = query.Where(o => o.OrderedAt >= fromDate);
+
+            if (toDate.HasValue)
+                query = query.Where(o => o.OrderedAt <= toDate);
+
+            if (!string.IsNullOrEmpty(search))
+                query = query.Where(o => o.OrderNumber.Contains(search) || 
+                                       o.Customer!.FullName.ToLower().Contains(search.ToLower()) ||
+                                       o.Customer.PhoneNumber.Contains(search));
+
+            var totalCount = await query.CountAsync();
+            var orders = await query
+                .OrderByDescending(o => o.OrderedAt)
+                .Skip((page - 1) * pageSize)
+                .Take(pageSize)
+                .Include(o => o.OrderItems)
+                .ToListAsync();
+
+            var dtos = orders.Select(o => new OrderSummaryDto
+            {
+                OrderId = o.OrderId,
+                OrderNumber = o.OrderNumber,
+                CustomerName = o.Customer!.FullName,
+                PhoneNumber = o.Customer.PhoneNumber,
+                Email = o.Customer.Email,
+                TotalAmount = o.TotalAmount,
+                Status = o.Status.ToString(),
+                StatusDisplay = GetStatusDisplay(o.Status),
+                ItemCount = o.OrderItems.Count,
+                OrderedAt = o.OrderedAt,
+                DeliveredAt = o.DeliveredAt,
+                TrackingNumber = o.TrackingNumber,
+                Courier = o.Courier
+            }).ToList();
+
+            return new PaginatedResponse<OrderSummaryDto>
+            {
+                Items = dtos,
+                TotalCount = totalCount,
+                Page = page,
+                PageSize = pageSize,
+                TotalPages = (int)Math.Ceiling((double)totalCount / pageSize)
+            };
+        }
+
+        public async Task<object> GetOrderSummaryAsync()
+        {
+            var today = DateTime.UtcNow.Date;
+            var totalOrders = await _context.Orders.CountAsync();
+            var newCount = await _context.Orders.CountAsync(o => o.Status == OrderStatus.New);
+            var inProgressCount = await _context.Orders.CountAsync(o => o.Status != OrderStatus.Delivered && o.Status != OrderStatus.Cancelled && o.Status != OrderStatus.Returned);
+            var deliveredTodayCount = await _context.Orders.CountAsync(o => o.Status == OrderStatus.Delivered && o.DeliveredAt != null && o.DeliveredAt.Value.Date == today);
+            var cancelledCount = await _context.Orders.CountAsync(o => o.Status == OrderStatus.Cancelled);
+
+            return new
+            {
+                totalOrders,
+                newCount,
+                inProgressCount,
+                deliveredTodayCount,
+                cancelledCount
+            };
+        }
+
+        public async Task<OrderDto?> GetOrderByIdAsync(int id)
+        {
+            var order = await _context.Orders
+                .Include(o => o.Customer)
+                .Include(o => o.OrderItems)
+                .Include(o => o.StatusLogs)
+                .FirstOrDefaultAsync(o => o.OrderId == id);
+
+            if (order == null) return null;
+
+            return new OrderDto
+            {
+                OrderId = order.OrderId,
+                OrderNumber = order.OrderNumber,
+                TotalAmount = order.TotalAmount,
+                Status = order.Status.ToString(),
+                StatusDisplay = GetStatusDisplay(order.Status),
+                OrderedAt = order.OrderedAt,
+                DeliveredAt = order.DeliveredAt,
+                DeliveryProofNote = order.DeliveryProofNote,
+                TrackingNumber = order.TrackingNumber,
+                Courier = order.Courier,
+                CancelReason = order.CancelReason,
+                Customer = new CustomerOrderDto
+                {
+                    CustomerId = order.Customer!.CustomerId,
+                    FullName = order.Customer.FullName,
+                    PhoneNumber = order.Customer.PhoneNumber,
+                    Email = order.Customer.Email,
+                    AddressLine1 = order.Customer.AddressLine1,
+                    AddressLine2 = order.Customer.AddressLine2,
+                    City = order.Customer.City,
+                    State = order.Customer.State,
+                    Pincode = order.Customer.Pincode
+                },
+                Items = order.OrderItems.Select(oi => new OrderItemDto
+                {
+                    OrderItemId = oi.OrderItemId,
+                    ProductId = oi.ProductId,
+                    ProductName = oi.ProductNameSnapshot,
+                    UnitPrice = oi.UnitPrice,
+                    Quantity = oi.Quantity,
+                    LineTotal = oi.LineTotal
+                }).ToList(),
+                StatusLogs = order.StatusLogs.OrderByDescending(sl => sl.ChangedAt).Select(sl => new OrderStatusLogDto
+                {
+                    LogId = sl.LogId,
+                    FromStatus = sl.FromStatus?.ToString(),
+                    ToStatus = sl.ToStatus.ToString(),
+                    ChangedBy = sl.ChangedBy,
+                    ChangedAt = sl.ChangedAt,
+                    Notes = sl.Notes
+                }).ToList()
+            };
+        }
+
+        public async Task<OrderDto> UpdateOrderStatusAsync(int id, UpdateOrderStatusRequest request)
+        {
+            var order = await _context.Orders
+                .Include(o => o.Customer)
+                .Include(o => o.OrderItems)
+                .Include(o => o.StatusLogs)
+                .FirstOrDefaultAsync(o => o.OrderId == id);
+
+            if (order == null)
+                throw new InvalidOperationException("Order not found");
+
+            if (!Enum.TryParse<OrderStatus>(request.NewStatus, true, out var newStatus))
+                throw new InvalidOperationException("Invalid order status");
+
+            if (!IsValidStatusTransition(order.Status, newStatus))
+                throw new InvalidOperationException($"Cannot transition from {order.Status} to {newStatus}");
+
+            if (newStatus == OrderStatus.Cancelled && string.IsNullOrWhiteSpace(request.CancelReason))
+                throw new InvalidOperationException("Cancel reason is required");
+
+            if (newStatus == OrderStatus.Delivered)
+            {
+                order.DeliveredAt = DateTime.UtcNow;
+                order.DeliveredByUserId = 1;
+                order.DeliveryProofNote = request.DeliveryProofNote;
+            }
+            else
+            {
+                order.DeliveredAt = null;
+                order.DeliveredByUserId = null;
+            }
+
+            if (!string.IsNullOrWhiteSpace(request.TrackingNumber))
+                order.TrackingNumber = request.TrackingNumber;
+
+            if (!string.IsNullOrWhiteSpace(request.Courier))
+                order.Courier = request.Courier;
+
+            if (newStatus == OrderStatus.Cancelled)
+                order.CancelReason = request.CancelReason;
+            else if (newStatus != OrderStatus.Cancelled)
+                order.CancelReason = null;
+
+            var oldStatus = order.Status;
+            order.Status = newStatus;
+            order.UpdatedAt = DateTime.UtcNow;
+
+            _context.Orders.Update(order);
+
+            // Log status change
+            var statusLog = new OrderStatusLog
+            {
+                OrderId = order.OrderId,
+                FromStatus = oldStatus,
+                ToStatus = newStatus,
+                ChangedBy = "Admin", // Should be replaced with actual admin user
+                Notes = request.Notes
+            };
+
+            _context.OrderStatusLogs.Add(statusLog);
+            await _context.SaveChangesAsync();
+
+            _logger.LogInformation($"Order status updated: {order.OrderNumber} from {oldStatus} to {newStatus}");
+
+            return await GetOrderByIdAsync(id) ?? throw new InvalidOperationException("Failed to retrieve updated order");
+        }
+
+        private bool IsValidStatusTransition(OrderStatus from, OrderStatus to)
+        {
+            return (from, to) switch
+            {
+                (OrderStatus.New, OrderStatus.Confirmed) => true,
+                (OrderStatus.New, OrderStatus.Cancelled) => true,
+                (OrderStatus.Confirmed, OrderStatus.Processing) => true,
+                (OrderStatus.Confirmed, OrderStatus.Cancelled) => true,
+                (OrderStatus.Processing, OrderStatus.Shipped) => true,
+                (OrderStatus.Processing, OrderStatus.Cancelled) => true,
+                (OrderStatus.Shipped, OrderStatus.OutForDelivery) => true,
+                (OrderStatus.Shipped, OrderStatus.Cancelled) => true,
+                (OrderStatus.OutForDelivery, OrderStatus.Delivered) => true,
+                (OrderStatus.OutForDelivery, OrderStatus.Cancelled) => true,
+                (OrderStatus.Delivered, OrderStatus.Returned) => true,
+                _ => false
+            };
+        }
+
+        private static string GetStatusDisplay(OrderStatus status) => status switch
+        {
+            OrderStatus.New => "New",
+            OrderStatus.Confirmed => "Confirmed",
+            OrderStatus.Processing => "Processing",
+            OrderStatus.Shipped => "Shipped",
+            OrderStatus.OutForDelivery => "Out for Delivery",
+            OrderStatus.Delivered => "Delivered",
+            OrderStatus.Cancelled => "Cancelled",
+            OrderStatus.Returned => "Returned",
+            _ => status.ToString()
+        };
+    }
+}

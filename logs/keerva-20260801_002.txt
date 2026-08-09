@@ -1,0 +1,268 @@
+2026-08-01 13:58:51.451 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-08-01 13:58:52.861 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-08-01 13:58:52.897 +05:30 [DBG] Creating DbConnection.
+2026-08-01 13:58:52.996 +05:30 [DBG] Created DbConnection. (92ms).
+2026-08-01 13:58:53.058 +05:30 [DBG] Migrating using database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:53.711 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:54.131 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:54.201 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-08-01 13:58:54.217 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (16ms).
+2026-08-01 13:58:54.231 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (35ms).
+2026-08-01 13:58:54.249 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 13:58:55.075 +05:30 [INF] Executed DbCommand (816ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 13:58:55.811 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:55.827 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (10ms).
+2026-08-01 13:58:55.834 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-08-01 13:58:55.837 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (3ms).
+2026-08-01 13:58:55.905 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (71ms).
+2026-08-01 13:58:55.919 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:55.927 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:55.934 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 13:58:55.975 +05:30 [INF] Executed DbCommand (41ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 13:58:55.985 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:55.993 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (7ms).
+2026-08-01 13:58:56.006 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.016 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.025 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-08-01 13:58:56.032 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (7ms).
+2026-08-01 13:58:56.050 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (24ms).
+2026-08-01 13:58:56.062 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 13:58:56.088 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 13:58:56.107 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.112 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (4ms).
+2026-08-01 13:58:56.118 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-08-01 13:58:56.133 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (15ms).
+2026-08-01 13:58:56.137 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (19ms).
+2026-08-01 13:58:56.147 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.150 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.153 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 13:58:56.176 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 13:58:56.207 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.217 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (9ms).
+2026-08-01 13:58:56.242 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.246 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.256 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 13:58:56.259 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (3ms).
+2026-08-01 13:58:56.274 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (17ms).
+2026-08-01 13:58:56.283 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-01 13:58:56.299 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-01 13:58:56.308 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.314 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 7ms reading results.
+2026-08-01 13:58:56.325 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.331 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (5ms).
+2026-08-01 13:58:56.356 +05:30 [INF] No migrations were applied. The database is already up to date.
+2026-08-01 13:58:56.419 +05:30 [DBG] Compiling query expression: 
+'DbSet<AdminUser>()
+    .FirstOrDefault(u => u.Email == "admin@keerva.com")'
+2026-08-01 13:58:56.723 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<AdminUser>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: AdminUser.AdminUserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: AdminUser.CreatedAt (DateTime) Required, 1], [Property: AdminUser.Email (string) Required Index MaxLength(200), 2], [Property: AdminUser.FailedLoginAttempts (int) Required, 3], [Property: AdminUser.FullName (string) Required MaxLength(100), 4], [Property: AdminUser.IsActive (bool) Required, 5], [Property: AdminUser.LastLoginAt (DateTime?), 6], [Property: AdminUser.LockedUntil (DateTime?), 7], [Property: AdminUser.PasswordHash (string) Required MaxLength(500), 8], [Property: AdminUser.Role (string) Required MaxLength(20), 9], [Property: AdminUser.UpdatedAt (DateTime) Required, 10] }
+        SELECT TOP(1) a.AdminUserId, a.CreatedAt, a.Email, a.FailedLoginAttempts, a.FullName, a.IsActive, a.LastLoginAt, a.LockedUntil, a.PasswordHash, a.Role, a.UpdatedAt
+        FROM AdminUsers AS a
+        WHERE a.Email == N'admin@keerva.com'), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, AdminUser>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .SingleOrDefault()'
+2026-08-01 13:58:56.760 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.767 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:56.782 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 13:58:56.786 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (4ms).
+2026-08-01 13:58:56.794 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (12ms).
+2026-08-01 13:58:56.798 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-08-01 13:58:56.816 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-08-01 13:58:56.857 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 13:58:56.952 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:57.437 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 616ms reading results.
+2026-08-01 13:58:57.562 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:57.567 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (5ms).
+2026-08-01 13:58:59.095 +05:30 [DBG] Compiling query expression: 
+'DbSet<Category>()
+    .Any()'
+2026-08-01 13:58:59.224 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Categories AS c)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-08-01 13:58:59.380 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:59.386 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:59.392 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 13:58:59.406 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (13ms).
+2026-08-01 13:58:59.411 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (18ms).
+2026-08-01 13:58:59.417 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 13:58:59.435 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 13:58:59.442 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:59.444 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 2ms reading results.
+2026-08-01 13:58:59.448 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:59.450 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-08-01 13:58:59.456 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-08-01 13:58:59.462 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-08-01 13:58:59.490 +05:30 [DBG] The unchanged property 'AdminUser.PasswordHash' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-08-01 13:58:59.530 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 13:58:59.541 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-08-01 13:58:59.606 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:58:59.809 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:59:00.008 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 13:59:00.201 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (192ms).
+2026-08-01 13:59:00.362 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (353ms).
+2026-08-01 13:59:00.373 +05:30 [DBG] Executing DbCommand [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-08-01 13:59:00.481 +05:30 [INF] Executed DbCommand (113ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-08-01 13:59:00.492 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:59:00.496 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 7ms reading results.
+2026-08-01 13:59:00.500 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:59:00.503 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (3ms).
+2026-08-01 13:59:00.519 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 13:59:00.584 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-08-01 13:59:00.602 +05:30 [DBG] Compiling query expression: 
+'DbSet<Product>()
+    .Any()'
+2026-08-01 13:59:00.621 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Products AS p)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-08-01 13:59:00.631 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:59:00.646 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:59:00.658 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 13:59:00.664 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (5ms).
+2026-08-01 13:59:00.672 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (14ms).
+2026-08-01 13:59:00.680 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 13:59:00.701 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 13:59:00.706 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:59:00.709 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 2ms reading results.
+2026-08-01 13:59:00.712 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:59:00.715 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (3ms).
+2026-08-01 13:59:00.718 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-08-01 13:59:00.720 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-08-01 13:59:00.723 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-08-01 13:59:00.724 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 0 entities written to the database.
+2026-08-01 13:59:00.727 +05:30 [DBG] 'AppDbContext' disposed.
+2026-08-01 13:59:00.732 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 13:59:00.737 +05:30 [DBG] Disposed connection to database '' on server '' (4ms).
+2026-08-01 13:59:00.797 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-08-01 13:59:00.960 +05:30 [DBG] Hosting starting
+2026-08-01 13:59:00.979 +05:30 [INF] User profile is available. Using 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-01 13:59:01.000 +05:30 [DBG] Reading data from file 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys\key-9e4db145-f5fb-48f2-91f2-b9b336de4946.xml'.
+2026-08-01 13:59:01.014 +05:30 [DBG] Found key {9e4db145-f5fb-48f2-91f2-b9b336de4946}.
+2026-08-01 13:59:01.027 +05:30 [DBG] Considering key {9e4db145-f5fb-48f2-91f2-b9b336de4946} with expiration date 2026-09-19 13:10:28Z as default key.
+2026-08-01 13:59:01.034 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-08-01 13:59:01.046 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-08-01 13:59:01.052 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-08-01 13:59:01.167 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-08-01 13:59:01.184 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-08-01 13:59:01.188 +05:30 [DBG] Using key {9e4db145-f5fb-48f2-91f2-b9b336de4946} as the default key.
+2026-08-01 13:59:01.191 +05:30 [DBG] Key ring with default key {9e4db145-f5fb-48f2-91f2-b9b336de4946} was loaded during application startup.
+2026-08-01 13:59:01.377 +05:30 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address https://127.0.0.1:7111: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-08-01 14:13:55.472 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-08-01 14:13:56.421 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-08-01 14:13:57.299 +05:30 [DBG] 'AppDbContext' disposed.

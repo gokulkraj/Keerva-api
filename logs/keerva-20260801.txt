@@ -1,0 +1,1339 @@
+2026-08-01 12:46:20.901 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-08-01 12:46:23.601 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-08-01 12:46:23.622 +05:30 [DBG] Creating DbConnection.
+2026-08-01 12:46:24.265 +05:30 [DBG] Created DbConnection. (639ms).
+2026-08-01 12:46:24.294 +05:30 [DBG] Migrating using database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:24.306 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.333 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.346 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-08-01 12:46:26.358 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (11ms).
+2026-08-01 12:46:26.365 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (23ms).
+2026-08-01 12:46:26.375 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:46:26.444 +05:30 [INF] Executed DbCommand (68ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:46:26.451 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.469 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (10ms).
+2026-08-01 12:46:26.521 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-08-01 12:46:26.553 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (31ms).
+2026-08-01 12:46:26.560 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (39ms).
+2026-08-01 12:46:26.562 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.568 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.571 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:46:26.622 +05:30 [INF] Executed DbCommand (51ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:46:26.627 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.628 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:46:26.630 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.631 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.632 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-08-01 12:46:26.634 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (1ms).
+2026-08-01 12:46:26.635 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (2ms).
+2026-08-01 12:46:26.637 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:46:26.640 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:46:26.653 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.672 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (18ms).
+2026-08-01 12:46:26.689 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-08-01 12:46:26.692 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (2ms).
+2026-08-01 12:46:26.706 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (17ms).
+2026-08-01 12:46:26.714 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.722 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.753 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:46:26.775 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:46:26.810 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.844 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (33ms).
+2026-08-01 12:46:26.870 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.872 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:26.876 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:46:26.877 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:46:26.878 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:46:26.881 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-01 12:46:26.999 +05:30 [INF] Executed DbCommand (119ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-01 12:46:27.006 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:27.010 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 6ms reading results.
+2026-08-01 12:46:27.013 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:27.014 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:46:27.040 +05:30 [INF] No migrations were applied. The database is already up to date.
+2026-08-01 12:46:27.258 +05:30 [DBG] Compiling query expression: 
+'DbSet<AdminUser>()
+    .FirstOrDefault(u => u.Email == "admin@keerva.com")'
+2026-08-01 12:46:27.602 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<AdminUser>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: AdminUser.AdminUserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: AdminUser.CreatedAt (DateTime) Required, 1], [Property: AdminUser.Email (string) Required Index MaxLength(200), 2], [Property: AdminUser.FailedLoginAttempts (int) Required, 3], [Property: AdminUser.FullName (string) Required MaxLength(100), 4], [Property: AdminUser.IsActive (bool) Required, 5], [Property: AdminUser.LastLoginAt (DateTime?), 6], [Property: AdminUser.LockedUntil (DateTime?), 7], [Property: AdminUser.PasswordHash (string) Required MaxLength(500), 8], [Property: AdminUser.Role (string) Required MaxLength(20), 9], [Property: AdminUser.UpdatedAt (DateTime) Required, 10] }
+        SELECT TOP(1) a.AdminUserId, a.CreatedAt, a.Email, a.FailedLoginAttempts, a.FullName, a.IsActive, a.LastLoginAt, a.LockedUntil, a.PasswordHash, a.Role, a.UpdatedAt
+        FROM AdminUsers AS a
+        WHERE a.Email == N'admin@keerva.com'), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, AdminUser>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .SingleOrDefault()'
+2026-08-01 12:46:27.658 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:27.825 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:27.827 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:46:27.829 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:46:27.832 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (4ms).
+2026-08-01 12:46:27.843 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-08-01 12:46:28.037 +05:30 [INF] Executed DbCommand (194ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-08-01 12:46:28.075 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:46:28.123 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:28.131 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 89ms reading results.
+2026-08-01 12:46:28.134 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:28.136 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-08-01 12:46:29.078 +05:30 [DBG] Compiling query expression: 
+'DbSet<Category>()
+    .Any()'
+2026-08-01 12:46:29.090 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Categories AS c)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-08-01 12:46:29.100 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.104 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.105 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:46:29.107 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:46:29.107 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:46:29.109 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:46:29.121 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:46:29.125 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.126 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 1ms reading results.
+2026-08-01 12:46:29.128 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.130 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:46:29.135 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-08-01 12:46:29.139 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-08-01 12:46:29.172 +05:30 [DBG] The unchanged property 'AdminUser.PasswordHash' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-08-01 12:46:29.186 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:46:29.194 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-08-01 12:46:29.250 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.252 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.255 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:46:29.257 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:46:29.262 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (7ms).
+2026-08-01 12:46:29.267 +05:30 [DBG] Executing DbCommand [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-08-01 12:46:29.379 +05:30 [INF] Executed DbCommand (116ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-08-01 12:46:29.387 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.389 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 6ms reading results.
+2026-08-01 12:46:29.391 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.393 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:46:29.400 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:46:29.404 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-08-01 12:46:29.407 +05:30 [DBG] Compiling query expression: 
+'DbSet<Product>()
+    .Any()'
+2026-08-01 12:46:29.412 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Products AS p)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-08-01 12:46:29.414 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.416 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.417 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:46:29.419 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:46:29.420 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:46:29.422 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:46:29.429 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:46:29.433 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.435 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 2ms reading results.
+2026-08-01 12:46:29.437 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.438 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:46:29.441 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-08-01 12:46:29.443 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-08-01 12:46:29.445 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-08-01 12:46:29.447 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 0 entities written to the database.
+2026-08-01 12:46:29.451 +05:30 [DBG] 'AppDbContext' disposed.
+2026-08-01 12:46:29.455 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:46:29.458 +05:30 [DBG] Disposed connection to database '' on server '' (2ms).
+2026-08-01 12:46:29.534 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-08-01 12:46:29.697 +05:30 [DBG] Hosting starting
+2026-08-01 12:46:29.729 +05:30 [INF] User profile is available. Using 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-01 12:46:29.748 +05:30 [DBG] Reading data from file 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys\key-9e4db145-f5fb-48f2-91f2-b9b336de4946.xml'.
+2026-08-01 12:46:29.789 +05:30 [DBG] Found key {9e4db145-f5fb-48f2-91f2-b9b336de4946}.
+2026-08-01 12:46:29.805 +05:30 [DBG] Considering key {9e4db145-f5fb-48f2-91f2-b9b336de4946} with expiration date 2026-09-19 13:10:28Z as default key.
+2026-08-01 12:46:29.811 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-08-01 12:46:29.814 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-08-01 12:46:29.817 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-08-01 12:46:29.823 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-08-01 12:46:29.826 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-08-01 12:46:29.829 +05:30 [DBG] Using key {9e4db145-f5fb-48f2-91f2-b9b336de4946} as the default key.
+2026-08-01 12:46:29.831 +05:30 [DBG] Key ring with default key {9e4db145-f5fb-48f2-91f2-b9b336de4946} was loaded during application startup.
+2026-08-01 12:46:29.841 +05:30 [DBG] Middleware loaded
+2026-08-01 12:46:29.844 +05:30 [DBG] Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (14941 B).
+2026-08-01 12:46:29.846 +05:30 [DBG] Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+2026-08-01 12:46:29.949 +05:30 [DBG] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+2026-08-01 12:46:30.006 +05:30 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2026-08-01 12:46:30.198 +05:30 [INF] Now listening on: https://localhost:7111
+2026-08-01 12:46:30.204 +05:30 [INF] Now listening on: http://localhost:5016
+2026-08-01 12:46:30.206 +05:30 [DBG] Loaded hosting startup assembly KeervaBotonics.API
+2026-08-01 12:46:30.207 +05:30 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-08-01 12:46:30.208 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-08-01 12:46:30.223 +05:30 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-08-01 12:46:30.391 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-01 12:46:30.482 +05:30 [DBG] Connection id "0HNNFJJ7KINK2" accepted.
+2026-08-01 12:46:30.489 +05:30 [DBG] Connection id "0HNNFJJ7KINK2" received FIN.
+2026-08-01 12:46:30.494 +05:30 [INF] Hosting environment: Development
+2026-08-01 12:46:30.502 +05:30 [INF] Content root path: D:\Keerva\KeervaBotonics.API
+2026-08-01 12:46:30.496 +05:30 [DBG] Connection id "0HNNFJJ7KINK2" started.
+2026-08-01 12:46:30.503 +05:30 [DBG] Hosting started
+2026-08-01 12:46:30.529 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:46:30.590 +05:30 [DBG] Connection id "0HNNFJJ7KINK2" stopped.
+2026-08-01 12:46:30.597 +05:30 [DBG] Connection id "0HNNFJJ7KINK2" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:46:37.087 +05:30 [DBG] Connection id "0HNNFJJ7KINK3" accepted.
+2026-08-01 12:46:38.543 +05:30 [DBG] Connection id "0HNNFJJ7KINK3" received FIN.
+2026-08-01 12:46:39.666 +05:30 [DBG] Connection id "0HNNFJJ7KINK4" accepted.
+2026-08-01 12:46:39.671 +05:30 [DBG] Connection id "0HNNFJJ7KINK3" started.
+2026-08-01 12:46:39.773 +05:30 [DBG] Connection id "0HNNFJJ7KINK4" started.
+2026-08-01 12:46:40.398 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:46:40.799 +05:30 [DBG] Connection id "0HNNFJJ7KINK4" received FIN.
+2026-08-01 12:46:40.933 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:46:41.301 +05:30 [DBG] Connection id "0HNNFJJ7KINK3" stopped.
+2026-08-01 12:46:41.323 +05:30 [DBG] Connection id "0HNNFJJ7KINK4" stopped.
+2026-08-01 12:46:41.338 +05:30 [DBG] Connection id "0HNNFJJ7KINK3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:46:41.352 +05:30 [DBG] Connection id "0HNNFJJ7KINK4" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:46:53.863 +05:30 [DBG] Connection id "0HNNFJJ7KINK5" accepted.
+2026-08-01 12:46:54.244 +05:30 [DBG] Connection id "0HNNFJJ7KINK6" accepted.
+2026-08-01 12:46:54.251 +05:30 [DBG] Connection id "0HNNFJJ7KINK5" started.
+2026-08-01 12:46:54.304 +05:30 [DBG] Connection id "0HNNFJJ7KINK6" started.
+2026-08-01 12:46:54.307 +05:30 [DBG] Connection id "0HNNFJJ7KINK5" received FIN.
+2026-08-01 12:46:54.310 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:46:54.338 +05:30 [DBG] Connection id "0HNNFJJ7KINK7" accepted.
+2026-08-01 12:46:54.334 +05:30 [DBG] Connection id "0HNNFJJ7KINK6" received FIN.
+2026-08-01 12:46:54.356 +05:30 [DBG] Connection id "0HNNFJJ7KINK5" stopped.
+2026-08-01 12:46:54.348 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:46:54.357 +05:30 [DBG] Connection id "0HNNFJJ7KINK7" started.
+2026-08-01 12:46:54.358 +05:30 [DBG] Connection id "0HNNFJJ7KINK5" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:46:54.361 +05:30 [DBG] Connection id "0HNNFJJ7KINK6" stopped.
+2026-08-01 12:46:54.402 +05:30 [DBG] Connection 0HNNFJJ7KINK7 established using the following protocol: "Tls13"
+2026-08-01 12:46:54.425 +05:30 [DBG] Connection id "0HNNFJJ7KINK6" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:46:54.693 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger - null null
+2026-08-01 12:46:55.438 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-08-01 12:46:55.487 +05:30 [DBG] No candidates found for the request path '/swagger'
+2026-08-01 12:46:55.491 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:55.534 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger - 301 null null 860.5025ms
+2026-08-01 12:46:55.589 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.html - null null
+2026-08-01 12:46:55.717 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-08-01 12:46:55.765 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:55.924 +05:30 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-08-01 12:46:56.014 +05:30 [DBG] Response markup is scheduled to include browser refresh script injection.
+2026-08-01 12:46:56.046 +05:30 [DBG] Response markup was updated to include Browser Link script injection.
+2026-08-01 12:46:56.071 +05:30 [DBG] Response markup was updated to include browser refresh script injection.
+2026-08-01 12:46:56.080 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - null null
+2026-08-01 12:46:56.081 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-01 12:46:56.081 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.css - null null
+2026-08-01 12:46:56.081 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - null null
+2026-08-01 12:46:56.096 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2026-08-01 12:46:56.087 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2026-08-01 12:46:56.091 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2026-08-01 12:46:56.093 +05:30 [DBG] No candidates found for the request path '/swagger/index.css'
+2026-08-01 12:46:56.082 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.html - 200 null text/html;charset=utf-8 493.212ms
+2026-08-01 12:46:56.099 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:56.100 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:56.101 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:56.103 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:56.107 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.js - null null
+2026-08-01 12:46:56.134 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.css - 200 152 text/css 53.4954ms
+2026-08-01 12:46:56.176 +05:30 [DBG] No candidates found for the request path '/swagger/index.js'
+2026-08-01 12:46:56.173 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - null null
+2026-08-01 12:46:56.194 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:56.209 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 127.8193ms
+2026-08-01 12:46:56.221 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.js - 200 null application/javascript;charset=utf-8 113.6834ms
+2026-08-01 12:46:56.206 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - 200 26499 text/css 124.4112ms
+2026-08-01 12:46:56.225 +05:30 [DBG] Script injected: /_framework/aspnetcore-browser-refresh.js
+2026-08-01 12:46:56.173 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/_vs/browserLink - null null
+2026-08-01 12:46:56.260 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 182.5361ms
+2026-08-01 12:46:56.273 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_framework/aspnetcore-browser-refresh.js - 200 14941 application/javascript; charset=utf-8 99.8079ms
+2026-08-01 12:46:56.800 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/_vs/browserLink - 200 null text/javascript; charset=UTF-8 627.289ms
+2026-08-01 12:46:56.940 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - null null
+2026-08-01 12:46:57.008 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/favicon-32x32.png - null null
+2026-08-01 12:46:57.022 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-08-01 12:46:57.030 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:57.026 +05:30 [DBG] No candidates found for the request path '/swagger/favicon-32x32.png'
+2026-08-01 12:46:57.037 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 12:46:57.057 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/favicon-32x32.png - 200 628 image/png 49.4448ms
+2026-08-01 12:46:57.123 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 184.6866ms
+2026-08-01 12:47:02.459 +05:30 [DBG] Connection id "0HNNFJJ7KINK7" received FIN.
+2026-08-01 12:47:02.462 +05:30 [DBG] Connection id "0HNNFJJ7KINK7" is closed. The last processed stream ID was 21.
+2026-08-01 12:47:02.462 +05:30 [DBG] The connection queue processing loop for 0HNNFJJ7KINK7 completed.
+2026-08-01 12:47:02.463 +05:30 [DBG] Connection id "0HNNFJJ7KINK7" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:47:02.466 +05:30 [DBG] Connection id "0HNNFJJ7KINK7" stopped.
+2026-08-01 12:52:23.664 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-08-01 12:52:25.120 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-08-01 12:52:25.152 +05:30 [DBG] Creating DbConnection.
+2026-08-01 12:52:25.732 +05:30 [DBG] Created DbConnection. (578ms).
+2026-08-01 12:52:25.743 +05:30 [DBG] Migrating using database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:25.753 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.718 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.728 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-08-01 12:52:26.738 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (8ms).
+2026-08-01 12:52:26.744 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (20ms).
+2026-08-01 12:52:26.755 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:52:26.797 +05:30 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:52:26.802 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.820 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (13ms).
+2026-08-01 12:52:26.828 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-08-01 12:52:26.835 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (8ms).
+2026-08-01 12:52:26.838 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (10ms).
+2026-08-01 12:52:26.841 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.845 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.851 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:52:26.884 +05:30 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:52:26.891 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.896 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (4ms).
+2026-08-01 12:52:26.902 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.912 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.916 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-08-01 12:52:26.919 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (2ms).
+2026-08-01 12:52:26.924 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (7ms).
+2026-08-01 12:52:26.928 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:52:26.939 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:52:26.943 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.945 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:52:26.947 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-08-01 12:52:26.949 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (1ms).
+2026-08-01 12:52:26.951 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (3ms).
+2026-08-01 12:52:26.953 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.961 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.965 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:52:26.973 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:52:26.978 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:26.980 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:52:27.003 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:27.010 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:27.024 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:52:27.027 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:52:27.031 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (6ms).
+2026-08-01 12:52:27.033 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-01 12:52:27.127 +05:30 [INF] Executed DbCommand (93ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-01 12:52:27.147 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:27.151 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 6ms reading results.
+2026-08-01 12:52:27.162 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:27.166 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (4ms).
+2026-08-01 12:52:27.197 +05:30 [INF] No migrations were applied. The database is already up to date.
+2026-08-01 12:52:27.409 +05:30 [DBG] Compiling query expression: 
+'DbSet<AdminUser>()
+    .FirstOrDefault(u => u.Email == "admin@keerva.com")'
+2026-08-01 12:52:27.726 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<AdminUser>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: AdminUser.AdminUserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: AdminUser.CreatedAt (DateTime) Required, 1], [Property: AdminUser.Email (string) Required Index MaxLength(200), 2], [Property: AdminUser.FailedLoginAttempts (int) Required, 3], [Property: AdminUser.FullName (string) Required MaxLength(100), 4], [Property: AdminUser.IsActive (bool) Required, 5], [Property: AdminUser.LastLoginAt (DateTime?), 6], [Property: AdminUser.LockedUntil (DateTime?), 7], [Property: AdminUser.PasswordHash (string) Required MaxLength(500), 8], [Property: AdminUser.Role (string) Required MaxLength(20), 9], [Property: AdminUser.UpdatedAt (DateTime) Required, 10] }
+        SELECT TOP(1) a.AdminUserId, a.CreatedAt, a.Email, a.FailedLoginAttempts, a.FullName, a.IsActive, a.LastLoginAt, a.LockedUntil, a.PasswordHash, a.Role, a.UpdatedAt
+        FROM AdminUsers AS a
+        WHERE a.Email == N'admin@keerva.com'), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, AdminUser>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .SingleOrDefault()'
+2026-08-01 12:52:27.752 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:27.754 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:27.757 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:52:27.758 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:52:27.760 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:52:27.761 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-08-01 12:52:27.772 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-08-01 12:52:27.809 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:52:27.848 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:27.850 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 72ms reading results.
+2026-08-01 12:52:27.851 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:27.853 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:52:28.892 +05:30 [DBG] Compiling query expression: 
+'DbSet<Category>()
+    .Any()'
+2026-08-01 12:52:28.901 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Categories AS c)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-08-01 12:52:28.916 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:28.923 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:28.926 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:52:28.927 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:52:28.930 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (4ms).
+2026-08-01 12:52:28.932 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:52:28.951 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:52:28.955 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:28.956 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 1ms reading results.
+2026-08-01 12:52:28.958 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:28.959 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:52:28.966 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-08-01 12:52:28.971 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-08-01 12:52:29.004 +05:30 [DBG] The unchanged property 'AdminUser.PasswordHash' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-08-01 12:52:29.016 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:52:29.022 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-08-01 12:52:29.086 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.089 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.093 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:52:29.103 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (10ms).
+2026-08-01 12:52:29.111 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (18ms).
+2026-08-01 12:52:29.130 +05:30 [DBG] Executing DbCommand [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-08-01 12:52:29.277 +05:30 [INF] Executed DbCommand (151ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-08-01 12:52:29.282 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.288 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 8ms reading results.
+2026-08-01 12:52:29.297 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.300 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (3ms).
+2026-08-01 12:52:29.312 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:52:29.316 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-08-01 12:52:29.319 +05:30 [DBG] Compiling query expression: 
+'DbSet<Product>()
+    .Any()'
+2026-08-01 12:52:29.325 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Products AS p)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-08-01 12:52:29.328 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.330 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.333 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:52:29.334 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:52:29.338 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (5ms).
+2026-08-01 12:52:29.340 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:52:29.348 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:52:29.355 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.358 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 2ms reading results.
+2026-08-01 12:52:29.362 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.367 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (5ms).
+2026-08-01 12:52:29.371 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-08-01 12:52:29.373 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-08-01 12:52:29.375 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-08-01 12:52:29.378 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 0 entities written to the database.
+2026-08-01 12:52:29.386 +05:30 [DBG] 'AppDbContext' disposed.
+2026-08-01 12:52:29.391 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:52:29.399 +05:30 [DBG] Disposed connection to database '' on server '' (7ms).
+2026-08-01 12:52:29.462 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-08-01 12:52:29.557 +05:30 [DBG] Hosting starting
+2026-08-01 12:52:29.577 +05:30 [INF] User profile is available. Using 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-01 12:52:29.598 +05:30 [DBG] Reading data from file 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys\key-9e4db145-f5fb-48f2-91f2-b9b336de4946.xml'.
+2026-08-01 12:52:29.643 +05:30 [DBG] Found key {9e4db145-f5fb-48f2-91f2-b9b336de4946}.
+2026-08-01 12:52:29.665 +05:30 [DBG] Considering key {9e4db145-f5fb-48f2-91f2-b9b336de4946} with expiration date 2026-09-19 13:10:28Z as default key.
+2026-08-01 12:52:29.674 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-08-01 12:52:29.676 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-08-01 12:52:29.678 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-08-01 12:52:29.684 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-08-01 12:52:29.691 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-08-01 12:52:29.696 +05:30 [DBG] Using key {9e4db145-f5fb-48f2-91f2-b9b336de4946} as the default key.
+2026-08-01 12:52:29.703 +05:30 [DBG] Key ring with default key {9e4db145-f5fb-48f2-91f2-b9b336de4946} was loaded during application startup.
+2026-08-01 12:52:29.784 +05:30 [INF] Now listening on: http://localhost:5016
+2026-08-01 12:52:29.786 +05:30 [DBG] Loaded hosting startup assembly KeervaBotonics.API
+2026-08-01 12:52:29.788 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-01 12:52:29.789 +05:30 [INF] Hosting environment: Development
+2026-08-01 12:52:29.790 +05:30 [INF] Content root path: D:\Keerva\KeervaBotonics.API
+2026-08-01 12:52:29.791 +05:30 [DBG] Hosting started
+2026-08-01 12:52:54.668 +05:30 [DBG] Connection id "0HNNFJMQ4F2AC" accepted.
+2026-08-01 12:52:54.669 +05:30 [DBG] Connection id "0HNNFJMQ4F2AC" started.
+2026-08-01 12:52:54.700 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/health - null null
+2026-08-01 12:52:54.704 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-08-01 12:52:54.739 +05:30 [DBG] 1 candidate(s) found for the request path '/health'
+2026-08-01 12:52:54.757 +05:30 [DBG] Request matched endpoint 'HTTP: GET /health'
+2026-08-01 12:52:54.795 +05:30 [INF] [5a9c700d-6089-4362-b575-3500e793d84b] Incoming request: GET /health from ::1
+2026-08-01 12:52:54.798 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-08-01 12:52:54.800 +05:30 [DBG] Static files was skipped as the request already matched an endpoint.
+2026-08-01 12:52:56.405 +05:30 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-08-01 12:52:56.408 +05:30 [INF] Executing endpoint 'HTTP: GET /health'
+2026-08-01 12:52:56.422 +05:30 [INF] Setting HTTP status code 200.
+2026-08-01 12:52:56.453 +05:30 [INF] Writing value of type '<>f__AnonymousType11`1' as Json.
+2026-08-01 12:52:56.467 +05:30 [INF] Executed endpoint 'HTTP: GET /health'
+2026-08-01 12:52:56.469 +05:30 [INF] [5a9c700d-6089-4362-b575-3500e793d84b] Response: 200 - GET /health
+2026-08-01 12:52:56.474 +05:30 [DBG] Connection id "0HNNFJMQ4F2AC" completed keep alive response.
+2026-08-01 12:52:56.484 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/health - 200 null application/json; charset=utf-8 1785.1586ms
+2026-08-01 12:54:36.553 +05:30 [DBG] Connection id "0HNNFJMQ4F2AC" received FIN.
+2026-08-01 12:54:36.556 +05:30 [DBG] Connection id "0HNNFJMQ4F2AC" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:54:36.557 +05:30 [DBG] Connection id "0HNNFJMQ4F2AC" disconnecting.
+2026-08-01 12:54:36.559 +05:30 [DBG] Connection id "0HNNFJMQ4F2AC" stopped.
+2026-08-01 12:55:35.722 +05:30 [DBG] An 'IServiceProvider' was created for internal use by Entity Framework.
+2026-08-01 12:55:36.420 +05:30 [DBG] Entity Framework Core 8.0.28 initialized 'AppDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.28' with options: MigrationsAssembly=KeervaBotonics.API 
+2026-08-01 12:55:36.430 +05:30 [DBG] Creating DbConnection.
+2026-08-01 12:55:36.470 +05:30 [DBG] Created DbConnection. (39ms).
+2026-08-01 12:55:36.475 +05:30 [DBG] Migrating using database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.484 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.646 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.654 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-08-01 12:55:36.662 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (6ms).
+2026-08-01 12:55:36.666 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (14ms).
+2026-08-01 12:55:36.673 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:55:36.700 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:55:36.704 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.713 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (5ms).
+2026-08-01 12:55:36.720 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-08-01 12:55:36.722 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (2ms).
+2026-08-01 12:55:36.723 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (3ms).
+2026-08-01 12:55:36.725 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.728 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.731 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:55:36.751 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:55:36.753 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.755 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:55:36.758 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.760 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.763 +05:30 [DBG] Creating DbCommand for 'ExecuteNonQuery'.
+2026-08-01 12:55:36.767 +05:30 [DBG] Created DbCommand for 'ExecuteNonQuery' (3ms).
+2026-08-01 12:55:36.769 +05:30 [DBG] Initialized DbCommand for 'ExecuteNonQuery' (5ms).
+2026-08-01 12:55:36.770 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:55:36.774 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-08-01 12:55:36.775 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.776 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:55:36.780 +05:30 [DBG] Creating DbCommand for 'ExecuteScalar'.
+2026-08-01 12:55:36.784 +05:30 [DBG] Created DbCommand for 'ExecuteScalar' (4ms).
+2026-08-01 12:55:36.785 +05:30 [DBG] Initialized DbCommand for 'ExecuteScalar' (5ms).
+2026-08-01 12:55:36.786 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.787 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.789 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:55:36.791 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-08-01 12:55:36.792 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.795 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (2ms).
+2026-08-01 12:55:36.808 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.809 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.811 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:55:36.813 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:55:36.818 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (6ms).
+2026-08-01 12:55:36.820 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-01 12:55:36.831 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-08-01 12:55:36.836 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.839 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 3ms reading results.
+2026-08-01 12:55:36.841 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:36.842 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (0ms).
+2026-08-01 12:55:36.859 +05:30 [INF] No migrations were applied. The database is already up to date.
+2026-08-01 12:55:36.891 +05:30 [DBG] Compiling query expression: 
+'DbSet<AdminUser>()
+    .FirstOrDefault(u => u.Email == "admin@keerva.com")'
+2026-08-01 12:55:37.079 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<AdminUser>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: AdminUser.AdminUserId (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: AdminUser.CreatedAt (DateTime) Required, 1], [Property: AdminUser.Email (string) Required Index MaxLength(200), 2], [Property: AdminUser.FailedLoginAttempts (int) Required, 3], [Property: AdminUser.FullName (string) Required MaxLength(100), 4], [Property: AdminUser.IsActive (bool) Required, 5], [Property: AdminUser.LastLoginAt (DateTime?), 6], [Property: AdminUser.LockedUntil (DateTime?), 7], [Property: AdminUser.PasswordHash (string) Required MaxLength(500), 8], [Property: AdminUser.Role (string) Required MaxLength(20), 9], [Property: AdminUser.UpdatedAt (DateTime) Required, 10] }
+        SELECT TOP(1) a.AdminUserId, a.CreatedAt, a.Email, a.FailedLoginAttempts, a.FullName, a.IsActive, a.LastLoginAt, a.LockedUntil, a.PasswordHash, a.Role, a.UpdatedAt
+        FROM AdminUsers AS a
+        WHERE a.Email == N'admin@keerva.com'), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, AdminUser>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .SingleOrDefault()'
+2026-08-01 12:55:37.101 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.102 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.106 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:55:37.108 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:55:37.109 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:55:37.113 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-08-01 12:55:37.121 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[AdminUserId], [a].[CreatedAt], [a].[Email], [a].[FailedLoginAttempts], [a].[FullName], [a].[IsActive], [a].[LastLoginAt], [a].[LockedUntil], [a].[PasswordHash], [a].[Role], [a].[UpdatedAt]
+FROM [AdminUsers] AS [a]
+WHERE [a].[Email] = N'admin@keerva.com'
+2026-08-01 12:55:37.149 +05:30 [DBG] Context 'AppDbContext' started tracking 'AdminUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:55:37.188 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.190 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 67ms reading results.
+2026-08-01 12:55:37.196 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.200 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (3ms).
+2026-08-01 12:55:37.611 +05:30 [DBG] Compiling query expression: 
+'DbSet<Category>()
+    .Any()'
+2026-08-01 12:55:37.619 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Categories AS c)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-08-01 12:55:37.628 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.633 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.635 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:55:37.636 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (0ms).
+2026-08-01 12:55:37.637 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:55:37.638 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:55:37.643 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Categories] AS [c]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:55:37.648 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.650 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 3ms reading results.
+2026-08-01 12:55:37.651 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.652 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:55:37.655 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-08-01 12:55:37.657 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-08-01 12:55:37.685 +05:30 [DBG] The unchanged property 'AdminUser.PasswordHash' was detected as changed and will be marked as modified. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2026-08-01 12:55:37.694 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Unchanged"' to '"Modified"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:55:37.704 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-08-01 12:55:37.741 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.744 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.749 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:55:37.750 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:55:37.755 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (6ms).
+2026-08-01 12:55:37.761 +05:30 [DBG] Executing DbCommand [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-08-01 12:55:37.779 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 500)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [AdminUsers] SET [PasswordHash] = @p0
+OUTPUT 1
+WHERE [AdminUserId] = @p1;
+2026-08-01 12:55:37.785 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.787 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 4ms reading results.
+2026-08-01 12:55:37.790 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.791 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:55:37.800 +05:30 [DBG] An entity of type 'AdminUser' tracked by 'AppDbContext' changed state from '"Modified"' to '"Unchanged"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2026-08-01 12:55:37.803 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 1 entities written to the database.
+2026-08-01 12:55:37.806 +05:30 [DBG] Compiling query expression: 
+'DbSet<Product>()
+    .Any()'
+2026-08-01 12:55:37.812 +05:30 [DBG] Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<bool>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT EXISTS (
+            SELECT 1
+            FROM Products AS p)), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, bool>, 
+    KeervaBotonics.API.Data.AppDbContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()'
+2026-08-01 12:55:37.817 +05:30 [DBG] Opening connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.820 +05:30 [DBG] Opened connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.821 +05:30 [DBG] Creating DbCommand for 'ExecuteReader'.
+2026-08-01 12:55:37.822 +05:30 [DBG] Created DbCommand for 'ExecuteReader' (1ms).
+2026-08-01 12:55:37.824 +05:30 [DBG] Initialized DbCommand for 'ExecuteReader' (2ms).
+2026-08-01 12:55:37.827 +05:30 [DBG] Executing DbCommand [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:55:37.835 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Products] AS [p]) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2026-08-01 12:55:37.837 +05:30 [DBG] Closing data reader to 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.838 +05:30 [DBG] A data reader for 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' is being disposed after spending 1ms reading results.
+2026-08-01 12:55:37.840 +05:30 [DBG] Closing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.841 +05:30 [DBG] Closed connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS' (1ms).
+2026-08-01 12:55:37.844 +05:30 [DBG] SaveChanges starting for 'AppDbContext'.
+2026-08-01 12:55:37.845 +05:30 [DBG] DetectChanges starting for 'AppDbContext'.
+2026-08-01 12:55:37.847 +05:30 [DBG] DetectChanges completed for 'AppDbContext'.
+2026-08-01 12:55:37.849 +05:30 [DBG] SaveChanges completed for 'AppDbContext' with 0 entities written to the database.
+2026-08-01 12:55:37.852 +05:30 [DBG] 'AppDbContext' disposed.
+2026-08-01 12:55:37.855 +05:30 [DBG] Disposing connection to database 'KeervaBotonicsDb' on server 'ShenbagaYazhini\SQLEXPRESS'.
+2026-08-01 12:55:37.857 +05:30 [DBG] Disposed connection to database '' on server '' (2ms).
+2026-08-01 12:55:37.895 +05:30 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-08-01 12:55:37.972 +05:30 [DBG] Hosting starting
+2026-08-01 12:55:37.984 +05:30 [INF] User profile is available. Using 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-01 12:55:37.998 +05:30 [DBG] Reading data from file 'C:\Users\Star\AppData\Local\ASP.NET\DataProtection-Keys\key-9e4db145-f5fb-48f2-91f2-b9b336de4946.xml'.
+2026-08-01 12:55:38.005 +05:30 [DBG] Found key {9e4db145-f5fb-48f2-91f2-b9b336de4946}.
+2026-08-01 12:55:38.014 +05:30 [DBG] Considering key {9e4db145-f5fb-48f2-91f2-b9b336de4946} with expiration date 2026-09-19 13:10:28Z as default key.
+2026-08-01 12:55:38.019 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-08-01 12:55:38.022 +05:30 [DBG] Decrypting secret element using Windows DPAPI.
+2026-08-01 12:55:38.024 +05:30 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-08-01 12:55:38.034 +05:30 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-08-01 12:55:38.037 +05:30 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-08-01 12:55:38.041 +05:30 [DBG] Using key {9e4db145-f5fb-48f2-91f2-b9b336de4946} as the default key.
+2026-08-01 12:55:38.044 +05:30 [DBG] Key ring with default key {9e4db145-f5fb-48f2-91f2-b9b336de4946} was loaded during application startup.
+2026-08-01 12:55:38.191 +05:30 [WRN] The ASP.NET Core developer certificate is not trusted. For information about trusting the ASP.NET Core developer certificate, see https://aka.ms/aspnet/https-trust-dev-cert.
+2026-08-01 12:55:38.241 +05:30 [INF] Now listening on: https://localhost:7111
+2026-08-01 12:55:38.251 +05:30 [INF] Now listening on: http://localhost:5016
+2026-08-01 12:55:38.252 +05:30 [DBG] Loaded hosting startup assembly KeervaBotonics.API
+2026-08-01 12:55:38.256 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-01 12:55:38.257 +05:30 [INF] Hosting environment: Development
+2026-08-01 12:55:38.260 +05:30 [INF] Content root path: D:\Keerva\KeervaBotonics.API
+2026-08-01 12:55:38.267 +05:30 [DBG] Hosting started
+2026-08-01 12:57:25.640 +05:30 [DBG] Connection id "0HNNFJPASKPD3" accepted.
+2026-08-01 12:57:25.648 +05:30 [DBG] Connection id "0HNNFJPASKPD3" started.
+2026-08-01 12:57:25.751 +05:30 [DBG] Connection id "0HNNFJPASKPD3" received FIN.
+2026-08-01 12:57:25.774 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:57:25.995 +05:30 [DBG] Connection id "0HNNFJPASKPD3" stopped.
+2026-08-01 12:57:26.166 +05:30 [DBG] Connection id "0HNNFJPASKPD3" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:58:01.536 +05:30 [DBG] Connection id "0HNNFJPASKPD4" accepted.
+2026-08-01 12:58:01.537 +05:30 [DBG] Connection id "0HNNFJPASKPD4" started.
+2026-08-01 12:58:01.610 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products/featured?limit=8 - null null
+2026-08-01 12:58:01.658 +05:30 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-08-01 12:58:01.794 +05:30 [DBG] 2 candidate(s) found for the request path '/api/Products/featured'
+2026-08-01 12:58:01.827 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetFeaturedProducts (KeervaBotonics.API)' with route pattern 'api/Products/featured' is valid for the request path '/api/Products/featured'
+2026-08-01 12:58:01.830 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProductById (KeervaBotonics.API)' with route pattern 'api/Products/{id}' is valid for the request path '/api/Products/featured'
+2026-08-01 12:58:01.834 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetFeaturedProducts (KeervaBotonics.API)'
+2026-08-01 12:58:01.874 +05:30 [INF] [5d6dae39-2f04-41e0-aa44-8892bbbc70e3] Incoming request: GET /api/Products/featured?limit=8 from ::1
+2026-08-01 12:58:01.877 +05:30 [DBG] Https port '7111' discovered from server endpoints.
+2026-08-01 12:58:01.880 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products/featured?limit=8'.
+2026-08-01 12:58:01.883 +05:30 [INF] [5d6dae39-2f04-41e0-aa44-8892bbbc70e3] Response: 307 - GET /api/Products/featured?limit=8
+2026-08-01 12:58:01.889 +05:30 [DBG] Connection id "0HNNFJPASKPD4" completed keep alive response.
+2026-08-01 12:58:01.894 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products/featured?limit=8 - 307 0 null 299.0208ms
+2026-08-01 12:58:01.896 +05:30 [DBG] Connection id "0HNNFJPASKPD5" accepted.
+2026-08-01 12:58:01.909 +05:30 [DBG] Connection id "0HNNFJPASKPD5" started.
+2026-08-01 12:58:01.936 +05:30 [DBG] Connection id "0HNNFJPASKPD5" received FIN.
+2026-08-01 12:58:01.939 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:58:01.943 +05:30 [DBG] Connection id "0HNNFJPASKPD5" stopped.
+2026-08-01 12:58:01.953 +05:30 [DBG] Connection id "0HNNFJPASKPD5" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:58:42.823 +05:30 [DBG] Connection id "0HNNFJPASKPD6" accepted.
+2026-08-01 12:58:42.930 +05:30 [DBG] Connection id "0HNNFJPASKPD6" started.
+2026-08-01 12:58:42.948 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products/featured?limit=8 - null null
+2026-08-01 12:58:42.981 +05:30 [DBG] 2 candidate(s) found for the request path '/api/Products/featured'
+2026-08-01 12:58:42.987 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetFeaturedProducts (KeervaBotonics.API)' with route pattern 'api/Products/featured' is valid for the request path '/api/Products/featured'
+2026-08-01 12:58:42.999 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProductById (KeervaBotonics.API)' with route pattern 'api/Products/{id}' is valid for the request path '/api/Products/featured'
+2026-08-01 12:58:43.010 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetFeaturedProducts (KeervaBotonics.API)'
+2026-08-01 12:58:43.016 +05:30 [INF] [fbbc2578-49a1-4536-8a46-d72983708f83] Incoming request: GET /api/Products/featured?limit=8 from ::1
+2026-08-01 12:58:43.037 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products/featured?limit=8'.
+2026-08-01 12:58:43.039 +05:30 [INF] [fbbc2578-49a1-4536-8a46-d72983708f83] Response: 307 - GET /api/Products/featured?limit=8
+2026-08-01 12:58:43.045 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 12:58:43.051 +05:30 [DBG] Connection id "0HNNFJPASKPD7" accepted.
+2026-08-01 12:58:43.058 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products/featured?limit=8 - 307 0 null 109.3128ms
+2026-08-01 12:58:43.068 +05:30 [DBG] Connection id "0HNNFJPASKPD7" started.
+2026-08-01 12:58:43.103 +05:30 [DBG] Connection id "0HNNFJPASKPD7" received FIN.
+2026-08-01 12:58:43.105 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:58:43.116 +05:30 [DBG] Connection id "0HNNFJPASKPD7" stopped.
+2026-08-01 12:58:43.119 +05:30 [DBG] Connection id "0HNNFJPASKPD7" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:59:41.925 +05:30 [DBG] Connection id "0HNNFJPASKPD4" received FIN.
+2026-08-01 12:59:41.928 +05:30 [DBG] Connection id "0HNNFJPASKPD4" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 12:59:41.931 +05:30 [DBG] Connection id "0HNNFJPASKPD4" disconnecting.
+2026-08-01 12:59:41.934 +05:30 [DBG] Connection id "0HNNFJPASKPD4" stopped.
+2026-08-01 12:59:48.396 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products/featured?limit=8 - null null
+2026-08-01 12:59:48.413 +05:30 [DBG] 2 candidate(s) found for the request path '/api/Products/featured'
+2026-08-01 12:59:48.415 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetFeaturedProducts (KeervaBotonics.API)' with route pattern 'api/Products/featured' is valid for the request path '/api/Products/featured'
+2026-08-01 12:59:48.435 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProductById (KeervaBotonics.API)' with route pattern 'api/Products/{id}' is valid for the request path '/api/Products/featured'
+2026-08-01 12:59:48.437 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetFeaturedProducts (KeervaBotonics.API)'
+2026-08-01 12:59:48.440 +05:30 [INF] [9a42e86b-cb69-4276-9f01-6949ead11cac] Incoming request: GET /api/Products/featured?limit=8 from ::1
+2026-08-01 12:59:48.441 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products/featured?limit=8'.
+2026-08-01 12:59:48.443 +05:30 [INF] [9a42e86b-cb69-4276-9f01-6949ead11cac] Response: 307 - GET /api/Products/featured?limit=8
+2026-08-01 12:59:48.444 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 12:59:48.451 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products/featured?limit=8 - 307 0 null 54.6279ms
+2026-08-01 12:59:48.538 +05:30 [DBG] Connection id "0HNNFJPASKPD8" accepted.
+2026-08-01 12:59:48.540 +05:30 [DBG] Connection id "0HNNFJPASKPD8" started.
+2026-08-01 12:59:48.544 +05:30 [DBG] Connection id "0HNNFJPASKPD8" received FIN.
+2026-08-01 12:59:48.546 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 12:59:48.584 +05:30 [DBG] Connection id "0HNNFJPASKPD8" stopped.
+2026-08-01 12:59:48.590 +05:30 [DBG] Connection id "0HNNFJPASKPD8" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:00:20.249 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - null null
+2026-08-01 13:00:20.273 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Products'
+2026-08-01 13:00:20.277 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)' with route pattern 'api/Products' is valid for the request path '/api/Products'
+2026-08-01 13:00:20.280 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)'
+2026-08-01 13:00:20.283 +05:30 [INF] [42c24925-8f7f-4827-898e-e7d19c3e9dba] Incoming request: GET /api/Products?page=1&pageSize=12 from ::1
+2026-08-01 13:00:20.291 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products?page=1&pageSize=12'.
+2026-08-01 13:00:20.294 +05:30 [INF] [42c24925-8f7f-4827-898e-e7d19c3e9dba] Response: 307 - GET /api/Products?page=1&pageSize=12
+2026-08-01 13:00:20.297 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 13:00:20.301 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - 307 0 null 52.0451ms
+2026-08-01 13:00:20.336 +05:30 [DBG] Connection id "0HNNFJPASKPD9" accepted.
+2026-08-01 13:00:20.341 +05:30 [DBG] Connection id "0HNNFJPASKPD9" started.
+2026-08-01 13:00:20.345 +05:30 [DBG] Connection id "0HNNFJPASKPD9" received FIN.
+2026-08-01 13:00:20.346 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:00:20.365 +05:30 [DBG] Connection id "0HNNFJPASKPD9" stopped.
+2026-08-01 13:00:20.368 +05:30 [DBG] Connection id "0HNNFJPASKPD9" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:00:38.353 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - null null
+2026-08-01 13:00:38.361 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Products'
+2026-08-01 13:00:38.362 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)' with route pattern 'api/Products' is valid for the request path '/api/Products'
+2026-08-01 13:00:38.364 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)'
+2026-08-01 13:00:38.366 +05:30 [INF] [411a4d6d-1588-489a-ad52-a260df455fa6] Incoming request: GET /api/Products?page=1&pageSize=12 from ::1
+2026-08-01 13:00:38.367 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products?page=1&pageSize=12'.
+2026-08-01 13:00:38.368 +05:30 [INF] [411a4d6d-1588-489a-ad52-a260df455fa6] Response: 307 - GET /api/Products?page=1&pageSize=12
+2026-08-01 13:00:38.369 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 13:00:38.373 +05:30 [DBG] Connection id "0HNNFJPASKPDA" accepted.
+2026-08-01 13:00:38.375 +05:30 [DBG] Connection id "0HNNFJPASKPDA" started.
+2026-08-01 13:00:38.375 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - 307 0 null 21.9678ms
+2026-08-01 13:00:38.379 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:00:38.379 +05:30 [DBG] Connection id "0HNNFJPASKPDA" received FIN.
+2026-08-01 13:00:38.391 +05:30 [DBG] Connection id "0HNNFJPASKPDA" stopped.
+2026-08-01 13:00:38.395 +05:30 [DBG] Connection id "0HNNFJPASKPDA" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:02:17.655 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - null null
+2026-08-01 13:02:17.937 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Products'
+2026-08-01 13:02:18.045 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)' with route pattern 'api/Products' is valid for the request path '/api/Products'
+2026-08-01 13:02:18.057 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)'
+2026-08-01 13:02:18.062 +05:30 [INF] [2b70e4ca-efe9-4689-9702-1453ea008bec] Incoming request: GET /api/Products?page=1&pageSize=12 from ::1
+2026-08-01 13:02:18.079 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products?page=1&pageSize=12'.
+2026-08-01 13:02:18.108 +05:30 [INF] [2b70e4ca-efe9-4689-9702-1453ea008bec] Response: 307 - GET /api/Products?page=1&pageSize=12
+2026-08-01 13:02:18.362 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 13:02:18.376 +05:30 [DBG] Connection id "0HNNFJPASKPDB" accepted.
+2026-08-01 13:02:18.465 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - 307 0 null 809.0306ms
+2026-08-01 13:02:18.469 +05:30 [DBG] Connection id "0HNNFJPASKPDB" started.
+2026-08-01 13:02:18.481 +05:30 [DBG] Connection id "0HNNFJPASKPDB" received FIN.
+2026-08-01 13:02:18.504 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:02:18.608 +05:30 [DBG] Connection id "0HNNFJPASKPDB" stopped.
+2026-08-01 13:02:18.624 +05:30 [DBG] Connection id "0HNNFJPASKPDB" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:02:19.520 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products/featured?limit=8 - null null
+2026-08-01 13:02:19.523 +05:30 [DBG] 2 candidate(s) found for the request path '/api/Products/featured'
+2026-08-01 13:02:19.525 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetFeaturedProducts (KeervaBotonics.API)' with route pattern 'api/Products/featured' is valid for the request path '/api/Products/featured'
+2026-08-01 13:02:19.528 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProductById (KeervaBotonics.API)' with route pattern 'api/Products/{id}' is valid for the request path '/api/Products/featured'
+2026-08-01 13:02:19.542 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetFeaturedProducts (KeervaBotonics.API)'
+2026-08-01 13:02:19.552 +05:30 [INF] [66677e1f-4523-41fc-a122-3597002d5b64] Incoming request: GET /api/Products/featured?limit=8 from ::1
+2026-08-01 13:02:19.556 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products/featured?limit=8'.
+2026-08-01 13:02:19.569 +05:30 [INF] [66677e1f-4523-41fc-a122-3597002d5b64] Response: 307 - GET /api/Products/featured?limit=8
+2026-08-01 13:02:19.572 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 13:02:19.584 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products/featured?limit=8 - 307 0 null 63.5243ms
+2026-08-01 13:02:19.676 +05:30 [DBG] Connection id "0HNNFJPASKPDC" accepted.
+2026-08-01 13:02:19.677 +05:30 [DBG] Connection id "0HNNFJPASKPDC" started.
+2026-08-01 13:02:19.694 +05:30 [DBG] Connection id "0HNNFJPASKPDC" received FIN.
+2026-08-01 13:02:19.701 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:02:19.706 +05:30 [DBG] Connection id "0HNNFJPASKPDC" stopped.
+2026-08-01 13:02:19.708 +05:30 [DBG] Connection id "0HNNFJPASKPDC" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:02:26.380 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - null null
+2026-08-01 13:02:26.403 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Products'
+2026-08-01 13:02:26.404 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)' with route pattern 'api/Products' is valid for the request path '/api/Products'
+2026-08-01 13:02:26.411 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)'
+2026-08-01 13:02:26.418 +05:30 [INF] [3ad52230-7ca8-4e30-8071-3daf7f8f6c23] Incoming request: GET /api/Products?page=1&pageSize=12 from ::1
+2026-08-01 13:02:26.420 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products?page=1&pageSize=12'.
+2026-08-01 13:02:26.436 +05:30 [INF] [3ad52230-7ca8-4e30-8071-3daf7f8f6c23] Response: 307 - GET /api/Products?page=1&pageSize=12
+2026-08-01 13:02:26.438 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 13:02:26.444 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - 307 0 null 64.0603ms
+2026-08-01 13:02:26.522 +05:30 [DBG] Connection id "0HNNFJPASKPDD" accepted.
+2026-08-01 13:02:26.549 +05:30 [DBG] Connection id "0HNNFJPASKPDD" started.
+2026-08-01 13:02:26.566 +05:30 [DBG] Connection id "0HNNFJPASKPDD" received FIN.
+2026-08-01 13:02:26.573 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:02:26.604 +05:30 [DBG] Connection id "0HNNFJPASKPDD" stopped.
+2026-08-01 13:02:26.607 +05:30 [DBG] Connection id "0HNNFJPASKPDD" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:04:23.506 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - null null
+2026-08-01 13:04:23.529 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Products'
+2026-08-01 13:04:23.537 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)' with route pattern 'api/Products' is valid for the request path '/api/Products'
+2026-08-01 13:04:23.543 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)'
+2026-08-01 13:04:23.545 +05:30 [INF] [ecdfecb6-5fc9-4801-987b-1dddb3668b85] Incoming request: GET /api/Products?page=1&pageSize=12 from ::1
+2026-08-01 13:04:23.545 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products?page=1&pageSize=12'.
+2026-08-01 13:04:23.547 +05:30 [INF] [ecdfecb6-5fc9-4801-987b-1dddb3668b85] Response: 307 - GET /api/Products?page=1&pageSize=12
+2026-08-01 13:04:23.557 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 13:04:23.561 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - 307 0 null 55.0556ms
+2026-08-01 13:04:23.622 +05:30 [DBG] Connection id "0HNNFJPASKPDE" accepted.
+2026-08-01 13:04:23.694 +05:30 [DBG] Connection id "0HNNFJPASKPDE" started.
+2026-08-01 13:04:23.702 +05:30 [DBG] Connection id "0HNNFJPASKPDE" received FIN.
+2026-08-01 13:04:23.704 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:04:23.761 +05:30 [DBG] Connection id "0HNNFJPASKPDE" stopped.
+2026-08-01 13:04:23.769 +05:30 [DBG] Connection id "0HNNFJPASKPDE" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:04:27.703 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - null null
+2026-08-01 13:04:27.706 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Products'
+2026-08-01 13:04:27.707 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)' with route pattern 'api/Products' is valid for the request path '/api/Products'
+2026-08-01 13:04:27.709 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)'
+2026-08-01 13:04:27.711 +05:30 [INF] [818f7982-ba64-447e-80f8-ea5bfa02c151] Incoming request: GET /api/Products?page=1&pageSize=12 from ::1
+2026-08-01 13:04:27.712 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products?page=1&pageSize=12'.
+2026-08-01 13:04:27.724 +05:30 [INF] [818f7982-ba64-447e-80f8-ea5bfa02c151] Response: 307 - GET /api/Products?page=1&pageSize=12
+2026-08-01 13:04:27.733 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 13:04:27.736 +05:30 [DBG] Connection id "0HNNFJPASKPDF" accepted.
+2026-08-01 13:04:27.749 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - 307 0 null 46.1347ms
+2026-08-01 13:04:27.750 +05:30 [DBG] Connection id "0HNNFJPASKPDF" started.
+2026-08-01 13:04:27.760 +05:30 [DBG] Connection id "0HNNFJPASKPDF" received FIN.
+2026-08-01 13:04:27.761 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:04:27.790 +05:30 [DBG] Connection id "0HNNFJPASKPDF" stopped.
+2026-08-01 13:04:27.794 +05:30 [DBG] Connection id "0HNNFJPASKPDF" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:04:56.147 +05:30 [DBG] Connection id "0HNNFJPASKPDG" received FIN.
+2026-08-01 13:04:56.155 +05:30 [DBG] Connection id "0HNNFJPASKPDG" accepted.
+2026-08-01 13:04:56.169 +05:30 [DBG] Connection id "0HNNFJPASKPDG" started.
+2026-08-01 13:04:56.184 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:04:56.415 +05:30 [DBG] Connection id "0HNNFJPASKPDG" stopped.
+2026-08-01 13:04:56.597 +05:30 [DBG] Connection id "0HNNFJPASKPDG" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:04:58.018 +05:30 [DBG] Connection id "0HNNFJPASKPDH" accepted.
+2026-08-01 13:04:58.512 +05:30 [DBG] Connection id "0HNNFJPASKPDH" received FIN.
+2026-08-01 13:04:59.389 +05:30 [DBG] Connection id "0HNNFJPASKPDH" started.
+2026-08-01 13:04:59.394 +05:30 [DBG] Connection id "0HNNFJPASKPDI" accepted.
+2026-08-01 13:04:59.521 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:04:59.573 +05:30 [DBG] Connection id "0HNNFJPASKPDI" started.
+2026-08-01 13:04:59.658 +05:30 [DBG] Connection id "0HNNFJPASKPDH" stopped.
+2026-08-01 13:04:59.731 +05:30 [DBG] Connection id "0HNNFJPASKPDI" received FIN.
+2026-08-01 13:04:59.740 +05:30 [DBG] Connection id "0HNNFJPASKPDJ" accepted.
+2026-08-01 13:04:59.744 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:04:59.749 +05:30 [DBG] Connection id "0HNNFJPASKPDH" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:04:59.796 +05:30 [DBG] Connection id "0HNNFJPASKPDJ" started.
+2026-08-01 13:04:59.866 +05:30 [DBG] Connection id "0HNNFJPASKPDI" stopped.
+2026-08-01 13:04:59.964 +05:30 [DBG] Connection id "0HNNFJPASKPDI" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:05:00.065 +05:30 [DBG] Connection 0HNNFJPASKPDJ established using the following protocol: "Tls13"
+2026-08-01 13:05:00.767 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger - null null
+2026-08-01 13:05:00.922 +05:30 [DBG] No candidates found for the request path '/swagger'
+2026-08-01 13:05:00.986 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:05:00.999 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger - 301 0 null 231.3951ms
+2026-08-01 13:05:01.030 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.html - null null
+2026-08-01 13:05:01.045 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-08-01 13:05:01.046 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:05:01.296 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.html - 200 null text/html;charset=utf-8 265.083ms
+2026-08-01 13:05:01.332 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - null null
+2026-08-01 13:05:01.333 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.css - null null
+2026-08-01 13:05:01.334 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - null null
+2026-08-01 13:05:01.348 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-01 13:05:01.351 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.js - null null
+2026-08-01 13:05:01.378 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2026-08-01 13:05:01.394 +05:30 [DBG] No candidates found for the request path '/swagger/index.css'
+2026-08-01 13:05:01.412 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2026-08-01 13:05:01.461 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2026-08-01 13:05:01.511 +05:30 [DBG] No candidates found for the request path '/swagger/index.js'
+2026-08-01 13:05:01.528 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:05:01.534 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:05:01.546 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:05:01.563 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:05:01.568 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:05:01.587 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.js - 200 null application/javascript;charset=utf-8 236.2866ms
+2026-08-01 13:05:01.609 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.css - 200 152 text/css 275.8048ms
+2026-08-01 13:05:01.643 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 295.6374ms
+2026-08-01 13:05:01.643 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - 200 26499 text/css 311.7064ms
+2026-08-01 13:05:01.692 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 357.8269ms
+2026-08-01 13:05:09.667 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - null null
+2026-08-01 13:05:09.672 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-08-01 13:05:09.674 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:05:10.005 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 337.419ms
+2026-08-01 13:05:19.940 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - null null
+2026-08-01 13:05:20.159 +05:30 [DBG] 1 candidate(s) found for the request path '/api/Products'
+2026-08-01 13:05:20.175 +05:30 [DBG] Endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)' with route pattern 'api/Products' is valid for the request path '/api/Products'
+2026-08-01 13:05:20.198 +05:30 [DBG] Request matched endpoint 'KeervaBotonics.API.Controllers.ProductsController.GetProducts (KeervaBotonics.API)'
+2026-08-01 13:05:20.208 +05:30 [INF] [97a8a3a8-df60-4e29-a589-a450c4bd0a55] Incoming request: GET /api/Products?page=1&pageSize=12 from ::1
+2026-08-01 13:05:20.214 +05:30 [DBG] Redirecting to 'https://localhost:7111/api/Products?page=1&pageSize=12'.
+2026-08-01 13:05:20.226 +05:30 [INF] [97a8a3a8-df60-4e29-a589-a450c4bd0a55] Response: 307 - GET /api/Products?page=1&pageSize=12
+2026-08-01 13:05:20.230 +05:30 [DBG] Connection id "0HNNFJPASKPD6" completed keep alive response.
+2026-08-01 13:05:20.237 +05:30 [DBG] Connection id "0HNNFJPASKPDK" accepted.
+2026-08-01 13:05:20.257 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5016/api/Products?page=1&pageSize=12 - 307 0 null 317.3817ms
+2026-08-01 13:05:20.263 +05:30 [DBG] Connection id "0HNNFJPASKPDK" started.
+2026-08-01 13:05:20.281 +05:30 [DBG] Connection id "0HNNFJPASKPDK" received FIN.
+2026-08-01 13:05:20.290 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:05:20.356 +05:30 [DBG] Connection id "0HNNFJPASKPDK" stopped.
+2026-08-01 13:05:20.375 +05:30 [DBG] Connection id "0HNNFJPASKPDK" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:05:42.308 +05:30 [DBG] Connection id "0HNNFJPASKPDJ" received FIN.
+2026-08-01 13:05:42.375 +05:30 [DBG] The connection queue processing loop for 0HNNFJPASKPDJ completed.
+2026-08-01 13:05:42.375 +05:30 [DBG] Connection id "0HNNFJPASKPDJ" is closed. The last processed stream ID was 15.
+2026-08-01 13:05:42.384 +05:30 [DBG] Connection id "0HNNFJPASKPDJ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:05:42.400 +05:30 [DBG] Connection id "0HNNFJPASKPDJ" stopped.
+2026-08-01 13:06:29.440 +05:30 [DBG] Connection id "0HNNFJPASKPDL" received FIN.
+2026-08-01 13:06:29.443 +05:30 [DBG] Connection id "0HNNFJPASKPDL" accepted.
+2026-08-01 13:06:29.445 +05:30 [DBG] Connection id "0HNNFJPASKPDL" started.
+2026-08-01 13:06:29.449 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:06:29.464 +05:30 [DBG] Connection id "0HNNFJPASKPDL" stopped.
+2026-08-01 13:06:29.483 +05:30 [DBG] Connection id "0HNNFJPASKPDL" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:06:31.613 +05:30 [DBG] Connection id "0HNNFJPASKPDM" accepted.
+2026-08-01 13:06:32.261 +05:30 [DBG] Connection id "0HNNFJPASKPDM" received FIN.
+2026-08-01 13:06:32.312 +05:30 [DBG] Connection id "0HNNFJPASKPDN" accepted.
+2026-08-01 13:06:32.313 +05:30 [DBG] Connection id "0HNNFJPASKPDM" started.
+2026-08-01 13:06:32.339 +05:30 [DBG] Connection id "0HNNFJPASKPDN" started.
+2026-08-01 13:06:32.360 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:06:32.409 +05:30 [DBG] Connection id "0HNNFJPASKPDN" received FIN.
+2026-08-01 13:06:32.410 +05:30 [DBG] Connection id "0HNNFJPASKPDO" accepted.
+2026-08-01 13:06:32.410 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:06:32.524 +05:30 [DBG] Connection id "0HNNFJPASKPDM" stopped.
+2026-08-01 13:06:32.556 +05:30 [DBG] Connection id "0HNNFJPASKPDO" started.
+2026-08-01 13:06:32.580 +05:30 [DBG] Connection id "0HNNFJPASKPDN" stopped.
+2026-08-01 13:06:32.598 +05:30 [DBG] Connection id "0HNNFJPASKPDM" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:06:32.612 +05:30 [DBG] Connection 0HNNFJPASKPDO established using the following protocol: "Tls13"
+2026-08-01 13:06:32.615 +05:30 [DBG] Connection id "0HNNFJPASKPDN" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:06:32.659 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger - null null
+2026-08-01 13:06:32.672 +05:30 [DBG] No candidates found for the request path '/swagger'
+2026-08-01 13:06:32.693 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:06:32.730 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger - 301 0 null 70.6736ms
+2026-08-01 13:06:32.742 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.html - null null
+2026-08-01 13:06:32.894 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-08-01 13:06:32.895 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:06:32.896 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.html - 200 null text/html;charset=utf-8 154.6523ms
+2026-08-01 13:06:32.940 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - null null
+2026-08-01 13:06:32.942 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.css - null null
+2026-08-01 13:06:32.948 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - null null
+2026-08-01 13:06:32.957 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-01 13:06:33.310 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2026-08-01 13:06:33.230 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2026-08-01 13:06:33.247 +05:30 [DBG] No candidates found for the request path '/swagger/index.css'
+2026-08-01 13:06:33.275 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2026-08-01 13:06:32.974 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.js - null null
+2026-08-01 13:06:33.327 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:06:33.343 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:06:33.345 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:06:33.347 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:06:33.363 +05:30 [DBG] No candidates found for the request path '/swagger/index.js'
+2026-08-01 13:06:33.373 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 415.991ms
+2026-08-01 13:06:33.374 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - 200 26499 text/css 433.3216ms
+2026-08-01 13:06:33.397 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.css - 200 152 text/css 455.4369ms
+2026-08-01 13:06:33.440 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 492.5511ms
+2026-08-01 13:06:33.458 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:06:33.594 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.js - 200 null application/javascript;charset=utf-8 620.1123ms
+2026-08-01 13:06:33.812 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - null null
+2026-08-01 13:06:34.095 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-08-01 13:06:34.113 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:06:34.208 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 395.5467ms
+2026-08-01 13:07:10.344 +05:30 [DBG] Connection id "0HNNFJPASKPDO" received FIN.
+2026-08-01 13:07:10.410 +05:30 [DBG] Connection id "0HNNFJPASKPDO" is closed. The last processed stream ID was 15.
+2026-08-01 13:07:10.412 +05:30 [DBG] The connection queue processing loop for 0HNNFJPASKPDO completed.
+2026-08-01 13:07:10.443 +05:30 [DBG] Connection id "0HNNFJPASKPDO" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:07:10.473 +05:30 [DBG] Connection id "0HNNFJPASKPDO" stopped.
+2026-08-01 13:07:31.315 +05:30 [DBG] Connection id "0HNNFJPASKPD6" disconnecting.
+2026-08-01 13:07:31.337 +05:30 [DBG] Connection id "0HNNFJPASKPD6" stopped.
+2026-08-01 13:07:31.355 +05:30 [DBG] Connection id "0HNNFJPASKPD6" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:08:11.352 +05:30 [DBG] Connection id "0HNNFJPASKPDP" received FIN.
+2026-08-01 13:08:12.670 +05:30 [DBG] Connection id "0HNNFJPASKPDP" accepted.
+2026-08-01 13:08:15.537 +05:30 [DBG] Connection id "0HNNFJPASKPDQ" accepted.
+2026-08-01 13:08:16.711 +05:30 [DBG] Connection id "0HNNFJPASKPDQ" received FIN.
+2026-08-01 13:08:16.768 +05:30 [DBG] Connection id "0HNNFJPASKPDP" started.
+2026-08-01 13:08:17.515 +05:30 [DBG] Connection id "0HNNFJPASKPDR" accepted.
+2026-08-01 13:08:17.518 +05:30 [DBG] Connection id "0HNNFJPASKPDQ" started.
+2026-08-01 13:08:17.579 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:08:17.600 +05:30 [DBG] Connection id "0HNNFJPASKPDR" started.
+2026-08-01 13:08:17.617 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:08:17.851 +05:30 [DBG] Connection id "0HNNFJPASKPDP" stopped.
+2026-08-01 13:08:17.867 +05:30 [DBG] Connection id "0HNNFJPASKPDR" received FIN.
+2026-08-01 13:08:17.880 +05:30 [DBG] Connection id "0HNNFJPASKPDQ" stopped.
+2026-08-01 13:08:17.882 +05:30 [DBG] Connection id "0HNNFJPASKPDS" accepted.
+2026-08-01 13:08:17.886 +05:30 [DBG] Failed to authenticate HTTPS connection.
+System.Security.Authentication.AuthenticationException: Authentication failed, see inner exception.
+ ---> System.ComponentModel.Win32Exception (0x80090327): An unknown error occurred while processing the certificate.
+   --- End of inner exception stack trace ---
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-08-01 13:08:17.894 +05:30 [DBG] Connection id "0HNNFJPASKPDP" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:08:17.945 +05:30 [DBG] Connection id "0HNNFJPASKPDQ" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:08:17.968 +05:30 [DBG] Connection id "0HNNFJPASKPDS" started.
+2026-08-01 13:08:18.049 +05:30 [DBG] Connection id "0HNNFJPASKPDR" stopped.
+2026-08-01 13:08:18.099 +05:30 [DBG] Connection id "0HNNFJPASKPDR" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:08:18.101 +05:30 [DBG] Connection 0HNNFJPASKPDS established using the following protocol: "Tls13"
+2026-08-01 13:08:18.130 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger - null null
+2026-08-01 13:08:18.230 +05:30 [DBG] No candidates found for the request path '/swagger'
+2026-08-01 13:08:18.236 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:08:18.249 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger - 301 0 null 119.095ms
+2026-08-01 13:08:18.261 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.html - null null
+2026-08-01 13:08:18.363 +05:30 [DBG] No candidates found for the request path '/swagger/index.html'
+2026-08-01 13:08:18.366 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:08:18.373 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.html - 200 null text/html;charset=utf-8 112.451ms
+2026-08-01 13:08:18.402 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - null null
+2026-08-01 13:08:18.403 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.css - null null
+2026-08-01 13:08:18.410 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - null null
+2026-08-01 13:08:18.413 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - null null
+2026-08-01 13:08:18.416 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/index.js - null null
+2026-08-01 13:08:18.696 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui.css'
+2026-08-01 13:08:18.710 +05:30 [DBG] No candidates found for the request path '/swagger/index.css'
+2026-08-01 13:08:18.717 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-bundle.js'
+2026-08-01 13:08:18.728 +05:30 [DBG] No candidates found for the request path '/swagger/swagger-ui-standalone-preset.js'
+2026-08-01 13:08:18.745 +05:30 [DBG] No candidates found for the request path '/swagger/index.js'
+2026-08-01 13:08:18.746 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:08:18.747 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:08:18.748 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:08:18.752 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:08:18.757 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:08:18.762 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui.css - 200 26499 text/css 359.6255ms
+2026-08-01 13:08:18.763 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.css - 200 152 text/css 359.8645ms
+2026-08-01 13:08:18.768 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-standalone-preset.js - 200 76613 text/javascript 355.1713ms
+2026-08-01 13:08:18.813 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/swagger-ui-bundle.js - 200 418599 text/javascript 403.0964ms
+2026-08-01 13:08:18.831 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/index.js - 200 null application/javascript;charset=utf-8 415.0653ms
+2026-08-01 13:08:19.227 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - null null
+2026-08-01 13:08:19.250 +05:30 [DBG] No candidates found for the request path '/swagger/v1/swagger.json'
+2026-08-01 13:08:19.252 +05:30 [DBG] Request did not match any endpoints
+2026-08-01 13:08:19.447 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7111/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 220.1852ms
+2026-08-01 13:09:01.804 +05:30 [DBG] Connection id "0HNNFJPASKPDS" received FIN.
+2026-08-01 13:09:01.818 +05:30 [DBG] Connection id "0HNNFJPASKPDS" is closed. The last processed stream ID was 15.
+2026-08-01 13:09:01.819 +05:30 [DBG] The connection queue processing loop for 0HNNFJPASKPDS completed.
+2026-08-01 13:09:01.844 +05:30 [DBG] Connection id "0HNNFJPASKPDS" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-08-01 13:09:01.876 +05:30 [DBG] Connection id "0HNNFJPASKPDS" stopped.
