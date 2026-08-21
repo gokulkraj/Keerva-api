@@ -18,18 +18,15 @@ namespace KeervaBotonics.API.Services
         public async Task<DashboardStatsDto> GetStatsAsync()
         {
             var today = DateTime.UtcNow.Date;
-            var orders = await _context.Orders.ToListAsync();
-            var products = await _context.Products.Where(p => p.IsActive && !p.IsDeleted).ToListAsync();
-            var customers = await _context.Customers.ToListAsync();
 
             return new DashboardStatsDto
             {
-                TotalOrders = orders.Count,
-                OrdersToday = orders.Count(o => o.OrderedAt.Date == today),
-                TotalRevenue = orders.Sum(o => o.TotalAmount),
-                ActiveProducts = products.Count,
-                TotalCustomers = customers.Count,
-                PendingOrders = orders.Count(o => o.Status == OrderStatus.New || o.Status == OrderStatus.Confirmed)
+                TotalOrders = await _context.Orders.CountAsync(),
+                OrdersToday = await _context.Orders.CountAsync(o => o.OrderedAt.Date == today),
+                TotalRevenue = await _context.Orders.SumAsync(o => (decimal?)o.TotalAmount) ?? 0,
+                ActiveProducts = await _context.Products.CountAsync(p => p.IsActive && !p.IsDeleted),
+                TotalCustomers = await _context.Customers.CountAsync(),
+                PendingOrders = await _context.Orders.CountAsync(o => o.Status == OrderStatus.New || o.Status == OrderStatus.Confirmed)
             };
         }
 

@@ -8,7 +8,7 @@ namespace KeervaBotonics.API.Services.Interfaces
 
     public interface IContactService
     {
-        Task<(bool success, string message)> SubmitContactInquiryAsync(string name, string email, string? phone, string message);
+        Task<(bool success, string message)> SubmitContactInquiryAsync(string name, string email, string? phone, string? subject, string message);
         Task<object> GetAdminInquiriesAsync(int page, int pageSize, string? search, bool? isRead);
         Task<object?> GetInquiryByIdAsync(int id);
         Task<object?> MarkInquiryAsReadAsync(int id, bool isRead);

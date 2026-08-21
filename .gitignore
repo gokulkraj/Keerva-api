@@ -1,5 +1,10 @@
-.vs/ 
-bin/ 
-obj/ 
-*.user 
-*.suo 
+.vs/
+bin/
+obj/
+*.user
+*.suo
+logs/
+
+# Contains real secrets (JWT secret, Resend/ImageKit/Razorpay keys) - never commit
+appsettings.Development.json
+appsettings.*.local.json

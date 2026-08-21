@@ -6,7 +6,7 @@ using KeervaBotonics.API.DTOs.Responses;
 
 namespace KeervaBotonics.API.Controllers.Admin
 {
-    [AllowAnonymous]
+    [Authorize]
     [ApiController]
     [Route("api/admin/[controller]")]
     public class OrdersController : ControllerBase
@@ -79,7 +79,9 @@ namespace KeervaBotonics.API.Controllers.Admin
         {
             try
             {
-                var updated = await _orderService.UpdateOrderStatusAsync(id, request);
+                var adminUserId = int.TryParse(User.FindFirst("sub")?.Value, out var uid) ? (int?)uid : null;
+                var adminName = User.FindFirst(System.Security.Claims.ClaimTypes.Email)?.Value;
+                var updated = await _orderService.UpdateOrderStatusAsync(id, request, adminUserId, adminName);
                 return Ok(DTOs.ApiResponse<OrderDto>.SuccessResponse(updated));
             }
             catch (InvalidOperationException ex)

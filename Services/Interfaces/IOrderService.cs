@@ -10,7 +10,7 @@ namespace KeervaBotonics.API.Services.Interfaces
         Task<PaginatedResponse<OrderSummaryDto>> GetOrdersAsync(int page = 1, int pageSize = 20, string? status = null, DateTime? fromDate = null, DateTime? toDate = null, string? search = null);
         Task<object> GetOrderSummaryAsync();
         Task<OrderDto?> GetOrderByIdAsync(int id);
-        Task<OrderDto> UpdateOrderStatusAsync(int id, KeervaBotonics.API.DTOs.Requests.UpdateOrderStatusRequest request);
+        Task<OrderDto> UpdateOrderStatusAsync(int id, KeervaBotonics.API.DTOs.Requests.UpdateOrderStatusRequest request, int? adminUserId, string? adminName);
         
     }
 }

@@ -6,7 +6,7 @@ using KeervaBotonics.API.Services.Interfaces;
 
 namespace KeervaBotonics.API.Controllers.Admin
 {
-    [AllowAnonymous]
+    [Authorize]
     [ApiController]
     [Route("api/admin/[controller]")]
     public class ProductsController : ControllerBase
@@ -36,6 +36,24 @@ namespace KeervaBotonics.API.Controllers.Admin
             catch (Exception ex)
             {
                 _logger.LogError(ex, "Error fetching admin products");
+                return StatusCode(500, ApiResponse<object>.ErrorResponse("Internal server error"));
+            }
+        }
+
+        [HttpGet("{id}")]
+        public async Task<ActionResult<ApiResponse<object>>> GetProductById([FromRoute] int id)
+        {
+            try
+            {
+                var result = await _productService.GetAdminProductByIdAsync(id);
+                if (result == null)
+                    return NotFound(ApiResponse<object>.ErrorResponse("Product not found"));
+
+                return Ok(ApiResponse<object>.SuccessResponse(result));
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error fetching admin product {ProductId}", id);
                 return StatusCode(500, ApiResponse<object>.ErrorResponse("Internal server error"));
             }
         }
@@ -126,6 +144,24 @@ namespace KeervaBotonics.API.Controllers.Admin
             catch (Exception ex)
             {
                 _logger.LogError(ex, "Error fetching admin categories");
+                return StatusCode(500, ApiResponse<object>.ErrorResponse("Internal server error"));
+            }
+        }
+
+        [HttpGet("{id}")]
+        public async Task<ActionResult<ApiResponse<object>>> GetCategoryById([FromRoute] int id)
+        {
+            try
+            {
+                var result = await _categoryService.GetCategoryByIdAsync(id);
+                if (result == null)
+                    return NotFound(ApiResponse<object>.ErrorResponse("Category not found"));
+
+                return Ok(ApiResponse<object>.SuccessResponse(result));
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error fetching admin category {CategoryId}", id);
                 return StatusCode(500, ApiResponse<object>.ErrorResponse("Internal server error"));
             }
         }

@@ -9,15 +9,17 @@ namespace KeervaBotonics.API.Services
     public class ContactService : IContactService
     {
         private readonly AppDbContext _context;
+        private readonly IEmailService _emailService;
         private readonly ILogger<ContactService> _logger;
 
-        public ContactService(AppDbContext context, ILogger<ContactService> logger)
+        public ContactService(AppDbContext context, IEmailService emailService, ILogger<ContactService> logger)
         {
             _context = context;
+            _emailService = emailService;
             _logger = logger;
         }
 
-        public async Task<(bool success, string message)> SubmitContactInquiryAsync(string name, string email, string? phone, string message)
+        public async Task<(bool success, string message)> SubmitContactInquiryAsync(string name, string email, string? phone, string? subject, string message)
         {
             if (string.IsNullOrWhiteSpace(name) || string.IsNullOrWhiteSpace(email) || string.IsNullOrWhiteSpace(message))
                 return (false, "Name, email, and message are required");
@@ -29,6 +31,7 @@ namespace KeervaBotonics.API.Services
                     Name = name.Trim(),
                     Email = email.Trim(),
                     Phone = phone?.Trim(),
+                    Subject = subject?.Trim(),
                     Message = message.Trim(),
                     IsRead = false,
                     SubmittedAt = DateTime.UtcNow
@@ -38,6 +41,12 @@ namespace KeervaBotonics.API.Services
                 await _context.SaveChangesAsync();
 
                 _logger.LogInformation($"Contact inquiry received from {email}");
+
+                // Fire and forget - notification failure shouldn't block the inquiry being saved
+                #pragma warning disable CS4014
+                _emailService.SendContactInquiryNotificationAsync(inquiry.Name, inquiry.Email, inquiry.Phone, inquiry.Subject, inquiry.Message);
+                #pragma warning restore CS4014
+
                 return (true, "Thank you for reaching out. We will get back to you soon.");
             }
             catch (Exception ex)
@@ -73,6 +82,7 @@ namespace KeervaBotonics.API.Services
                     x.Name,
                     x.Email,
                     x.Phone,
+                    x.Subject,
                     x.Message,
                     x.IsRead,
                     x.SubmittedAt
@@ -99,6 +109,7 @@ namespace KeervaBotonics.API.Services
                     x.Name,
                     x.Email,
                     x.Phone,
+                    x.Subject,
                     x.Message,
                     x.IsRead,
                     x.SubmittedAt
@@ -121,6 +132,7 @@ namespace KeervaBotonics.API.Services
                 inquiry.Name,
                 inquiry.Email,
                 inquiry.Phone,
+                inquiry.Subject,
                 inquiry.Message,
                 inquiry.IsRead,
                 inquiry.SubmittedAt

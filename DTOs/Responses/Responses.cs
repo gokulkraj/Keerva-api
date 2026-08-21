@@ -67,6 +67,9 @@ namespace KeervaBotonics.API.DTOs.Responses
         public string? TrackingNumber { get; set; }
         public string? Courier { get; set; }
         public string? CancelReason { get; set; }
+        public string PaymentMethod { get; set; } = string.Empty;
+        public string PaymentStatus { get; set; } = string.Empty;
+        public string? RazorpayPaymentId { get; set; }
         public CustomerOrderDto? Customer { get; set; }
         public List<OrderItemDto> Items { get; set; } = new();
         public List<OrderStatusLogDto> StatusLogs { get; set; } = new();
@@ -80,6 +83,8 @@ namespace KeervaBotonics.API.DTOs.Responses
         public string PhoneNumber { get; set; } = string.Empty;
         public string? Email { get; set; }
         public decimal TotalAmount { get; set; }
+        public string PaymentMethod { get; set; } = string.Empty;
+        public string PaymentStatus { get; set; } = string.Empty;
         public string Status { get; set; } = string.Empty;
         public string StatusDisplay { get; set; } = string.Empty;
         public int ItemCount { get; set; }

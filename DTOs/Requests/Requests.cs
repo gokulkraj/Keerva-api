@@ -57,6 +57,15 @@ namespace KeervaBotonics.API.DTOs.Requests
     {
         public CustomerDetailsRequest Customer { get; set; } = new();
         public List<OrderItemRequest> Items { get; set; } = new();
+        public string PaymentMethod { get; set; } = "COD";
+        public string? RazorpayOrderId { get; set; }
+        public string? RazorpayPaymentId { get; set; }
+        public string? RazorpaySignature { get; set; }
+    }
+
+    public class CreateRazorpayOrderRequest
+    {
+        public List<OrderItemRequest> Items { get; set; } = new();
     }
 
     public class CustomerDetailsRequest
@@ -92,6 +101,7 @@ namespace KeervaBotonics.API.DTOs.Requests
         public string Name { get; set; } = string.Empty;
         public string Email { get; set; } = string.Empty;
         public string? Phone { get; set; }
+        public string? Subject { get; set; }
         public string Message { get; set; } = string.Empty;
     }
 }

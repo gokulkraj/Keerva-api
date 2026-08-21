@@ -1,9 +1,11 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 using KeervaBotonics.API.DTOs;
 using KeervaBotonics.API.Services.Interfaces;
 
 namespace KeervaBotonics.API.Controllers.Admin
 {
+    [Authorize]
     [ApiController]
     [Route("api/admin/[controller]")]
     public class ContactInquiriesController : ControllerBase

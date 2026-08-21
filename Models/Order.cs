@@ -13,6 +13,11 @@ namespace KeervaBotonics.API.Models
         public string? TrackingNumber { get; set; }
         public string? Courier { get; set; }
         public string? CancelReason { get; set; }
+        public PaymentMethod PaymentMethod { get; set; } = PaymentMethod.COD;
+        public PaymentStatus PaymentStatus { get; set; } = PaymentStatus.Pending;
+        public string? RazorpayOrderId { get; set; }
+        public string? RazorpayPaymentId { get; set; }
+        public string? RazorpaySignature { get; set; }
         public string DeliveryAddressSnapshot { get; set; } = string.Empty;
         public string? Notes { get; set; }
         public DateTime OrderedAt { get; set; } = DateTime.UtcNow;

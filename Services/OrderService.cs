@@ -16,16 +16,36 @@ namespace KeervaBotonics.API.Services
         private readonly ILogger<OrderService> _logger;
         private readonly IEmailService _emailService;
         private readonly IWhatsAppService _whatsAppService;
+        private readonly IPaymentService _paymentService;
 
-        public OrderService(AppDbContext context, ILogger<OrderService> logger, IEmailService emailService, IWhatsAppService whatsAppService)
+        public OrderService(AppDbContext context, ILogger<OrderService> logger, IEmailService emailService, IWhatsAppService whatsAppService, IPaymentService paymentService)
         {
             _context = context;
             _logger = logger;
             _emailService = emailService;
             _whatsAppService = whatsAppService;
+            _paymentService = paymentService;
         }
 
         public async Task<OrderDto> PlaceOrderAsync(PlaceOrderRequest request)
+        {
+            // Serializable isolation so two concurrent checkouts can't both read the same
+            // stock/order-number state and both proceed as if they were first.
+            using var transaction = await _context.Database.BeginTransactionAsync(System.Data.IsolationLevel.Serializable);
+            try
+            {
+                var result = await PlaceOrderInternalAsync(request);
+                await transaction.CommitAsync();
+                return result;
+            }
+            catch
+            {
+                await transaction.RollbackAsync();
+                throw;
+            }
+        }
+
+        private async Task<OrderDto> PlaceOrderInternalAsync(PlaceOrderRequest request)
         {
             // Validate all products exist and are available
             var productIds = request.Items.Select(i => i.ProductId).ToList();
@@ -42,8 +62,20 @@ namespace KeervaBotonics.API.Services
                 if (!product.IsActive || product.IsDeleted)
                     throw new InvalidOperationException($"Product {product.Name} is not available");
 
-                if (product.StockQuantity > 0 && item.Quantity > product.StockQuantity)
+                if (item.Quantity > product.StockQuantity)
                     throw new InvalidOperationException($"Insufficient stock for {product.Name}");
+            }
+
+            var isOnlinePayment = request.PaymentMethod == "Razorpay";
+            if (isOnlinePayment)
+            {
+                var verified = _paymentService.VerifySignature(
+                    request.RazorpayOrderId ?? string.Empty,
+                    request.RazorpayPaymentId ?? string.Empty,
+                    request.RazorpaySignature ?? string.Empty);
+
+                if (!verified)
+                    throw new InvalidOperationException("Payment verification failed. Please contact support.");
             }
 
             // Find or create customer
@@ -98,6 +130,10 @@ namespace KeervaBotonics.API.Services
                     Quantity = item.Quantity,
                     LineTotal = lineTotal
                 });
+
+                product.StockQuantity -= item.Quantity;
+                if (product.StockQuantity < 0)
+                    throw new InvalidOperationException($"Insufficient stock for {product.Name}");
             }
 
             // Generate order number
@@ -125,6 +161,11 @@ namespace KeervaBotonics.API.Services
                 CustomerId = customer.CustomerId,
                 TotalAmount = totalAmount,
                 Status = OrderStatus.New,
+                PaymentMethod = isOnlinePayment ? PaymentMethod.Razorpay : PaymentMethod.COD,
+                PaymentStatus = isOnlinePayment ? PaymentStatus.Paid : PaymentStatus.Pending,
+                RazorpayOrderId = isOnlinePayment ? request.RazorpayOrderId : null,
+                RazorpayPaymentId = isOnlinePayment ? request.RazorpayPaymentId : null,
+                RazorpaySignature = isOnlinePayment ? request.RazorpaySignature : null,
                 DeliveryAddressSnapshot = addressSnapshot,
                 OrderItems = orderItems
             };
@@ -201,6 +242,8 @@ namespace KeervaBotonics.API.Services
                 PhoneNumber = o.Customer.PhoneNumber,
                 Email = o.Customer.Email,
                 TotalAmount = o.TotalAmount,
+                PaymentMethod = o.PaymentMethod.ToString(),
+                PaymentStatus = o.PaymentStatus.ToString(),
                 Status = o.Status.ToString(),
                 StatusDisplay = GetStatusDisplay(o.Status),
                 ItemCount = o.OrderItems.Count,
@@ -262,6 +305,9 @@ namespace KeervaBotonics.API.Services
                 TrackingNumber = order.TrackingNumber,
                 Courier = order.Courier,
                 CancelReason = order.CancelReason,
+                PaymentMethod = order.PaymentMethod.ToString(),
+                PaymentStatus = order.PaymentStatus.ToString(),
+                RazorpayPaymentId = order.RazorpayPaymentId,
                 Customer = new CustomerOrderDto
                 {
                     CustomerId = order.Customer!.CustomerId,
@@ -295,7 +341,7 @@ namespace KeervaBotonics.API.Services
             };
         }
 
-        public async Task<OrderDto> UpdateOrderStatusAsync(int id, UpdateOrderStatusRequest request)
+        public async Task<OrderDto> UpdateOrderStatusAsync(int id, UpdateOrderStatusRequest request, int? adminUserId, string? adminName)
         {
             var order = await _context.Orders
                 .Include(o => o.Customer)
@@ -318,7 +364,7 @@ namespace KeervaBotonics.API.Services
             if (newStatus == OrderStatus.Delivered)
             {
                 order.DeliveredAt = DateTime.UtcNow;
-                order.DeliveredByUserId = 1;
+                order.DeliveredByUserId = adminUserId;
                 order.DeliveryProofNote = request.DeliveryProofNote;
             }
             else
@@ -350,7 +396,7 @@ namespace KeervaBotonics.API.Services
                 OrderId = order.OrderId,
                 FromStatus = oldStatus,
                 ToStatus = newStatus,
-                ChangedBy = "Admin", // Should be replaced with actual admin user
+                ChangedBy = string.IsNullOrWhiteSpace(adminName) ? "Admin" : adminName,
                 Notes = request.Notes
             };
 

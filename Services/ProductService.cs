@@ -91,6 +91,21 @@ namespace KeervaBotonics.API.Services
             return MapToProductDto(product);
         }
 
+        public async Task<ProductDto?> GetAdminProductByIdAsync(int id)
+        {
+            // Unlike GetProductByIdAsync (the public lookup), this deliberately does not
+            // filter on IsActive - an admin must be able to open the edit form for a
+            // product that's currently hidden from the storefront.
+            var product = await _context.Products
+                .Include(p => p.Category)
+                .Include(p => p.ProductImages.OrderBy(pi => pi.SortOrder))
+                .FirstOrDefaultAsync(p => p.ProductId == id && !p.IsDeleted);
+
+            if (product == null) return null;
+
+            return MapToProductDto(product);
+        }
+
         public async Task<List<ProductSummaryDto>> GetFeaturedProductsAsync(int limit = 8)
         {
             return await _context.Products
@@ -136,7 +151,7 @@ namespace KeervaBotonics.API.Services
 
         public async Task<PaginatedResponse<ProductDto>> GetAdminProductsAsync(int page = 1, int pageSize = 20, string? search = null, int? categoryId = null, bool? isActive = null)
         {
-            var query = _context.Products.AsQueryable();
+            var query = _context.Products.Where(p => !p.IsDeleted);
 
             if (categoryId.HasValue)
                 query = query.Where(p => p.CategoryId == categoryId);

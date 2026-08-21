@@ -10,11 +10,12 @@ using KeervaBotonics.API.Helpers;
 using KeervaBotonics.API.Middleware;
 using FluentValidation;
 using FluentValidation.AspNetCore;
+using Resend;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Configure Serilog
-Log.Logger = new LoggerConfiguration()
+Serilog.Log.Logger = new LoggerConfiguration()
     .MinimumLevel.Debug()
     .WriteTo.Console()
     .WriteTo.File("logs/keerva-.txt", rollingInterval: RollingInterval.Day)
@@ -37,6 +38,7 @@ builder.Services.AddScoped<IProductService, ProductService>();
 builder.Services.AddScoped<ICategoryService, CategoryService>();
 builder.Services.AddScoped<IOrderService, OrderService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddHttpClient();
 builder.Services.AddScoped<IFileStorageService, FileStorageService>();
 builder.Services.AddScoped<IDashboardService, DashboardService>();
 builder.Services.AddScoped<IContactService, ContactService>();
@@ -44,15 +46,26 @@ builder.Services.AddScoped<JwtHelper>();
 builder.Services.AddScoped<ICustomerService, CustomerService>();
 
 // Add Notification Services
+var resendApiToken = builder.Configuration["Resend:ApiToken"];
+if (string.IsNullOrWhiteSpace(resendApiToken))
+    throw new InvalidOperationException("Resend:ApiToken is not configured. Set it via appsettings.{Environment}.json, an environment variable, or user-secrets — never commit a real API key to appsettings.json.");
+builder.Services.AddResend(o => o.ApiToken = resendApiToken);
 builder.Services.AddScoped<IEmailService, EmailService>();
 builder.Services.AddScoped<IWhatsAppService, WhatsAppBusinessPlatformService>();
 builder.Services.AddHttpClient<IWhatsAppService, WhatsAppBusinessPlatformService>();
 
+// Add Payment Services
+builder.Services.AddScoped<IPaymentService, RazorpayPaymentService>();
+builder.Services.AddHttpClient<IPaymentService, RazorpayPaymentService>();
+
 // Add Validation
 builder.Services.AddValidatorsFromAssemblyContaining(typeof(Program));
+builder.Services.AddFluentValidationAutoValidation();
 
 // Add JWT Authentication
-var jwtSecret = builder.Configuration["Jwt:Secret"] ?? throw new InvalidOperationException("JWT Secret is not configured");
+var jwtSecret = builder.Configuration["Jwt:Secret"];
+if (string.IsNullOrWhiteSpace(jwtSecret))
+    throw new InvalidOperationException("JWT Secret is not configured. Set Jwt:Secret via appsettings.{Environment}.json, an environment variable, or user-secrets — never commit a real secret to appsettings.json.");
 var jwtIssuer = builder.Configuration["Jwt:Issuer"] ?? "KeervaBotonics";
 var jwtAudience = builder.Configuration["Jwt:Audience"] ?? "KeervaBotonicsApp";
 
@@ -78,18 +91,23 @@ builder.Services
 
 builder.Services.AddAuthorization();
 
-// Add CORS
+// Add CORS. Local dev origins are always allowed; production origins (the deployed
+// frontend's real domain) are added via the "Cors:AllowedOrigins" config section
+// (appsettings.Production.json or an environment variable) without a code change.
+var devOrigins = new[]
+{
+    "http://localhost:4200", "https://localhost:4200",
+    "http://localhost:3000", "https://localhost:3000",
+    "http://localhost:4300", "https://localhost:4300"
+};
+var configuredOrigins = builder.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? Array.Empty<string>();
+var allowedOrigins = devOrigins.Concat(configuredOrigins).Distinct(StringComparer.OrdinalIgnoreCase).ToArray();
+
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowFrontend", policy =>
     {
-        policy.WithOrigins(
-                "http://localhost:4200",
-                "https://localhost:4200",
-                "http://localhost:3000",
-                "https://localhost:3000",
-                "http://localhost:4300",
-                "https://localhost:4300")
+        policy.WithOrigins(allowedOrigins)
             .AllowAnyMethod()
             .AllowAnyHeader()
             .AllowCredentials();
@@ -117,29 +135,6 @@ app.UseMiddleware<ExceptionMiddleware>();
 app.UseMiddleware<RequestLoggingMiddleware>();
 
 app.UseCors("AllowFrontend");
-
-// Add CORS headers to static files
-app.Use(async (context, next) =>
-{
-    var origin = context.Request.Headers.Origin.ToString();
-    var allowedOrigins = new[] { "http://localhost:4200", "https://localhost:4200", "http://localhost:3000", "https://localhost:3000", "http://localhost:4300", "https://localhost:4300" };
-
-    if (!string.IsNullOrWhiteSpace(origin) && allowedOrigins.Contains(origin, StringComparer.OrdinalIgnoreCase))
-    {
-        context.Response.Headers.AccessControlAllowOrigin = origin;
-        context.Response.Headers.AccessControlAllowMethods = "GET, POST, PUT, DELETE, PATCH, OPTIONS";
-        context.Response.Headers.AccessControlAllowHeaders = "Content-Type, Authorization";
-        context.Response.Headers.AccessControlAllowCredentials = "true";
-    }
-
-    if (context.Request.Method == "OPTIONS")
-    {
-        context.Response.StatusCode = 200;
-        return;
-    }
-
-    await next();
-});
 
 app.UseHttpsRedirection();
 app.UseStaticFiles(); // Enable serving static files from wwwroot

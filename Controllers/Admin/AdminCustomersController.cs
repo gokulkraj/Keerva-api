@@ -7,7 +7,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace KeervaBotonics.API.Controllers.Admin
 {
-    [AllowAnonymous]
+    [Authorize]
     [ApiController]
     [Route("api/admin/[controller]")]
     public class CustomersController : ControllerBase

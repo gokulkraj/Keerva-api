@@ -87,6 +87,11 @@ namespace KeervaBotonics.API.Data
                 entity.Property(e => e.OrderNumber).IsRequired().HasMaxLength(20);
                 entity.Property(e => e.TotalAmount).HasPrecision(10, 2);
                 entity.Property(e => e.Status).HasConversion<string>();
+                entity.Property(e => e.PaymentMethod).HasConversion<string>();
+                entity.Property(e => e.PaymentStatus).HasConversion<string>();
+                entity.Property(e => e.RazorpayOrderId).HasMaxLength(50);
+                entity.Property(e => e.RazorpayPaymentId).HasMaxLength(50);
+                entity.Property(e => e.RazorpaySignature).HasMaxLength(200);
                 entity.Property(e => e.DeliveryAddressSnapshot).IsRequired();
                 entity.Property(e => e.Notes).HasMaxLength(1000);
                 entity.HasIndex(e => e.OrderNumber).IsUnique();
@@ -149,6 +154,7 @@ namespace KeervaBotonics.API.Data
                 entity.Property(e => e.Name).IsRequired().HasMaxLength(100);
                 entity.Property(e => e.Email).IsRequired().HasMaxLength(200);
                 entity.Property(e => e.Phone).HasMaxLength(15);
+                entity.Property(e => e.Subject).HasMaxLength(200);
                 entity.Property(e => e.Message).IsRequired().HasMaxLength(2000);
             });
         }

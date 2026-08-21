@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.EntityFrameworkCore;
 using KeervaBotonics.API.DTOs;
 using KeervaBotonics.API.DTOs.Requests;
 using KeervaBotonics.API.Services.Interfaces;
@@ -107,6 +108,11 @@ namespace KeervaBotonics.API.Controllers
             {
                 return BadRequest(ApiResponse<object>.ErrorResponse(ex.Message, new List<string> { ex.Message }));
             }
+            catch (DbUpdateException ex)
+            {
+                _logger.LogWarning(ex, "Order placement hit a database conflict (likely a concurrent order-number collision)");
+                return Conflict(ApiResponse<object>.ErrorResponse("This order could not be placed due to a temporary conflict. Please try again."));
+            }
             catch (Exception ex)
             {
                 _logger.LogError(ex, "Error placing order");
@@ -161,7 +167,9 @@ namespace KeervaBotonics.API.Controllers
         {
             try
             {
-                var result = await _orderService.UpdateOrderStatusAsync(id, request);
+                var adminUserId = int.TryParse(User.FindFirst("sub")?.Value, out var uid) ? (int?)uid : null;
+                var adminName = User.FindFirst(System.Security.Claims.ClaimTypes.Email)?.Value;
+                var result = await _orderService.UpdateOrderStatusAsync(id, request, adminUserId, adminName);
                 return Ok(ApiResponse<object>.SuccessResponse(result));
             }
             catch (InvalidOperationException ex)

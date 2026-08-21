@@ -86,6 +86,34 @@ namespace KeervaBotonics.API.Validators
 
             RuleForEach(x => x.Items)
                 .SetValidator(new OrderItemRequestValidator());
+
+            RuleFor(x => x.PaymentMethod)
+                .Must(x => x is "COD" or "Razorpay").WithMessage("Payment method must be COD or Razorpay");
+
+            RuleFor(x => x.RazorpayOrderId)
+                .NotEmpty().WithMessage("Razorpay order ID is required for online payment")
+                .When(x => x.PaymentMethod == "Razorpay");
+
+            RuleFor(x => x.RazorpayPaymentId)
+                .NotEmpty().WithMessage("Razorpay payment ID is required for online payment")
+                .When(x => x.PaymentMethod == "Razorpay");
+
+            RuleFor(x => x.RazorpaySignature)
+                .NotEmpty().WithMessage("Razorpay signature is required for online payment")
+                .When(x => x.PaymentMethod == "Razorpay");
+        }
+    }
+
+    public class CreateRazorpayOrderRequestValidator : AbstractValidator<CreateRazorpayOrderRequest>
+    {
+        public CreateRazorpayOrderRequestValidator()
+        {
+            RuleFor(x => x.Items)
+                .NotNull().WithMessage("Order items are required")
+                .Must(x => x.Count > 0).WithMessage("At least one item is required");
+
+            RuleForEach(x => x.Items)
+                .SetValidator(new OrderItemRequestValidator());
         }
     }
 
@@ -156,6 +184,9 @@ namespace KeervaBotonics.API.Validators
             RuleFor(x => x.Phone)
                 .Matches(@"^\d{10}$").WithMessage("Phone must be 10 digits")
                 .When(x => !string.IsNullOrEmpty(x?.Phone));
+
+            RuleFor(x => x.Subject)
+                .MaximumLength(200).WithMessage("Subject cannot exceed 200 characters");
 
             RuleFor(x => x.Message)
                 .NotEmpty().WithMessage("Message is required")

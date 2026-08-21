@@ -133,7 +133,7 @@ namespace KeervaBotonics.API.Controllers
         {
             try
             {
-                var (success, message) = await _contactService.SubmitContactInquiryAsync(request.Name, request.Email, request.Phone, request.Message);
+                var (success, message) = await _contactService.SubmitContactInquiryAsync(request.Name, request.Email, request.Phone, request.Subject, request.Message);
                 if (!success)
                     return BadRequest(ApiResponse<object>.ErrorResponse(message));
 

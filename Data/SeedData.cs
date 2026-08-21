@@ -10,7 +10,8 @@ namespace KeervaBotonics.API.Data
             const string adminEmail = "admin@keerva.com";
             const string adminPassword = "Admin@123";
 
-            // Seed or refresh the admin user so the credentials stay in sync.
+            // Seed the default admin user only if it doesn't exist yet. Once created, an
+            // admin's real password (or lockout state) is never overwritten on restart.
             var adminUser = context.AdminUsers.FirstOrDefault(u => u.Email == adminEmail);
             if (adminUser == null)
             {
@@ -18,20 +19,13 @@ namespace KeervaBotonics.API.Data
                 {
                     FullName = "Admin User",
                     Email = adminEmail,
+                    PasswordHash = BCrypt.Net.BCrypt.HashPassword(adminPassword, workFactor: 12),
                     Role = "SuperAdmin",
                     IsActive = true,
                     FailedLoginAttempts = 0
                 };
                 context.AdminUsers.Add(adminUser);
             }
-
-            adminUser.FullName = "Admin User";
-            adminUser.Email = adminEmail;
-            adminUser.PasswordHash = BCrypt.Net.BCrypt.HashPassword(adminPassword, workFactor: 12);
-            adminUser.Role = "SuperAdmin";
-            adminUser.IsActive = true;
-            adminUser.FailedLoginAttempts = 0;
-            adminUser.LockedUntil = null;
 
             // Seed Categories
             if (!context.Categories.Any())
@@ -66,7 +60,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Boosts immunity|Reduces stress|Aids digestion",
                         Price = 299.99m,
                         StockQuantity = 50,
-                        PrimaryImageUrl = "/uploads/products/tulsi-tea.jpg",
+                        PrimaryImageUrl = "",
                         IsFeatured = true,
                         IsActive = true
                     },
@@ -80,7 +74,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Warms body|Aids digestion|Soothes throat",
                         Price = 249.99m,
                         StockQuantity = 40,
-                        PrimaryImageUrl = "/uploads/products/ginger-tea.jpg",
+                        PrimaryImageUrl = "",
                         IsFeatured = true,
                         IsActive = true
                     },
@@ -94,7 +88,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Anti-inflammatory|Rich in antioxidants|Aids healing",
                         Price = 199.99m,
                         StockQuantity = 100,
-                        PrimaryImageUrl = "/uploads/products/turmeric.jpg",
+                        PrimaryImageUrl = "",
                         IsFeatured = true,
                         IsActive = true
                     },
@@ -108,7 +102,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Enhances digestion|Rich flavor|Natural spice",
                         Price = 149.99m,
                         StockQuantity = 75,
-                        PrimaryImageUrl = "/uploads/products/pepper.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     },
                     new Product
@@ -121,7 +115,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Reduces stress|Improves sleep|Boosts immunity",
                         Price = 349.99m,
                         StockQuantity = 30,
-                        PrimaryImageUrl = "/uploads/products/ashwagandha.jpg",
+                        PrimaryImageUrl = "",
                         IsFeatured = true,
                         IsActive = true
                     },
@@ -135,7 +129,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Purifies blood|Supports skin health|Detoxifies",
                         Price = 279.99m,
                         StockQuantity = 45,
-                        PrimaryImageUrl = "/uploads/products/neem.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     },
                     new Product
@@ -148,7 +142,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Supports heart health|Good for skin|Cooking oil",
                         Price = 399.99m,
                         StockQuantity = 25,
-                        PrimaryImageUrl = "/uploads/products/coconut-oil.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     },
                     new Product
@@ -161,7 +155,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Boosts immunity|Supports antioxidants|Skin health",
                         Price = 449.99m,
                         StockQuantity = 20,
-                        PrimaryImageUrl = "/uploads/products/vitamin-c.jpg",
+                        PrimaryImageUrl = "",
                         IsFeatured = true,
                         IsActive = true
                     },
@@ -175,7 +169,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Antioxidants|Energy boost|Metabolism support",
                         Price = 269.99m,
                         StockQuantity = 35,
-                        PrimaryImageUrl = "/uploads/products/green-tea.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     },
                     new Product
@@ -188,7 +182,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Regulates blood sugar|Anti-inflammatory|Flavor enhancer",
                         Price = 199.99m,
                         StockQuantity = 60,
-                        PrimaryImageUrl = "/uploads/products/cinnamon.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     },
                     new Product
@@ -201,7 +195,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Aids digestion|Detoxifies|Improves gut health",
                         Price = 289.99m,
                         StockQuantity = 40,
-                        PrimaryImageUrl = "/uploads/products/triphala.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     },
                     new Product
@@ -214,7 +208,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Rich flavor|Supports bone health|Massage oil",
                         Price = 349.99m,
                         StockQuantity = 30,
-                        PrimaryImageUrl = "/uploads/products/sesame-oil.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     },
                     new Product
@@ -227,7 +221,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Boosts energy|Supports blood health|Improves stamina",
                         Price = 399.99m,
                         StockQuantity = 25,
-                        PrimaryImageUrl = "/uploads/products/iron-supplement.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     },
                     new Product
@@ -240,7 +234,7 @@ namespace KeervaBotonics.API.Data
                         KeyBenefits = "Promotes sleep|Reduces anxiety|Calming",
                         Price = 259.99m,
                         StockQuantity = 50,
-                        PrimaryImageUrl = "/uploads/products/chamomile.jpg",
+                        PrimaryImageUrl = "",
                         IsActive = true
                     }
                 };
