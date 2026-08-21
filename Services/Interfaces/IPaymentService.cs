@@ -11,7 +11,9 @@ namespace KeervaBotonics.API.Services.Interfaces
 
     public interface IPaymentService
     {
-        Task<RazorpayOrderResult> CreateRazorpayOrderAsync(List<OrderItemRequest> items);
+        Task<RazorpayOrderResult> CreateRazorpayOrderAsync(List<OrderItemRequest> items, CustomerDetailsRequest customer);
         bool VerifySignature(string razorpayOrderId, string razorpayPaymentId, string razorpaySignature);
+        bool VerifyWebhookSignature(string rawBody, string signatureHeader);
+        Task<Dictionary<string, string>> GetOrderNotesAsync(string razorpayOrderId);
     }
 }

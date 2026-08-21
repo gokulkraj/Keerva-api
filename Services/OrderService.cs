@@ -34,7 +34,7 @@ namespace KeervaBotonics.API.Services
             using var transaction = await _context.Database.BeginTransactionAsync(System.Data.IsolationLevel.Serializable);
             try
             {
-                var result = await PlaceOrderInternalAsync(request);
+                var result = await PlaceOrderInternalAsync(request, signatureAlreadyVerified: false);
                 await transaction.CommitAsync();
                 return result;
             }
@@ -45,7 +45,75 @@ namespace KeervaBotonics.API.Services
             }
         }
 
-        private async Task<OrderDto> PlaceOrderInternalAsync(PlaceOrderRequest request)
+        public async Task<OrderDto?> CreateOrderFromWebhookAsync(string razorpayOrderId, string razorpayPaymentId, Dictionary<string, string> notes)
+        {
+            using var transaction = await _context.Database.BeginTransactionAsync(System.Data.IsolationLevel.Serializable);
+            try
+            {
+                if (await _context.Orders.AnyAsync(o => o.RazorpayOrderId == razorpayOrderId))
+                {
+                    // Already created via the client-driven checkout path - nothing to do.
+                    await transaction.RollbackAsync();
+                    return null;
+                }
+
+                var request = BuildRequestFromWebhookNotes(razorpayOrderId, razorpayPaymentId, notes);
+                var result = await PlaceOrderInternalAsync(request, signatureAlreadyVerified: true);
+                await transaction.CommitAsync();
+                return result;
+            }
+            catch (DbUpdateException ex)
+            {
+                // Race with the client-driven path slipping past the pre-check above -
+                // the unique index on RazorpayOrderId caught it. Benign duplicate.
+                _logger.LogWarning(ex, "Webhook order creation for Razorpay order {RazorpayOrderId} hit a duplicate-key race with the client checkout path", razorpayOrderId);
+                await transaction.RollbackAsync();
+                return null;
+            }
+            catch
+            {
+                await transaction.RollbackAsync();
+                throw;
+            }
+        }
+
+        private static PlaceOrderRequest BuildRequestFromWebhookNotes(string razorpayOrderId, string razorpayPaymentId, Dictionary<string, string> notes)
+        {
+            var items = (notes.GetValueOrDefault("items") ?? string.Empty)
+                .Split(',', StringSplitOptions.RemoveEmptyEntries)
+                .Select(pair =>
+                {
+                    var parts = pair.Split(':');
+                    return new OrderItemRequest
+                    {
+                        ProductId = int.Parse(parts[0]),
+                        Quantity = int.Parse(parts[1])
+                    };
+                })
+                .ToList();
+
+            return new PlaceOrderRequest
+            {
+                Customer = new CustomerDetailsRequest
+                {
+                    FullName = notes.GetValueOrDefault("fullName") ?? string.Empty,
+                    PhoneNumber = notes.GetValueOrDefault("phoneNumber") ?? string.Empty,
+                    Email = notes.GetValueOrDefault("email"),
+                    AddressLine1 = notes.GetValueOrDefault("addressLine1") ?? string.Empty,
+                    AddressLine2 = notes.GetValueOrDefault("addressLine2"),
+                    City = notes.GetValueOrDefault("city") ?? string.Empty,
+                    State = notes.GetValueOrDefault("state") ?? string.Empty,
+                    Pincode = notes.GetValueOrDefault("pincode") ?? string.Empty
+                },
+                Items = items,
+                PaymentMethod = "Razorpay",
+                RazorpayOrderId = razorpayOrderId,
+                RazorpayPaymentId = razorpayPaymentId,
+                RazorpaySignature = null
+            };
+        }
+
+        private async Task<OrderDto> PlaceOrderInternalAsync(PlaceOrderRequest request, bool signatureAlreadyVerified)
         {
             // Validate all products exist and are available
             var productIds = request.Items.Select(i => i.ProductId).ToList();
@@ -67,7 +135,7 @@ namespace KeervaBotonics.API.Services
             }
 
             var isOnlinePayment = request.PaymentMethod == "Razorpay";
-            if (isOnlinePayment)
+            if (isOnlinePayment && !signatureAlreadyVerified)
             {
                 var verified = _paymentService.VerifySignature(
                     request.RazorpayOrderId ?? string.Empty,

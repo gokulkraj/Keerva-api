@@ -65,6 +65,7 @@ namespace KeervaBotonics.API.DTOs.Requests
 
     public class CreateRazorpayOrderRequest
     {
+        public CustomerDetailsRequest Customer { get; set; } = new();
         public List<OrderItemRequest> Items { get; set; } = new();
     }
 

@@ -302,6 +302,10 @@ namespace KeervaBotonics.API.Migrations
                     b.HasIndex("OrderNumber")
                         .IsUnique();
 
+                    b.HasIndex("RazorpayOrderId")
+                        .IsUnique()
+                        .HasFilter("[RazorpayOrderId] IS NOT NULL");
+
                     b.ToTable("Orders");
                 });
 

@@ -108,6 +108,10 @@ namespace KeervaBotonics.API.Validators
     {
         public CreateRazorpayOrderRequestValidator()
         {
+            RuleFor(x => x.Customer)
+                .NotNull().WithMessage("Customer details are required")
+                .SetValidator(new CustomerDetailsRequestValidator());
+
             RuleFor(x => x.Items)
                 .NotNull().WithMessage("Order items are required")
                 .Must(x => x.Count > 0).WithMessage("At least one item is required");
