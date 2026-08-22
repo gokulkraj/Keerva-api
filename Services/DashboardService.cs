@@ -23,7 +23,10 @@ namespace KeervaBotonics.API.Services
             {
                 TotalOrders = await _context.Orders.CountAsync(),
                 OrdersToday = await _context.Orders.CountAsync(o => o.OrderedAt.Date == today),
-                TotalRevenue = await _context.Orders.SumAsync(o => (decimal?)o.TotalAmount) ?? 0,
+                TotalRevenue = await _context.Orders
+                    .Where(o => o.Status != OrderStatus.Cancelled && o.Status != OrderStatus.Returned)
+                    .Where(o => o.PaymentMethod != PaymentMethod.Razorpay || o.PaymentStatus == PaymentStatus.Paid)
+                    .SumAsync(o => (decimal?)o.TotalAmount) ?? 0,
                 ActiveProducts = await _context.Products.CountAsync(p => p.IsActive && !p.IsDeleted),
                 TotalCustomers = await _context.Customers.CountAsync(),
                 PendingOrders = await _context.Orders.CountAsync(o => o.Status == OrderStatus.New || o.Status == OrderStatus.Confirmed)

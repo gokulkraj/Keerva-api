@@ -23,6 +23,21 @@ namespace KeervaBotonics.API.Controllers.Admin
             _logger = logger;
         }
 
+        [HttpGet("summary")]
+        public async Task<ActionResult<object>> GetSummary()
+        {
+            try
+            {
+                var result = await _customerService.GetCustomerStatsAsync();
+                return Ok(DTOs.ApiResponse<object>.SuccessResponse(result));
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "Error fetching customer summary");
+                return StatusCode(500, DTOs.ApiResponse<object>.ErrorResponse("Internal server error"));
+            }
+        }
+
         [HttpGet]
         public async Task<ActionResult<object>> GetCustomers([FromQuery] int page = 1, [FromQuery] int pageSize = 20, [FromQuery] string? search = null)
         {

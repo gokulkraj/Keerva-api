@@ -121,7 +121,7 @@ using (var scope = app.Services.CreateScope())
 {
     var dbContext = scope.ServiceProvider.GetRequiredService<AppDbContext>();
     dbContext.Database.Migrate();
-    SeedData.Seed(dbContext);
+    SeedData.Seed(dbContext, app.Configuration, app.Logger);
 }
 
 // Configure the HTTP request pipeline.

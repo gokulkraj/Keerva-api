@@ -1,21 +1,28 @@
 using KeervaBotonics.API.Models;
 using BCrypt.Net;
+using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.Logging;
 
 namespace KeervaBotonics.API.Data
 {
     public static class SeedData
     {
-        public static void Seed(AppDbContext context)
+        public static void Seed(AppDbContext context, IConfiguration configuration, ILogger logger)
         {
-            const string adminEmail = "admin@keerva.com";
-            const string adminPassword = "Admin@123";
+            var adminEmail = configuration["SeedAdmin:Email"];
+            var adminPassword = configuration["SeedAdmin:Password"];
 
-            // Seed the default admin user only if it doesn't exist yet. Once created, an
-            // admin's real password (or lockout state) is never overwritten on restart.
-            var adminUser = context.AdminUsers.FirstOrDefault(u => u.Email == adminEmail);
-            if (adminUser == null)
+            // Seed the default admin user only if credentials are configured (never hardcode
+            // a known default - SeedAdmin:Email/Password must be set explicitly, same as every
+            // other secret in this app) and it doesn't already exist. Once created, an admin's
+            // real password (or lockout state) is never overwritten on restart.
+            if (string.IsNullOrWhiteSpace(adminEmail) || string.IsNullOrWhiteSpace(adminPassword))
             {
-                adminUser = new AdminUser
+                logger.LogWarning("SeedAdmin:Email/Password not configured - skipping default admin account creation.");
+            }
+            else if (!context.AdminUsers.Any(u => u.Email == adminEmail))
+            {
+                var adminUser = new AdminUser
                 {
                     FullName = "Admin User",
                     Email = adminEmail,

@@ -6,5 +6,6 @@ namespace KeervaBotonics.API.Services.Interfaces
     {
         Task<DTOs.PaginatedResponse<CustomerDto>> GetCustomersAsync(int page = 1, int pageSize = 20, string? search = null);
         Task<CustomerDto?> GetCustomerByIdAsync(int id);
+        Task<object> GetCustomerStatsAsync();
     }
 }

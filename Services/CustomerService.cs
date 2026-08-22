@@ -50,6 +50,20 @@ namespace KeervaBotonics.API.Services
             };
         }
 
+        public async Task<object> GetCustomerStatsAsync()
+        {
+            var totalCustomers = await _context.Customers.CountAsync();
+            var withOrders = await _context.Customers.CountAsync(c => _context.Orders.Any(o => o.CustomerId == c.CustomerId));
+            var withEmail = await _context.Customers.CountAsync(c => c.Email != null && c.Email != "");
+
+            return new
+            {
+                totalCustomers,
+                withOrders,
+                withEmail
+            };
+        }
+
         public async Task<CustomerDto?> GetCustomerByIdAsync(int id)
         {
             var c = await _context.Customers.FindAsync(id);
