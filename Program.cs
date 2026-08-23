@@ -31,7 +31,7 @@ builder.Services.AddControllers();
 // Add DbContext
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlServer(connectionString, b => b.MigrationsAssembly("KeervaBotonics.API")));
+    options.UseNpgsql(connectionString, b => b.MigrationsAssembly("KeervaBotonics.API")));
 
 // Add Application Services
 builder.Services.AddScoped<IProductService, ProductService>();

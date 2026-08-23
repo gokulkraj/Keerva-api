@@ -95,7 +95,7 @@ namespace KeervaBotonics.API.Data
                 entity.Property(e => e.DeliveryAddressSnapshot).IsRequired();
                 entity.Property(e => e.Notes).HasMaxLength(1000);
                 entity.HasIndex(e => e.OrderNumber).IsUnique();
-                entity.HasIndex(e => e.RazorpayOrderId).IsUnique().HasFilter("[RazorpayOrderId] IS NOT NULL");
+                entity.HasIndex(e => e.RazorpayOrderId).IsUnique().HasFilter("\"RazorpayOrderId\" IS NOT NULL");
                 entity.HasIndex(e => e.CustomerId);
                 entity.HasOne(o => o.Customer)
                     .WithMany(c => c.Orders)
